@@ -8,6 +8,13 @@
 App web de reconocimiento de **lengua de signos ASL en vivo** (letras, palabras y
 oraciones) desde la cámara del navegador (celular/laptop). FastAPI + MediaPipe WASM.
 
+## Repositorio
+
+- GitHub: **https://github.com/022101096/PROYECTO-IA-LENGUAJE** (rama `main`).
+- Se sube con `git push nuevo entrega:main --force` o trabajando en `main`.
+- No están en el repo (por tamaño): `data/`, checkpoints ViT de 327 MB,
+  `models/asl_i3d/` ni `models/hand_landmarker.task`.
+
 ## Dónde está / cómo corre
 
 - Proyecto: `D:\2026\PROYECTOS IA\ASL_ViT\ASL_ViT`

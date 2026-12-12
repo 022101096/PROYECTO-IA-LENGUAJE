@@ -240,7 +240,33 @@ Resultados obtenidos:
 
 ---
 
-## 11. Próximos pasos sugeridos
+## 11. Repositorio GitHub
+
+- Repositorio: **https://github.com/022101096/PROYECTO-IA-LENGUAJE**
+- Rama por defecto: `main`. Commit inicial limpio: `d89601e`.
+- Se subieron **92 archivos** (código, docs, contexto y modelos pequeños).
+- Incluidos: `models/letras_manos.pt` (519 KB) y `models/asl_palabras/best_model.pth` (37 MB).
+- **Excluidos por `.gitignore`:** `data/` (2,27 GB), `models/asl_vit_cabeza*.pt` y
+  `models/asl_vit.onnx` (327 MB c/u), `models/asl_i3d/`, `models/hand_landmarker.task`,
+  `.venv/`, capturas y figuras.
+- Autenticación: GitHub CLI (`gh auth login`, cuenta `022101096`), protocolo HTTPS.
+- Para una máquina nueva:
+
+```powershell
+git clone https://github.com/022101096/PROYECTO-IA-LENGUAJE.git
+cd PROYECTO-IA-LENGUAJE
+python -m venv .venv
+.\.venv\Scripts\pip install -r requirements.txt
+# Descargar aparte: hand_landmarker.task y los checkpoints ViT grandes (no están en el repo)
+```
+
+Nota: `models/hand_landmarker.task` (7,5 MB) se excluyó del repo; descargarlo de
+`https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task`
+y guardarlo en `models/`.
+
+---
+
+## 12. Próximos pasos sugeridos
 
 1. Extraer más muestras específicas de **N** (detección baja) para subir su recall.
 2. Añadir detección de movimiento para **J/Z** (secuencia de landmarks en el tiempo).
