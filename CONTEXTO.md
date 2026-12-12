@@ -243,14 +243,55 @@ Resultados obtenidos:
 ## 11. Repositorio GitHub
 
 - Repositorio: **https://github.com/022101096/PROYECTO-IA-LENGUAJE**
-- Rama por defecto: `main`. Commit inicial limpio: `d89601e`.
+- Rama por defecto: `main`. Commit inicial limpio: `d89601e`; **commit final: `b2ae8ab`**.
 - Se subieron **92 archivos** (código, docs, contexto y modelos pequeños).
 - Incluidos: `models/letras_manos.pt` (519 KB) y `models/asl_palabras/best_model.pth` (37 MB).
 - **Excluidos por `.gitignore`:** `data/` (2,27 GB), `models/asl_vit_cabeza*.pt` y
   `models/asl_vit.onnx` (327 MB c/u), `models/asl_i3d/`, `models/hand_landmarker.task`,
   `.venv/`, capturas y figuras.
-- Autenticación: GitHub CLI (`gh auth login`, cuenta `022101096`), protocolo HTTPS.
-- Para una máquina nueva:
+
+### Herramientas instaladas (2026-12-11)
+
+| Herramienta | Versión | Ruta |
+|---|---|---|
+| Git | 2.56.1 | `C:\Program Files\Git\cmd\git.exe` |
+| GitHub CLI (gh) | 2.106.1 | `C:\Users\GOZUQR26\AppData\Local\Microsoft\WinGet\Packages\GitHub.cli_Microsoft.Winget.Source_8wekyb3d8bbwe\bin\gh.exe` |
+
+Se instalaron con `winget install --id Git.Git -e --silent` y
+`winget install --id GitHub.cli -e --silent` (el PATH no se refresca en la sesión
+abierta: usar las rutas completas o abrir una terminal nueva).
+
+### Autenticación
+
+- `gh auth login --hostname github.com --git-protocol https --web --skip-ssh-key`
+  (device flow; cuenta **022101096**). Token guardado por el credential manager.
+- Si `gh auth setup-git` falla con *"unable to find git executable in PATH"*, no es
+  bloqueante: git usa el credential helper de gh directamente en el `push`.
+- Para reautenticar en otra máquina: `gh auth login` (o `gh auth login --with-token` con un PAT `repo`).
+
+### Comandos usados para la subida
+
+```powershell
+# Identidad local (solo este repo)
+git config --local user.name "022101096"
+git config --local user.email "022101096@users.noreply.github.com"
+
+# Rama limpia con un único commit (evita arrastrar historia/archivos antiguos)
+git checkout --orphan entrega
+git reset
+git add -A
+git commit -m "ASL en vivo: letras por landmarks (96,4% top-1), palabras DTW y oraciones"
+
+# Remoto destino y push (force porque el repo tenía un README inicial)
+git remote add nuevo https://github.com/022101096/PROYECTO-IA-LENGUAJE.git
+git push -u nuevo entrega:main --force
+```
+
+Nota: los mensajes de `git`/`gh` por stderr hacen que PowerShell muestre "Exit code: 1"
+aunque el comando haya funcionado; verificar con `git ls-remote nuevo main` (debe
+coincidir con `git rev-parse HEAD`).
+
+### Clonar en una máquina nueva
 
 ```powershell
 git clone https://github.com/022101096/PROYECTO-IA-LENGUAJE.git

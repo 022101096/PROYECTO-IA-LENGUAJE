@@ -10,10 +10,16 @@ oraciones) desde la cámara del navegador (celular/laptop). FastAPI + MediaPipe 
 
 ## Repositorio
 
-- GitHub: **https://github.com/022101096/PROYECTO-IA-LENGUAJE** (rama `main`).
+- GitHub: **https://github.com/022101096/PROYECTO-IA-LENGUAJE** (rama `main`, commit `b2ae8ab`).
 - Se sube con `git push nuevo entrega:main --force` o trabajando en `main`.
 - No están en el repo (por tamaño): `data/`, checkpoints ViT de 327 MB,
   `models/asl_i3d/` ni `models/hand_landmarker.task`.
+- Herramientas (instaladas con winget): Git 2.56.1 en
+  `C:\Program Files\Git\cmd\git.exe`; gh 2.106.1 en
+  `...\WinGet\Packages\GitHub.cli_...\bin\gh.exe`. Cuenta autenticada: `022101096`.
+- Para reautenticar: `gh auth login -h github.com -p https -w --skip-ssh-key`.
+- Los avisos "Exit code: 1" de PowerShell con git/gh suelen ser stderr, no fallos;
+  comprobar con `git ls-remote nuevo main`.
 
 ## Dónde está / cómo corre
 
