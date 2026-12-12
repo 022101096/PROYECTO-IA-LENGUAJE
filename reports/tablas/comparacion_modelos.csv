@@ -1,0 +1,2 @@
+modelo,exactitud_test,f1_macro_test,exactitud_kaggle,exactitud_propias,ms_modelo,fps_total,minutos_entrenamiento,parametros_entrenables
+vit,0.8223275862068965,0.799846650073169,1.0,,6.047005000000354,165.37112173711472,104.62617403666178,23837

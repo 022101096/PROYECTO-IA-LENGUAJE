@@ -1,0 +1,4 @@
+criterio,meta,obtenido,cumple
+exactitud_test,>= 0.9,0.8223,False
+f1_macro_test,>= 0.9,0.7998,False
+fps_total,>= 15,165.3711,True

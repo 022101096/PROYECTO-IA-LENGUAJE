@@ -1,0 +1,18 @@
+# 1) Primero PyTorch con CUDA (ver GUIA_ENTRENAMIENTO.md):
+#    pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# 2) Luego:  pip install -r requirements.txt
+numpy
+pandas>=2,<3
+pyarrow
+matplotlib
+pillow
+scikit-learn
+transformers>=4.40,<5
+mediapipe>=0.10.14
+opencv-python
+onnx
+onnxruntime
+gradio>=5,<6
+pyttsx3
+# Opcional, para ejecutar en la NPU Intel AI Boost:
+# openvino

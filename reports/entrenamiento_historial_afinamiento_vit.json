@@ -1,0 +1,242 @@
+{
+  "backbone": "vit",
+  "dataset": "Kaggle ASL Alphabet, version 1, GPL-2",
+  "base_training": {
+    "epocas": 5,
+    "minutos": 104.62617403666178,
+    "exactitud_val": 0.7413793103448276,
+    "exactitud_train": 0.9738752052545157,
+    "test_acc": 0.5077586206896552,
+    "test_f1": 0.4705099411738546
+  },
+  "fine_tuning_rounds": [
+    {
+      "ronda": 1,
+      "bloques": 2,
+      "epocas": 4,
+      "lr_backbone": 1e-05,
+      "lr_cabeza": 0.0001,
+      "minutos": 9.040439077218373,
+      "val_base": 0.7412068965517241,
+      "val_mejor": 0.9052586206896551,
+      "test_acc_diagnostico": 0.7679310344827586,
+      "test_f1_diagnostico": 0.7509366926303603
+    },
+    {
+      "ronda": 2,
+      "bloques": 2,
+      "epocas": 4,
+      "lr_backbone": 5e-06,
+      "lr_cabeza": 5e-05,
+      "minutos": 9.197172383467356,
+      "val_base": 0.9052586206896551,
+      "val_mejor": 0.9192241379310345,
+      "test_acc_diagnostico": 0.7905172413793103,
+      "test_f1_diagnostico": 0.7731222479079207
+    },
+    {
+      "ronda": 3,
+      "bloques": 2,
+      "epocas": 4,
+      "lr_backbone": 2.5e-06,
+      "lr_cabeza": 2.5e-05,
+      "minutos": 9.198814161618373,
+      "val_base": 0.9192241379310345,
+      "val_mejor": 0.9232758620689655,
+      "test_acc_diagnostico": 0.7962931034482759,
+      "test_f1_diagnostico": 0.7776051178735134
+    },
+    {
+      "ronda": 4,
+      "bloques": 4,
+      "epocas": 4,
+      "lr_backbone": 1e-06,
+      "lr_cabeza": 1e-05,
+      "minutos": 11.838198228677113,
+      "val_base": 0.9232758620689655,
+      "val_mejor": 0.9311206896551724,
+      "test_acc_diagnostico": 0.8068965517241379,
+      "test_f1_diagnostico": 0.7878865674821633,
+      "epoca_checkpoint": 3
+    },
+    {
+      "ronda": 5,
+      "bloques": 4,
+      "epocas": 4,
+      "lr_backbone": 1e-06,
+      "lr_cabeza": 1e-05,
+      "minutos": 11.485236505667368,
+      "val_base": 0.9311206896551724,
+      "val_mejor": 0.9354310344827587
+    },
+    {
+      "ronda": 6,
+      "bloques": 4,
+      "epocas": 4,
+      "lr_backbone": 1e-06,
+      "lr_cabeza": 1e-05,
+      "minutos": 11.874451386928559,
+      "val_base": 0.9354310344827587,
+      "val_mejor": 0.9380172413793103,
+      "epoca_checkpoint": 4
+    }
+  ],
+  "fine_tuning_total_minutes": 62.63431174357714,
+  "total_training_minutes": 167.26048578023892,
+  "best_checkpoint_validation": 0.9380172413793103,
+  "best_checkpoint_epoch_in_round": 4,
+  "test_was_reused_for_diagnostics_between_refinement_rounds": true,
+  "final_test": {
+    "exactitud": 0.8194827586206896,
+    "precision_macro": 0.8950644549292194,
+    "exhaustividad_macro": 0.8194827586206894,
+    "f1_macro": 0.8004621438881546,
+    "n": 11600,
+    "latencia_ms": 4.531144000065979,
+    "fps_modelo": 220.69481790590606,
+    "tipo": "diagnostica; conjunto consultado durante iteraciones previas"
+  },
+  "parameters": {
+    "backbone_total": 85798656,
+    "unfrozen_last_four_blocks": 28351488,
+    "final_layernorm": 1536,
+    "head": 23837,
+    "trainable_finetuning": 28376861
+  },
+  "additional_dataset_finetuning_runs": [
+    {
+      "run": 1,
+      "dataset": "ASL Alphabet + Sign Language MNIST (CC0-1.0)",
+      "epochs_requested": 6,
+      "epochs_executed": 6,
+      "unfrozen_blocks": 4,
+      "batch": 16,
+      "lr_backbone": 1e-06,
+      "lr_head": 1e-05,
+      "minutes": 24.00465319554011,
+      "combined_validation_baseline": 0.7610050890585242,
+      "combined_validation_best": 0.896501272264631,
+      "checkpoint_updated": true,
+      "train_samples": 84235,
+      "validation_samples": 15720,
+      "test_samples_excluded_from_training": 11600,
+      "validation_history": [
+        {
+          "epoch": 1,
+          "train_accuracy": 0.868605686472369,
+          "validation_accuracy": 0.8366412213740458
+        },
+        {
+          "epoch": 2,
+          "train_accuracy": 0.941057755089927,
+          "validation_accuracy": 0.8678753180661578
+        },
+        {
+          "epoch": 3,
+          "train_accuracy": 0.9621772422389744,
+          "validation_accuracy": 0.8881043256997455
+        },
+        {
+          "epoch": 4,
+          "train_accuracy": 0.9703092538730932,
+          "validation_accuracy": 0.8933842239185751
+        },
+        {
+          "epoch": 5,
+          "train_accuracy": 0.9745117825132072,
+          "validation_accuracy": 0.8964376590330789
+        },
+        {
+          "epoch": 6,
+          "train_accuracy": 0.975782038345106,
+          "validation_accuracy": 0.896501272264631
+        }
+      ],
+      "selection_policy": "Train/validation only; source Test remains held out."
+    },
+    {
+      "run": 2,
+      "dataset": "ASL Alphabet + Sign Language MNIST (CC0-1.0)",
+      "epochs_requested": 3,
+      "epochs_executed": 3,
+      "unfrozen_blocks": 4,
+      "batch": 16,
+      "lr_backbone": 5e-07,
+      "lr_head": 5e-06,
+      "minutes": 12.311110345522563,
+      "combined_validation_baseline": 0.896501272264631,
+      "combined_validation_best": 0.9068066157760815,
+      "checkpoint_updated": true,
+      "train_samples": 84235,
+      "validation_samples": 15720,
+      "test_samples_excluded_from_training": 11600,
+      "external_test_samples_held_out": 7172,
+      "exact_duplicate_pixels_across_source_splits": 0,
+      "validation_history": [
+        {
+          "epoch": 1,
+          "train_accuracy": 0.9774084406719296,
+          "validation_accuracy": 0.9043256997455472
+        },
+        {
+          "epoch": 2,
+          "train_accuracy": 0.9808511901228706,
+          "validation_accuracy": 0.9059796437659032
+        },
+        {
+          "epoch": 3,
+          "train_accuracy": 0.9815990977622128,
+          "validation_accuracy": 0.9068066157760816
+        }
+      ],
+      "selection_policy": "Train/validation only; source Test remains held out."
+    }
+  ],
+  "latest_combined_validation": {
+    "accuracy": 0.9068066157760815,
+    "train_samples": 84235,
+    "validation_samples": 15720,
+    "checkpoint_epoch_in_latest_run": 3,
+    "selection_policy": "Train/validation only."
+  },
+  "latest_internal_diagnostic_evaluation": {
+    "source": "ASL Alphabet internal test split; consulted during previous development rounds",
+    "metrics": {
+      "exactitud": 0.8233620689655172,
+      "precision_macro": 0.8778256214267881,
+      "exhaustividad_macro": 0.8233620689655173,
+      "f1_macro": 0.8013725936364653,
+      "n": 11600
+    },
+    "latency": {
+      "ms_modelo": 5.040796999965096,
+      "ms_mediapipe": 0.0,
+      "fps_total": 198.38132739860865,
+      "dispositivo": "cuda"
+    },
+    "evaluated_at": "2026-12-04"
+  },
+  "final_external_sign_mnist_test": {
+    "source": "https://huggingface.co/datasets/Royi/AmericanSignLanguageMNIST",
+    "original_source": "https://www.kaggle.com/datasets/datamunge/sign-language-mnist",
+    "license": "CC0-1.0 (public domain, per dataset card)",
+    "split": "Test oficial reservado; excluido de train y validación",
+    "evaluated_at": "2026-12-04T15:41:32-05:00",
+    "checkpoint_sha256": "b38baa51c0e4631511cd049b35c9fa9c11c098b39312c6cda618a7c26b9e7526",
+    "metrics": {
+      "exactitud": 0.7926659230340212,
+      "precision_macro_24_clases": 0.8128110493399139,
+      "exhaustividad_macro_24_clases": 0.8053613824009033,
+      "f1_macro_24_clases": 0.7957079127256382,
+      "predicciones_fuera_de_clases_presentes": 6,
+      "n": 7172
+    },
+    "selection_policy": "Checkpoint seleccionado exclusivamente por validación; este split se evalúa una sola vez como diagnóstico final.",
+    "limitations": [
+      "28x28 grayscale images; the model resizes them to its 224x224 input.",
+      "Contains only static letters A-I and K-Y; J and Z require motion and are absent.",
+      "The original dataset is augmented from a limited set of source images; its split is not signer-independent."
+    ]
+  },
+  "cumulative_training_minutes_after_additional_runs": 203.576
+}

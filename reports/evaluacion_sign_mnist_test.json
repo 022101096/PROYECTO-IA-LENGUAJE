@@ -1,0 +1,244 @@
+{
+  "dataset": "Sign Language MNIST",
+  "evaluated_at": "2026-12-04T15:41:32-05:00",
+  "source": "https://huggingface.co/datasets/Royi/AmericanSignLanguageMNIST",
+  "original_source": "https://www.kaggle.com/datasets/datamunge/sign-language-mnist",
+  "license": "CC0-1.0 (public domain, per dataset card)",
+  "split": "Test oficial reservado; excluido de train y validación",
+  "target_classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y"
+  ],
+  "n": 7172,
+  "checkpoint": "models\\asl_vit_cabeza.pt",
+  "checkpoint_sha256": "b38baa51c0e4631511cd049b35c9fa9c11c098b39312c6cda618a7c26b9e7526",
+  "checkpoint_epoch": 3,
+  "checkpoint_validation_accuracy": 0.9068066157760815,
+  "metrics": {
+    "exactitud": 0.7926659230340212,
+    "precision_macro_24_clases": 0.8128110493399139,
+    "exhaustividad_macro_24_clases": 0.8053613824009033,
+    "f1_macro_24_clases": 0.7957079127256382,
+    "predicciones_fuera_de_clases_presentes": 6,
+    "n": 7172
+  },
+  "per_class": {
+    "A": {
+      "precision": 0.8990536277602523,
+      "recall": 0.8610271903323263,
+      "f1-score": 0.8796296296296297,
+      "support": 331.0
+    },
+    "B": {
+      "precision": 0.9953810623556582,
+      "recall": 0.9976851851851852,
+      "f1-score": 0.9965317919075144,
+      "support": 432.0
+    },
+    "C": {
+      "precision": 0.9867986798679867,
+      "recall": 0.964516129032258,
+      "f1-score": 0.9755301794453507,
+      "support": 310.0
+    },
+    "D": {
+      "precision": 0.6556603773584906,
+      "recall": 0.5673469387755102,
+      "f1-score": 0.6083150984682714,
+      "support": 245.0
+    },
+    "E": {
+      "precision": 0.7425287356321839,
+      "recall": 0.6485943775100401,
+      "f1-score": 0.692390139335477,
+      "support": 498.0
+    },
+    "F": {
+      "precision": 0.7993527508090615,
+      "recall": 1.0,
+      "f1-score": 0.8884892086330936,
+      "support": 247.0
+    },
+    "G": {
+      "precision": 0.7329700272479565,
+      "recall": 0.7729885057471264,
+      "f1-score": 0.7524475524475525,
+      "support": 348.0
+    },
+    "H": {
+      "precision": 0.8844221105527639,
+      "recall": 0.8073394495412844,
+      "f1-score": 0.8441247002398081,
+      "support": 436.0
+    },
+    "I": {
+      "precision": 0.7598684210526315,
+      "recall": 0.8020833333333334,
+      "f1-score": 0.7804054054054054,
+      "support": 288.0
+    },
+    "J": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "K": {
+      "precision": 0.8051575931232091,
+      "recall": 0.8489425981873112,
+      "f1-score": 0.8264705882352941,
+      "support": 331.0
+    },
+    "L": {
+      "precision": 0.9476744186046512,
+      "recall": 0.7799043062200957,
+      "f1-score": 0.8556430446194225,
+      "support": 209.0
+    },
+    "M": {
+      "precision": 0.7218045112781954,
+      "recall": 0.4873096446700508,
+      "f1-score": 0.5818181818181818,
+      "support": 394.0
+    },
+    "N": {
+      "precision": 0.5459459459459459,
+      "recall": 0.3470790378006873,
+      "f1-score": 0.42436974789915966,
+      "support": 291.0
+    },
+    "O": {
+      "precision": 0.9243697478991597,
+      "recall": 0.8943089430894309,
+      "f1-score": 0.9090909090909091,
+      "support": 246.0
+    },
+    "P": {
+      "precision": 0.943952802359882,
+      "recall": 0.9221902017291066,
+      "f1-score": 0.9329446064139941,
+      "support": 347.0
+    },
+    "Q": {
+      "precision": 0.8109452736318408,
+      "recall": 0.9939024390243902,
+      "f1-score": 0.8931506849315068,
+      "support": 164.0
+    },
+    "R": {
+      "precision": 0.5853658536585366,
+      "recall": 1.0,
+      "f1-score": 0.7384615384615385,
+      "support": 144.0
+    },
+    "S": {
+      "precision": 0.33121019108280253,
+      "recall": 0.8455284552845529,
+      "f1-score": 0.4759725400457666,
+      "support": 246.0
+    },
+    "T": {
+      "precision": 0.9820359281437125,
+      "recall": 0.6612903225806451,
+      "f1-score": 0.7903614457831325,
+      "support": 248.0
+    },
+    "U": {
+      "precision": 0.8081180811808119,
+      "recall": 0.8233082706766918,
+      "f1-score": 0.8156424581005587,
+      "support": 266.0
+    },
+    "V": {
+      "precision": 0.9536679536679536,
+      "recall": 0.7138728323699421,
+      "f1-score": 0.8165289256198347,
+      "support": 346.0
+    },
+    "W": {
+      "precision": 0.7470817120622568,
+      "recall": 0.9320388349514563,
+      "f1-score": 0.8293736501079914,
+      "support": 206.0
+    },
+    "X": {
+      "precision": 0.9869565217391304,
+      "recall": 0.850187265917603,
+      "f1-score": 0.9134808853118712,
+      "support": 267.0
+    },
+    "Y": {
+      "precision": 0.9571428571428572,
+      "recall": 0.8072289156626506,
+      "f1-score": 0.8758169934640523,
+      "support": 332.0
+    },
+    "Z": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "del": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "nothing": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "space": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "accuracy": 0.7926659230340212,
+    "macro avg": {
+      "precision": 0.6726712132468251,
+      "recall": 0.6665059716421269,
+      "f1-score": 0.6585168932901834,
+      "support": 7172.0
+    },
+    "weighted avg": {
+      "precision": 0.8234919620356508,
+      "recall": 0.7926659230340212,
+      "f1-score": 0.7969084672880115,
+      "support": 7172.0
+    }
+  },
+  "confusion_figure": "reports\\figures\\evaluacion_sign_mnist_test_confusion.png",
+  "f1_figure": "reports\\figures\\evaluacion_sign_mnist_test_f1.png",
+  "selection_policy": "Checkpoint seleccionado exclusivamente por validación; este split se evalúa una sola vez como diagnóstico final.",
+  "limitations": [
+    "28x28 grayscale images; the model resizes them to its 224x224 input.",
+    "Contains only static letters A-I and K-Y; J and Z require motion and are absent.",
+    "The original dataset is augmented from a limited set of source images; its split is not signer-independent."
+  ]
+}

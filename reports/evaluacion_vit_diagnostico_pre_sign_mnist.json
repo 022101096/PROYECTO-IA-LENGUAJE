@@ -1,0 +1,77 @@
+{
+  "backbone": "vit",
+  "preprocesamiento": "sin MediaPipe",
+  "test": {
+    "exactitud": 0.8194827586206896,
+    "precision_macro": 0.8950644549292194,
+    "exhaustividad_macro": 0.8194827586206894,
+    "f1_macro": 0.8004621438881546,
+    "n": 11600
+  },
+  "confusiones_top": [
+    [
+      "T",
+      "E",
+      333
+    ],
+    [
+      "S",
+      "E",
+      328
+    ],
+    [
+      "M",
+      "N",
+      231
+    ],
+    [
+      "X",
+      "E",
+      131
+    ],
+    [
+      "X",
+      "A",
+      117
+    ],
+    [
+      "Y",
+      "L",
+      111
+    ],
+    [
+      "U",
+      "B",
+      108
+    ],
+    [
+      "J",
+      "E",
+      97
+    ],
+    [
+      "Y",
+      "F",
+      92
+    ],
+    [
+      "X",
+      "I",
+      70
+    ]
+  ],
+  "kaggle_test": {
+    "exactitud": 1.0,
+    "precision_macro": 1.0,
+    "exhaustividad_macro": 1.0,
+    "f1_macro": 1.0,
+    "n": 28,
+    "manos_detectadas": 0
+  },
+  "latencia": {
+    "ms_modelo": 4.531144000065979,
+    "ms_mediapipe": 0.0,
+    "fps_total": 220.69481790590606,
+    "dispositivo": "cuda"
+  }
+}

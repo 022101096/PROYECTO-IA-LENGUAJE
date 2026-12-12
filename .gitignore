@@ -1,0 +1,26 @@
+# --- Datos y entrenamiento (pesados, no van al repo) ---
+data/
+reports/figures/
+reports/*.png
+capturas*.png
+captura_publica.png
+*.zip
+
+# --- Modelos grandes (>100 MB o innecesarios) ---
+models/asl_vit_cabeza*.pt
+models/asl_vit.onnx
+models/*.onnx
+models/*.task
+models/asl_i3d/
+models/openvino/
+models/cache/
+models/senas_usuario.json
+
+# --- Entorno y temporales ---
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.gradio/
+reports/entrenamiento_estado.json
+*.log

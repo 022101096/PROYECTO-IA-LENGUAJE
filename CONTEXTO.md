@@ -1,0 +1,249 @@
+# CONTEXTO DEL PROYECTO — ASL en vivo
+
+> Registro completo del estado, decisiones y cambios. Actualizado: 2026-12-11.
+> Este archivo es la fuente de verdad para retomar el trabajo en cualquier sesión.
+
+---
+
+## 1. Objetivo
+
+Mejorar la app de ASL en vivo para que reconozca **letras de forma fiable**, y que
+funcionen **palabras completas y oraciones**, manteniendo el reconocimiento **en vivo**
+desde cámara de celular o laptop (respuesta < 2 s), accesible por enlace público.
+
+Petición del usuario:
+> "entrénalo más para que sea más fiable y reconozca las letras de mejor manera, así
+> como está haciendo ahora en vivo, y también para palabras completas y oraciones,
+> mejóralo completamente; me avisas cuando acabes".
+
+---
+
+## 2. Estado actual (producción)
+
+- Servidor FastAPI en **modo producción** (rutas `/dev/*` deshabilitadas) en el puerto **7861**.
+- Túnel público (Quick Tunnel de Cloudflare):
+  **https://specialists-cadillac-ment-sydney.trycloudflare.com**
+- `cloudflared` activo (PID 22320 al momento de documentar). El túnel es temporal:
+  si se reinicia el equipo o el proceso, la URL puede cambiar.
+- Plantillas de usuario: **0** (se limpiaron los restos de pruebas).
+- Modelo de letras por landmarks: `models/letras_manos.pt` (519 KB), cargado de forma perezosa.
+- Modelo de palabras preentrenado (77 clases): activo (experimental).
+- Dispositivo de inferencia: `cuda` (NVIDIA RTX 5060 Ti).
+
+---
+
+## 3. Cómo se reconoce ahora
+
+### 3.1 Letras (ruta principal: landmarks)
+
+El navegador extrae los **21 puntos de la mano** con MediaPipe WebAssembly. Esos puntos
+se envían a `/api/letra_manos` y un MLP los clasifica. Ventajas: independiente de fondo,
+luz, distancia y tipo de cámara; latencia de milisegundos.
+
+**Preprocesamiento (`src/letras_manos.py`):**
+1. Elegir la mano más grande (mayor área del bounding box).
+2. Centrar en la muñeca (punto 0).
+3. Escalar por la distancia muñeca → nudillo medio (punto 9), recortar a ±4.
+4. Base: 21×3 = **63 valores**.
+5. Características geométricas extra (**+25 = 88 totales**):
+   - Distancias punta del pulgar → puntas de los otros 4 dedos.
+   - Distancias entre puntas consecutivas.
+   - Muñeca → puntas de los 4 dedos.
+   - Ángulos de flexión (coseno) de los 5 dedos (2 por dedo).
+   - Normal de la palma (cruz de 0, 5, 17).
+
+**Corrección de aspecto (crítica):** MediaPipe normaliza x por el ancho y y por el alto.
+El dataset de entrenamiento es cuadrado (200×200), así que en vivo se corrige:
+`x' = x * (videoWidth / videoHeight)` y `z' = z * (videoWidth / videoHeight)`.
+Sin esto, la mano se deforma a 16:9 y el modelo falla.
+
+**Modo espejo (zurdos):** checkbox `chkEspejo`. Si está activo, el servidor refleja
+`x → -x` antes de clasificar (el dataset es 93 % mano derecha). Recupera ~96 % para zurdos.
+
+**TTA (test-time augmentation):** en inferencia se promedian 5 variantes
+(identidad, rotación ±7°, escala ×1.06/×0.94) en un solo *forward pass* (~4 ms).
+
+**Arquitectura:** `88 → 256 → 256 → 128 → 28` con BatchNorm + GELU + Dropout.
+
+**Clases (28):** A–Z + `del` + `space`. **No** incluye `nothing` (sin mano = no letra).
+
+**Segmentación en vivo (`vivo.js`):**
+- Se necesitan **3 votos** consistentes (a ~240 ms por inferencia ≈ 0,7 s).
+- Al aceptar una letra se marca `esperandoSuelta`: **la misma letra no se duplica** hasta
+  separar la mano. Letras distintas pueden encadenarse sin soltar.
+- `space` y `del` exigen confianza ≥ 0,85 para evitar cierres/borrados accidentales.
+- Al separar la mano > 700 ms se cierra la palabra (autocompletado + diccionario).
+
+**Respaldo:** si el modelo de landmarks no está disponible, se usa el ViT (`/api/letra`)
+sobre la imagen completa (menos preciso).
+
+### 3.2 Palabras (señas personales con DTW)
+
+- `src/palabras.py`: plantillas grabadas por el usuario, normalizadas a **24 cuadros**,
+  DTW con **prefiltro top 14** por media/desviación, umbral recalibrado por palabra.
+- Se agrega una palabra a la oración tras **2 lecturas seguidas** de la misma seña.
+- **Alternativas de corrección:** el motor devuelve `alternativas` (otras palabras que
+  caen dentro de su umbral). El frontend las muestra como chips: un toque corrige la
+  última palabra de la oración.
+- Modelo preentrenado de 77 signos: **experimental**, solo como pista (no fiable).
+
+### 3.3 Oraciones
+
+- Las palabras reconocidas se agregan automáticamente a la oración.
+- Deletreo: al separar la mano se autocorrige/completa con diccionario español.
+- Botones: Borrar palabra/letra, Limpiar oración, Copiar, Leer en voz alta.
+- Chips de alternativas para corregir la última palabra.
+
+---
+
+## 4. Métricas (modelo final de letras)
+
+Evaluación en **1.730 muestras de test** (dataset `reports/letras_landmarks_full2.json`):
+
+| Métrica | Valor |
+|---|---|
+| Top-1 | **96,36 %** |
+| Top-3 | **98,44 %** |
+| Muestras train | 2.612 |
+| Clases | 28 |
+| Tamaño del modelo | 519 KB |
+
+Recall por clase (destacado):
+- Perfectas (~100 %): B, E, I, J, K, O, R, S, T, V, Y, Z, del.
+- Muy altas: A 96,4 %, C 93,2 %, F 98,6 %, G 94,3 %, H 95,7 %, L 98,6 %, P 97,6 %, U 98,3 %, W 98,3 %, X 96,8 %.
+- Débiles: **M 90,9 %**, **N 71,4 %** (formas casi idénticas), **Q 84,1 %**, **D 86,4 %**, **space 77,4 %**.
+
+Comparación con el ViT anterior (test 82,23 %): el ViT fallaba en
+**S 8,75 %, T 2 %, X 11,25 %, M 43,5 %, K 55 %, Y 50,5 %**; el modelo de landmarks
+los lleva a ~100 % (M ~91 %).
+
+Piloto previo (394 muestras, 10 clases): top-1 95,3 % / top-3 99,4 %.
+
+Archivo con el resumen completo: `reports/letras_manos_final.json`.
+
+---
+
+## 5. Datos y entrenamiento
+
+- Dataset crudo: `D:\2026\PROYECTOS IA\archive\asl_alphabet_train\asl_alphabet_train`
+  (29 carpetas, 3.000 imágenes de 200×200 por clase).
+- Extracción de landmarks con MediaPipe **en Chrome** (mismo extractor que en vivo):
+  `tools/extraer_letras_landmarks.py` → `reports/letras_landmarks_full2.json`
+  (4.816 muestras tras filtrar manos no detectadas).
+- Distribución de manos en el dataset: **2.555 derechas / 183 izquierdas**.
+- Entrenamiento: `tools/entrenar_letras_manos.py`
+  - Split por bloques contiguos (train 70 % / test 15 % del final).
+  - Aumento: rotación ±12°, escala, anisotropía, ruido gaussiano.
+  - Pesos por clase, label smoothing, AdamW, CosineAnnealing, 300 épocas.
+
+Comandos:
+
+```powershell
+# Extraer landmarks (requiere servidor con ASL_DEV=1 en 7861)
+& .\.venv\Scripts\python.exe tools\extraer_letras_landmarks.py `
+  --clases "A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z,del,space" `
+  --train 140 --test 70 --salida reports\letras_landmarks_full2.json
+
+# Entrenar
+& .\.venv\Scripts\python.exe tools\entrenar_letras_manos.py `
+  --datos reports\letras_landmarks_full2.json --salida models\letras_manos.pt --epocas 300
+```
+
+---
+
+## 6. Cambios por archivo
+
+| Archivo | Cambio |
+|---|---|
+| `src/letras_manos.py` | **Nuevo.** Normalización + 25 características geométricas + MLP + TTA + `mano_principal`, `elegir_mano`, `predecir_manos`. |
+| `tools/entrenar_letras_manos.py` | **Nuevo.** Entrenamiento con aumento, split por bloques, pesos por clase, recall por clase. Guarda `dim_entrada`. |
+| `tools/extraer_letras_landmarks.py` | **Nuevo.** Extrae landmarks del dataset con MediaPipe en Chrome (Playwright). |
+| `tools/smoke_letras_vivo.py` | **Nuevo.** Test end-to-end del deletreo en navegador inyectando manos reales. |
+| `app/app_vivo.py` | Endpoint `POST /api/letra_manos` (+ `Manos`, flag `espejo`); `/api/estado` reporta `letras_manos`; rutas dev `/dev/raw_img`, `/dev/raw_landmarks`. |
+| `app/static/vivo.js` | Letras por landmarks (principal) con respaldo ViT; corrección de aspecto; `chkEspejo`; `esperandoSuelta` (anti-duplicado); chips de alternativas; gancho `?devtest=1`. |
+| `app/static/vivo.html` | Textos actualizados, checkbox **Espejo**, footer con 96 %. |
+| `src/palabras.py` | Devuelve `alternativas` en el reconocimiento DTW. |
+| `models/letras_manos.pt` | Modelo final (28 clases, 88 features, 519 KB). |
+| `reports/letras_landmarks_*.json` | Landmarks extraídos (piloto, full, full2). |
+| `reports/letras_manos_final.json` | Resumen de métricas finales. |
+
+---
+
+## 7. API
+
+| Ruta | Descripción |
+|---|---|
+| `GET /api/estado` | Estado; incluye `letras_manos: bool`. |
+| `POST /api/letra_manos` | `{ manos: [[[x,y,z]*21], ...], espejo?: bool }` → top-5 letras. |
+| `POST /api/letra` | Respaldo ViT sobre imagen base64. |
+| `POST /api/palabra` | Reconocer seña (DTW + modelo). Devuelve `palabra`, `confianza`, `alternativas`. |
+| `POST /api/ensenar` | Guardar ejemplo de seña. |
+| `GET /api/plantillas` | Palabras enseñadas. |
+| `POST /api/olvidar` | Borrar una palabra. |
+| `POST /api/completar` | Autocompletar palabra deletreada. |
+| `POST /api/sugerir` | Sugerencias de autocompletado. |
+
+---
+
+## 8. Cómo ejecutar
+
+```powershell
+cd "D:\2026\PROYECTOS IA\ASL_ViT\ASL_ViT"
+
+# Producción (sin rutas dev)
+$conn = Get-NetTCPConnection -LocalPort 7861 -State Listen -ErrorAction SilentlyContinue
+if ($conn) { $conn | ForEach-Object { Stop-Process -Id $_.OwningProcess -Force } }
+Start-Sleep 2
+Start-Process -FilePath ".\.venv\Scripts\python.exe" -ArgumentList '-u','app\app_vivo.py' `
+  -WorkingDirectory "D:\2026\PROYECTOS IA\ASL_ViT\ASL_ViT" -WindowStyle Hidden
+
+# Desarrollo (habilita /dev/*)
+$env:ASL_DEV = "1"   # antes de arrancar
+```
+
+Túnel público:
+
+```powershell
+& "C:\Program Files (x86)\cloudflared\cloudflared.exe" tunnel --url http://127.0.0.1:7861
+```
+
+---
+
+## 9. Pruebas
+
+```powershell
+& .\.venv\Scripts\python.exe tools\smoke_vivo.py                 # UI, cámara simulada, 0 errores
+& .\.venv\Scripts\python.exe tools\smoke_letras_vivo.py          # deletreo real inyectado (A→A→AB)
+& .\.venv\Scripts\python.exe tools\validar_dtw.py                # palabras: 6/6 + rechaza desconocida
+& .\.venv\Scripts\python.exe tools\test_publico_latencia.py "https://...trycloudflare.com"
+```
+
+Resultados obtenidos:
+- `smoke_vivo.py`: 0 errores de consola.
+- `smoke_letras_vivo.py`: A aceptada → A no se duplica → AB → palabra agregada. 0 errores.
+- `validar_dtw.py`: 6/6 aciertos, rechaza movimiento desconocido.
+- Latencia pública: enseñanza ~330–350 ms; reconocimiento ~350–770 ms.
+- Endpoint público `/api/letra_manos`: ~96,7 % en 60 muestras, ~15 ms (2 ms de inferencia).
+
+---
+
+## 10. Limitaciones honestas
+
+- **M/N** son formas casi idénticas (M ~91 %, N ~71 %); top-3 las cubre casi siempre.
+- **J/Z** son letras dinámicas; un cuadro estático no captura bien el movimiento.
+- El modelo es 93 % mano derecha; para zurdos hay que activar **Espejo**.
+- El reconocimiento de **oraciones ASL continuas** de fábrica no está disponible con los
+  datos actuales. La vía fiable es **señas propias + deletreo inteligente**.
+- El túnel de Cloudflare es temporal (puede cambiar de URL).
+- Las plantillas de señas son **globales** (se guardan en el servidor y las comparten
+  todos los visitantes).
+
+---
+
+## 11. Próximos pasos sugeridos
+
+1. Extraer más muestras específicas de **N** (detección baja) para subir su recall.
+2. Añadir detección de movimiento para **J/Z** (secuencia de landmarks en el tiempo).
+3. Entrenar un modelo de palabras propio con el vocabulario del usuario (más datos).
+4. Usar un túnel con nombre fijo para una URL estable.
+5. Empaquetar el proyecto para despliegue (Docker / Hugging Face Space).

@@ -1,0 +1,13 @@
+{
+  "backbone": "vit",
+  "modo": "online",
+  "epocas": 5,
+  "batch": 32,
+  "lr": 0.001,
+  "mejor_exactitud_val": 0.7413793103448276,
+  "minutos": 104.62617403666178,
+  "parametros_backbone": 85798656,
+  "parametros_entrenables": 23837,
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "preprocesamiento": "sin MediaPipe"
+}

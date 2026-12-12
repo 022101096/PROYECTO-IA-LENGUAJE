@@ -1,0 +1,32 @@
+{
+  "backbone": "vit",
+  "modo": "afinamiento",
+  "epocas_solicitadas": 6,
+  "epocas_ejecutadas": 6,
+  "bloques_descongelados": 4,
+  "batch": 16,
+  "lr_backbone": 2e-07,
+  "lr_cabeza": 2e-06,
+  "exactitud_val_base": 0.9068066157760815,
+  "mejor_exactitud_val": 0.9151399491094148,
+  "mejora_validacion": true,
+  "minutos": 48.78332427740097,
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "preprocesamiento": "sin MediaPipe",
+  "muestras": {
+    "train": 84235,
+    "val": 15720,
+    "test": 11600
+  },
+  "muestras_por_fuente": {
+    "ASL Alphabet (grassknoted; GPL-2)": {
+      "test": 11600,
+      "train": 60900,
+      "val": 11600
+    },
+    "Sign Language MNIST (Royi; CC0-1.0)": {
+      "train": 23335,
+      "val": 4120
+    }
+  }
+}
