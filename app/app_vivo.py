@@ -168,8 +168,17 @@ def estado():
         "modelo_palabras": motor.error_modelo is None or motor.modelo.cargado,
         "error_modelo": motor.error_modelo,
         "clases_modelo": len(motor.modelo.clases),
+        "modelo_videos": motor.video is not None,
+        "error_video": motor.error_video,
+        "clases_videos": len(motor.video.clases_validas) if motor.video is not None else 0,
+        "clases_video_totales": len(motor.video.clases) if motor.video is not None else 0,
+        "exactitud_videos": motor.video.exactitud if motor.video is not None else None,
+        "umbral_videos": motor.video.umbral if motor.video is not None else None,
+        "margen_videos": motor.video.margen if motor.video is not None else None,
+        "falsos_videos": motor.video.falsos_positivos if motor.video is not None else None,
         "plantillas": motor.plantillas.total(),
         "palabras_usuario": motor.plantillas.listar(),
+        "guardado_en": motor.plantillas.ruta_texto(),
         "letras_disponibles": config.ruta_checkpoint("vit").exists(),
         "letras_manos": (config.MODELOS / "letras_manos.pt").exists(),
         "dispositivo": str(motor.modelo.dispositivo),
@@ -201,15 +210,17 @@ def api_ensenar(datos: Ensenar):
         raise HTTPException(400, "Escribe la palabra que vas a enseñar.")
     motor = obtener_motor()
     try:
-        total = motor.plantillas.agregar(palabra, arreglo)
+        guardado = motor.plantillas.agregar(palabra, arreglo)
     except Exception as exc:
         raise HTTPException(400, f"No se pudo guardar el ejemplo: {exc}") from exc
-    entrada = motor.plantillas.datos["palabras"][palabra][-1]
     return {
         "ok": True,
         "palabra": palabra,
-        "ejemplos": total,
-        "umbral": entrada.get("umbral"),
+        "ejemplos": guardado["ejemplos"],
+        "umbral": guardado["umbral"],
+        "guardado_en": guardado["guardado_en"],
+        "actualizado": guardado["actualizado"],
+        "persistente": True,
         "palabras_usuario": motor.plantillas.listar(),
     }
 
@@ -221,6 +232,8 @@ def api_plantillas():
         "ok": True,
         "palabras": motor.plantillas.listar(),
         "total": motor.plantillas.total(),
+        "guardado_en": motor.plantillas.ruta_texto(),
+        "actualizado": motor.plantillas.datos.get("actualizado"),
     }
 
 
@@ -228,7 +241,11 @@ def api_plantillas():
 def api_olvidar(datos: Texto):
     motor = obtener_motor()
     motor.plantillas.olvidar(datos.texto)
-    return {"ok": True, "palabras": motor.plantillas.listar()}
+    return {
+        "ok": True,
+        "palabras": motor.plantillas.listar(),
+        "guardado_en": motor.plantillas.ruta_texto(),
+    }
 
 
 @app.post("/api/letra")

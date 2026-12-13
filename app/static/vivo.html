@@ -73,7 +73,8 @@
     <div class="seccion" id="panelSenas">
       <h2>Reconocimiento de palabras</h2>
       <p><b>Lo más fiable son tus propias señas.</b> Graba 3-5 repeticiones de cada palabra y el sistema la reconocerá al instante, sin reentrenar. Cuando la misma seña se repite en dos lecturas seguidas, se agrega a la oración.</p>
-      <p>El modelo preentrenado de 77 signos es <b>experimental</b>: sirve como pista, pero puede fallar según la cámara y la persona. Si quieres máxima precisión, usa tus propias señas o el deletreo inteligente.</p>
+      <p>También hay un <b>modelo de señas completas entrenado con videos</b> (WLASL): reconoce palabras como <b>hola, comer, beber, agua, sí, no, familia, amigo</b> y muchas más. Es un modelo de demostración: puede fallar si la seña se hace muy distinto a la del video.</p>
+      <p>El modelo preentrenado de 77 signos queda como pista <b>experimental</b>.</p>
       <div class="top5" id="top5"></div>
     </div>
 
@@ -100,6 +101,9 @@
         <span id="estadoEnseñanza" style="color:var(--tenue);font-size:12px"></span>
       </div>
       <div class="enseñadas" id="listaEnseñadas" style="margin-top:10px"></div>
+      <p id="txtPersistencia" style="color:var(--tenue);font-size:12px;margin-top:6px">
+        El vocabulario se guarda en el servidor; al recargar la página sigue disponible.
+      </p>
     </div>
 
     <div class="seccion">
@@ -112,6 +116,19 @@
         <button class="violeta" id="btnEntrenarLista">Entrenar lista</button>
         <span id="estadoLista" style="color:var(--tenue);font-size:12px"></span>
       </div>
+    </div>
+
+    <div class="seccion">
+      <h2>Probar con un video</h2>
+      <p>Sube un video corto con una seña completa —por ejemplo <b>eat</b> o <b>hello</b>— y el sistema analiza los mismos 21 puntos de la mano que usa en vivo. Sirve para comprobar el modelo entrenado con videos.</p>
+      <input type="file" id="videoPrueba" accept="video/*">
+      <video id="videoPruebaVista" muted playsinline controls
+             style="display:none;max-width:100%;margin-top:8px;border-radius:8px"></video>
+      <div class="fila" style="margin-top:8px">
+        <button class="violeta" id="btnProbarVideo">Probar video</button>
+        <span id="estadoVideoPrueba" style="color:var(--tenue);font-size:12px"></span>
+      </div>
+      <div class="top5" id="topVideoPrueba"></div>
     </div>
 
     <div class="seccion">
@@ -140,7 +157,8 @@
 </main>
 
 <footer>
-  Deletreo: modelo de letras por puntos de la mano (96 % en test interno), con respaldo Vision Transformer. Palabras: tus propias señas con DTW (la mejor precisión) + modelo preentrenado de 77 signos (experimental).
+  Deletreo: modelo de letras por puntos de la mano (96,4 % en test interno), con respaldo Vision Transformer. Palabras: modelo de señas completas entrenado con videos WLASL + tus propias señas con DTW (la mejor precisión) + modelo preentrenado de 77 signos (experimental).
+  <br>Tu vocabulario enseñado y la oración se guardan en el servidor y en este navegador; al recargar no se pierden.
   <br>¿Deletreas con la mano izquierda? Activa <b>Espejo</b> en Ajustes.
   <br>Consejo: luz frontal, fondo despejado y mano completa dentro del cuadro. En el celular usa Chrome o Safari actualizado; el enlace debe abrirse con HTTPS para permitir la cámara.
 </footer>

@@ -1,0 +1,5752 @@
+{
+ "fuente": "Voxel51/WLASL (Hugging Face)",
+ "vocabulario": [
+  "afternoon",
+  "angry",
+  "bad",
+  "banana",
+  "bird",
+  "book",
+  "cat",
+  "come",
+  "computer",
+  "doctor",
+  "dog",
+  "drink",
+  "eat",
+  "evening",
+  "family",
+  "feel",
+  "fish",
+  "food",
+  "friend",
+  "go",
+  "good",
+  "goodbye",
+  "happy",
+  "have",
+  "hear",
+  "hello",
+  "help",
+  "home",
+  "house",
+  "know",
+  "learn",
+  "love",
+  "money",
+  "morning",
+  "music",
+  "need",
+  "night",
+  "no",
+  "phone",
+  "pizza",
+  "please",
+  "rain",
+  "read",
+  "run",
+  "sad",
+  "school",
+  "see",
+  "sign",
+  "sleep",
+  "sorry",
+  "speak",
+  "student",
+  "sun",
+  "teacher",
+  "think",
+  "time",
+  "tired",
+  "today",
+  "tomorrow",
+  "tree",
+  "understand",
+  "walk",
+  "want",
+  "water",
+  "work",
+  "write",
+  "yes",
+  "yesterday"
+ ],
+ "total": 554,
+ "videos": {
+  "afternoon": [
+   {
+    "archivo": "01438.mp4",
+    "filepath": "data/data_1/01438.mp4",
+    "size_bytes": 35819,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 38,
+    "duration": 1.267935
+   },
+   {
+    "archivo": "01433.mp4",
+    "filepath": "data/data_1/01433.mp4",
+    "size_bytes": 124648,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 70,
+    "duration": 2.8
+   },
+   {
+    "archivo": "65031.mp4",
+    "filepath": "data/data_107/65031.mp4",
+    "size_bytes": 206317,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976051040542554,
+    "frames": 59,
+    "duration": 2.460789
+   },
+   {
+    "archivo": "01434.mp4",
+    "filepath": "data/data_1/01434.mp4",
+    "size_bytes": 316355,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 88,
+    "duration": 2.93627
+   },
+   {
+    "archivo": "01435.mp4",
+    "filepath": "data/data_1/01435.mp4",
+    "size_bytes": 560568,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 62,
+    "duration": 2.068733
+   },
+   {
+    "archivo": "01436.mp4",
+    "filepath": "data/data_1/01436.mp4",
+    "size_bytes": 870243,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 130,
+    "duration": 4.333333
+   },
+   {
+    "archivo": "01442.mp4",
+    "filepath": "data/data_1/01442.mp4",
+    "size_bytes": 873406,
+    "width": 720,
+    "height": 400,
+    "fps": 30.359615059935845,
+    "frames": 78,
+    "duration": 2.569203
+   }
+  ],
+  "angry": [
+   {
+    "archivo": "02572.mp4",
+    "filepath": "data/data_3/02572.mp4",
+    "size_bytes": 32630,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 31,
+    "duration": 1.034368
+   },
+   {
+    "archivo": "02565.mp4",
+    "filepath": "data/data_3/02565.mp4",
+    "size_bytes": 109287,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 68,
+    "duration": 2.72
+   },
+   {
+    "archivo": "65072.mp4",
+    "filepath": "data/data_107/65072.mp4",
+    "size_bytes": 368940,
+    "width": 656,
+    "height": 370,
+    "fps": 23.97608959831839,
+    "frames": 73,
+    "duration": 3.0447
+   },
+   {
+    "archivo": "02566.mp4",
+    "filepath": "data/data_3/02566.mp4",
+    "size_bytes": 561187,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976064919806554,
+    "frames": 39,
+    "duration": 1.626622
+   },
+   {
+    "archivo": "02568.mp4",
+    "filepath": "data/data_3/02568.mp4",
+    "size_bytes": 601564,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 48,
+    "duration": 1.6016
+   },
+   {
+    "archivo": "02567.mp4",
+    "filepath": "data/data_3/02567.mp4",
+    "size_bytes": 638597,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 58,
+    "duration": 1.935267
+   },
+   {
+    "archivo": "02569.mp4",
+    "filepath": "data/data_3/02569.mp4",
+    "size_bytes": 722573,
+    "width": 640,
+    "height": 480,
+    "fps": 30.00288489277815,
+    "frames": 104,
+    "duration": 3.466333
+   }
+  ],
+  "bad": [
+   {
+    "archivo": "04717.mp4",
+    "filepath": "data/data_7/04717.mp4",
+    "size_bytes": 34038,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 34,
+    "duration": 1.101101
+   },
+   {
+    "archivo": "04718.mp4",
+    "filepath": "data/data_7/04718.mp4",
+    "size_bytes": 38138,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 40,
+    "duration": 1.334668
+   },
+   {
+    "archivo": "04713.mp4",
+    "filepath": "data/data_7/04713.mp4",
+    "size_bytes": 127630,
+    "width": 640,
+    "height": 360,
+    "fps": 29.97002997002997,
+    "frames": 79,
+    "duration": 2.635
+   },
+   {
+    "archivo": "04708.mp4",
+    "filepath": "data/data_7/04708.mp4",
+    "size_bytes": 132414,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 71,
+    "duration": 2.84
+   },
+   {
+    "archivo": "65125.mp4",
+    "filepath": "data/data_107/65125.mp4",
+    "size_bytes": 184316,
+    "width": 656,
+    "height": 370,
+    "fps": 23.97605300887356,
+    "frames": 55,
+    "duration": 2.293956
+   },
+   {
+    "archivo": "04709.mp4",
+    "filepath": "data/data_7/04709.mp4",
+    "size_bytes": 241032,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 72,
+    "duration": 2.402402
+   },
+   {
+    "archivo": "04712.mp4",
+    "filepath": "data/data_7/04712.mp4",
+    "size_bytes": 319953,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976023976023978,
+    "frames": 20,
+    "duration": 0.834167
+   },
+   {
+    "archivo": "04715.mp4",
+    "filepath": "data/data_7/04715.mp4",
+    "size_bytes": 629876,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 94,
+    "duration": 3.133333
+   },
+   {
+    "archivo": "04723.mp4",
+    "filepath": "data/data_7/04723.mp4",
+    "size_bytes": 901927,
+    "width": 720,
+    "height": 400,
+    "fps": 30.322944975823244,
+    "frames": 86,
+    "duration": 2.836136
+   },
+   {
+    "archivo": "69219.mp4",
+    "filepath": "data/data_117/69219.mp4",
+    "size_bytes": 2270584,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 54,
+    "duration": 1.8018
+   }
+  ],
+  "banana": [
+   {
+    "archivo": "04903.mp4",
+    "filepath": "data/data_7/04903.mp4",
+    "size_bytes": 37779,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 38,
+    "duration": 1.267935
+   },
+   {
+    "archivo": "04896.mp4",
+    "filepath": "data/data_7/04896.mp4",
+    "size_bytes": 91826,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 80,
+    "duration": 3.2
+   },
+   {
+    "archivo": "65135.mp4",
+    "filepath": "data/data_108/65135.mp4",
+    "size_bytes": 121575,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976057950642197,
+    "frames": 47,
+    "duration": 1.960289
+   },
+   {
+    "archivo": "65134.mp4",
+    "filepath": "data/data_108/65134.mp4",
+    "size_bytes": 358991,
+    "width": 656,
+    "height": 370,
+    "fps": 23.97608959831839,
+    "frames": 73,
+    "duration": 3.0447
+   },
+   {
+    "archivo": "04897.mp4",
+    "filepath": "data/data_7/04897.mp4",
+    "size_bytes": 640011,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 79,
+    "duration": 2.635967
+   },
+   {
+    "archivo": "04898.mp4",
+    "filepath": "data/data_7/04898.mp4",
+    "size_bytes": 659660,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 56,
+    "duration": 1.868533
+   },
+   {
+    "archivo": "04899.mp4",
+    "filepath": "data/data_7/04899.mp4",
+    "size_bytes": 676736,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 58,
+    "duration": 1.935267
+   },
+   {
+    "archivo": "04900.mp4",
+    "filepath": "data/data_7/04900.mp4",
+    "size_bytes": 753195,
+    "width": 640,
+    "height": 480,
+    "fps": 29.997297540762094,
+    "frames": 111,
+    "duration": 3.700333
+   },
+   {
+    "archivo": "04906.mp4",
+    "filepath": "data/data_7/04906.mp4",
+    "size_bytes": 919715,
+    "width": 720,
+    "height": 400,
+    "fps": 30.2792812297034,
+    "frames": 98,
+    "duration": 3.236537
+   }
+  ],
+  "bird": [
+   {
+    "archivo": "06337.mp4",
+    "filepath": "data/data_10/06337.mp4",
+    "size_bytes": 71750,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 65,
+    "duration": 2.168836
+   },
+   {
+    "archivo": "06331.mp4",
+    "filepath": "data/data_10/06331.mp4",
+    "size_bytes": 114508,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 63,
+    "duration": 2.52
+   },
+   {
+    "archivo": "65187.mp4",
+    "filepath": "data/data_108/65187.mp4",
+    "size_bytes": 170554,
+    "width": 656,
+    "height": 370,
+    "fps": 23.97607236414568,
+    "frames": 66,
+    "duration": 2.752744
+   },
+   {
+    "archivo": "06330.mp4",
+    "filepath": "data/data_10/06330.mp4",
+    "size_bytes": 260806,
+    "width": 320,
+    "height": 180,
+    "fps": 24.0,
+    "frames": 87,
+    "duration": 3.625
+   },
+   {
+    "archivo": "06334.mp4",
+    "filepath": "data/data_10/06334.mp4",
+    "size_bytes": 298363,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976108018676126,
+    "frames": 19,
+    "duration": 0.792456
+   },
+   {
+    "archivo": "06332.mp4",
+    "filepath": "data/data_10/06332.mp4",
+    "size_bytes": 323243,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 91,
+    "duration": 3.03637
+   },
+   {
+    "archivo": "06333.mp4",
+    "filepath": "data/data_10/06333.mp4",
+    "size_bytes": 632277,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976023976023978,
+    "frames": 36,
+    "duration": 1.5015
+   },
+   {
+    "archivo": "06335.mp4",
+    "filepath": "data/data_10/06335.mp4",
+    "size_bytes": 721419,
+    "width": 640,
+    "height": 480,
+    "fps": 29.997297540762094,
+    "frames": 111,
+    "duration": 3.700333
+   },
+   {
+    "archivo": "06343.mp4",
+    "filepath": "data/data_10/06343.mp4",
+    "size_bytes": 804589,
+    "width": 720,
+    "height": 400,
+    "fps": 30.340374572525587,
+    "frames": 82,
+    "duration": 2.702669
+   },
+   {
+    "archivo": "69233.mp4",
+    "filepath": "data/data_117/69233.mp4",
+    "size_bytes": 7193820,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 84,
+    "duration": 2.8028
+   }
+  ],
+  "book": [
+   {
+    "archivo": "07074.mp4",
+    "filepath": "data/data_11/07074.mp4",
+    "size_bytes": 38741,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 41,
+    "duration": 1.301301
+   },
+   {
+    "archivo": "07069.mp4",
+    "filepath": "data/data_11/07069.mp4",
+    "size_bytes": 220450,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.976023976023978,
+    "frames": 30,
+    "duration": 1.25125
+   },
+   {
+    "archivo": "07068.mp4",
+    "filepath": "data/data_11/07068.mp4",
+    "size_bytes": 240768,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 68,
+    "duration": 2.268936
+   },
+   {
+    "archivo": "07070.mp4",
+    "filepath": "data/data_11/07070.mp4",
+    "size_bytes": 594492,
+    "width": 640,
+    "height": 480,
+    "fps": 30.003488777764858,
+    "frames": 86,
+    "duration": 2.866333
+   },
+   {
+    "archivo": "07099.mp4",
+    "filepath": "data/data_11/07099.mp4",
+    "size_bytes": 870490,
+    "width": 720,
+    "height": 400,
+    "fps": 30.318840916754844,
+    "frames": 87,
+    "duration": 2.869503
+   },
+   {
+    "archivo": "69241.mp4",
+    "filepath": "data/data_117/69241.mp4",
+    "size_bytes": 3012348,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 75,
+    "duration": 2.5025
+   }
+  ],
+  "cat": [
+   {
+    "archivo": "09532.mp4",
+    "filepath": "data/data_16/09532.mp4",
+    "size_bytes": 45011,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 48,
+    "duration": 1.601602
+   },
+   {
+    "archivo": "09533.mp4",
+    "filepath": "data/data_16/09533.mp4",
+    "size_bytes": 65181,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 65,
+    "duration": 2.102102
+   },
+   {
+    "archivo": "09525.mp4",
+    "filepath": "data/data_16/09525.mp4",
+    "size_bytes": 129642,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 71,
+    "duration": 2.84
+   },
+   {
+    "archivo": "65313.mp4",
+    "filepath": "data/data_109/65313.mp4",
+    "size_bytes": 152717,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976102507664493,
+    "frames": 61,
+    "duration": 2.5442
+   },
+   {
+    "archivo": "65312.mp4",
+    "filepath": "data/data_109/65312.mp4",
+    "size_bytes": 170047,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976121739981405,
+    "frames": 49,
+    "duration": 2.0437
+   },
+   {
+    "archivo": "09526.mp4",
+    "filepath": "data/data_16/09526.mp4",
+    "size_bytes": 291973,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 74,
+    "duration": 2.469136
+   },
+   {
+    "archivo": "09528.mp4",
+    "filepath": "data/data_16/09528.mp4",
+    "size_bytes": 758353,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976121739981405,
+    "frames": 49,
+    "duration": 2.0437
+   },
+   {
+    "archivo": "09538.mp4",
+    "filepath": "data/data_16/09538.mp4",
+    "size_bytes": 767137,
+    "width": 720,
+    "height": 400,
+    "fps": 30.299673622787065,
+    "frames": 92,
+    "duration": 3.036336
+   },
+   {
+    "archivo": "69261.mp4",
+    "filepath": "data/data_117/69261.mp4",
+    "size_bytes": 2801980,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 67,
+    "duration": 2.235567
+   }
+  ],
+  "come": [
+   {
+    "archivo": "11882.mp4",
+    "filepath": "data/data_20/11882.mp4",
+    "size_bytes": 44837,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 44,
+    "duration": 1.468135
+   },
+   {
+    "archivo": "11876.mp4",
+    "filepath": "data/data_20/11876.mp4",
+    "size_bytes": 55477,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97002997002997,
+    "frames": 52,
+    "duration": 1.735067
+   },
+   {
+    "archivo": "11877.mp4",
+    "filepath": "data/data_20/11877.mp4",
+    "size_bytes": 490893,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976117906085705,
+    "frames": 34,
+    "duration": 1.418078
+   },
+   {
+    "archivo": "11878.mp4",
+    "filepath": "data/data_20/11878.mp4",
+    "size_bytes": 641095,
+    "width": 640,
+    "height": 480,
+    "fps": 29.996774540372,
+    "frames": 93,
+    "duration": 3.100333
+   },
+   {
+    "archivo": "11884.mp4",
+    "filepath": "data/data_20/11884.mp4",
+    "size_bytes": 802869,
+    "width": 720,
+    "height": 400,
+    "fps": 30.33144977650333,
+    "frames": 84,
+    "duration": 2.769403
+   },
+   {
+    "archivo": "69275.mp4",
+    "filepath": "data/data_118/69275.mp4",
+    "size_bytes": 3601188,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 86,
+    "duration": 2.869533
+   }
+  ],
+  "computer": [
+   {
+    "archivo": "12327.mp4",
+    "filepath": "data/data_21/12327.mp4",
+    "size_bytes": 42650,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 46,
+    "duration": 1.534868
+   },
+   {
+    "archivo": "12326.mp4",
+    "filepath": "data/data_21/12326.mp4",
+    "size_bytes": 77235,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 73,
+    "duration": 2.435769
+   },
+   {
+    "archivo": "12328.mp4",
+    "filepath": "data/data_21/12328.mp4",
+    "size_bytes": 95228,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 88,
+    "duration": 2.93627
+   },
+   {
+    "archivo": "12311.mp4",
+    "filepath": "data/data_21/12311.mp4",
+    "size_bytes": 169050,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 72,
+    "duration": 2.402402
+   },
+   {
+    "archivo": "12319.mp4",
+    "filepath": "data/data_21/12319.mp4",
+    "size_bytes": 462198,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 40,
+    "duration": 1.334667
+   },
+   {
+    "archivo": "12316.mp4",
+    "filepath": "data/data_21/12316.mp4",
+    "size_bytes": 521127,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 43,
+    "duration": 1.434767
+   },
+   {
+    "archivo": "12318.mp4",
+    "filepath": "data/data_21/12318.mp4",
+    "size_bytes": 549531,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 45,
+    "duration": 1.5015
+   },
+   {
+    "archivo": "12314.mp4",
+    "filepath": "data/data_21/12314.mp4",
+    "size_bytes": 552526,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 43,
+    "duration": 1.434767
+   },
+   {
+    "archivo": "12317.mp4",
+    "filepath": "data/data_21/12317.mp4",
+    "size_bytes": 622056,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 53,
+    "duration": 1.768433
+   },
+   {
+    "archivo": "12313.mp4",
+    "filepath": "data/data_21/12313.mp4",
+    "size_bytes": 669031,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 81,
+    "duration": 2.7027
+   },
+   {
+    "archivo": "12320.mp4",
+    "filepath": "data/data_21/12320.mp4",
+    "size_bytes": 721394,
+    "width": 640,
+    "height": 480,
+    "fps": 29.99705911185178,
+    "frames": 102,
+    "duration": 3.400333
+   },
+   {
+    "archivo": "12312.mp4",
+    "filepath": "data/data_21/12312.mp4",
+    "size_bytes": 732604,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 101,
+    "duration": 3.370033
+   },
+   {
+    "archivo": "12315.mp4",
+    "filepath": "data/data_21/12315.mp4",
+    "size_bytes": 803372,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 57,
+    "duration": 1.9019
+   },
+   {
+    "archivo": "12338.mp4",
+    "filepath": "data/data_21/12338.mp4",
+    "size_bytes": 955561,
+    "width": 720,
+    "height": 400,
+    "fps": 30.2530212549175,
+    "frames": 107,
+    "duration": 3.536837
+   }
+  ],
+  "doctor": [
+   {
+    "archivo": "17019.mp4",
+    "filepath": "data/data_29/17019.mp4",
+    "size_bytes": 45575,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 48,
+    "duration": 1.601602
+   },
+   {
+    "archivo": "17020.mp4",
+    "filepath": "data/data_29/17020.mp4",
+    "size_bytes": 54008,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 55,
+    "duration": 1.835169
+   },
+   {
+    "archivo": "17013.mp4",
+    "filepath": "data/data_29/17013.mp4",
+    "size_bytes": 70740,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 74,
+    "duration": 2.96
+   },
+   {
+    "archivo": "65503.mp4",
+    "filepath": "data/data_110/65503.mp4",
+    "size_bytes": 109006,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976023976023978,
+    "frames": 48,
+    "duration": 2.002
+   },
+   {
+    "archivo": "65504.mp4",
+    "filepath": "data/data_110/65504.mp4",
+    "size_bytes": 112898,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976023976023978,
+    "frames": 48,
+    "duration": 2.002
+   },
+   {
+    "archivo": "17016.mp4",
+    "filepath": "data/data_29/17016.mp4",
+    "size_bytes": 283562,
+    "width": 854,
+    "height": 480,
+    "fps": 29.97002997002997,
+    "frames": 105,
+    "duration": 3.5035
+   },
+   {
+    "archivo": "17014.mp4",
+    "filepath": "data/data_29/17014.mp4",
+    "size_bytes": 322845,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 88,
+    "duration": 2.93627
+   },
+   {
+    "archivo": "17015.mp4",
+    "filepath": "data/data_29/17015.mp4",
+    "size_bytes": 388470,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 109,
+    "duration": 3.63697
+   },
+   {
+    "archivo": "17017.mp4",
+    "filepath": "data/data_29/17017.mp4",
+    "size_bytes": 621431,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 85,
+    "duration": 2.833333
+   },
+   {
+    "archivo": "17026.mp4",
+    "filepath": "data/data_29/17026.mp4",
+    "size_bytes": 914711,
+    "width": 720,
+    "height": 400,
+    "fps": 30.264120236472905,
+    "frames": 103,
+    "duration": 3.40337
+   }
+  ],
+  "dog": [
+   {
+    "archivo": "17091.mp4",
+    "filepath": "data/data_29/17091.mp4",
+    "size_bytes": 43317,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 47,
+    "duration": 1.568235
+   },
+   {
+    "archivo": "17090.mp4",
+    "filepath": "data/data_29/17090.mp4",
+    "size_bytes": 48625,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 52,
+    "duration": 1.735068
+   },
+   {
+    "archivo": "17084.mp4",
+    "filepath": "data/data_29/17084.mp4",
+    "size_bytes": 48754,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 58,
+    "duration": 2.32
+   },
+   {
+    "archivo": "17083.mp4",
+    "filepath": "data/data_29/17083.mp4",
+    "size_bytes": 50027,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 62,
+    "duration": 2.48
+   },
+   {
+    "archivo": "65507.mp4",
+    "filepath": "data/data_110/65507.mp4",
+    "size_bytes": 122116,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976108018676126,
+    "frames": 57,
+    "duration": 2.377367
+   },
+   {
+    "archivo": "65506.mp4",
+    "filepath": "data/data_110/65506.mp4",
+    "size_bytes": 239201,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976045266773465,
+    "frames": 75,
+    "duration": 3.128122
+   },
+   {
+    "archivo": "17086.mp4",
+    "filepath": "data/data_29/17086.mp4",
+    "size_bytes": 242231,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 68,
+    "duration": 2.268936
+   },
+   {
+    "archivo": "17085.mp4",
+    "filepath": "data/data_29/17085.mp4",
+    "size_bytes": 513494,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 77,
+    "duration": 2.569233
+   },
+   {
+    "archivo": "17087.mp4",
+    "filepath": "data/data_29/17087.mp4",
+    "size_bytes": 657448,
+    "width": 640,
+    "height": 480,
+    "fps": 29.99687532548693,
+    "frames": 96,
+    "duration": 3.200333
+   },
+   {
+    "archivo": "17097.mp4",
+    "filepath": "data/data_29/17097.mp4",
+    "size_bytes": 824297,
+    "width": 720,
+    "height": 400,
+    "fps": 30.318840916754844,
+    "frames": 87,
+    "duration": 2.869503
+   },
+   {
+    "archivo": "69298.mp4",
+    "filepath": "data/data_118/69298.mp4",
+    "size_bytes": 3086291,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 81,
+    "duration": 2.7027
+   }
+  ],
+  "drink": [
+   {
+    "archivo": "17724.mp4",
+    "filepath": "data/data_30/17724.mp4",
+    "size_bytes": 27816,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 30,
+    "duration": 1.001001
+   },
+   {
+    "archivo": "17720.mp4",
+    "filepath": "data/data_30/17720.mp4",
+    "size_bytes": 37526,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 41,
+    "duration": 1.368035
+   },
+   {
+    "archivo": "17721.mp4",
+    "filepath": "data/data_30/17721.mp4",
+    "size_bytes": 45214,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 49,
+    "duration": 1.634968
+   },
+   {
+    "archivo": "17722.mp4",
+    "filepath": "data/data_30/17722.mp4",
+    "size_bytes": 45214,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 49,
+    "duration": 1.634968
+   },
+   {
+    "archivo": "17723.mp4",
+    "filepath": "data/data_30/17723.mp4",
+    "size_bytes": 59623,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 60,
+    "duration": 2.002002
+   },
+   {
+    "archivo": "65539.mp4",
+    "filepath": "data/data_110/65539.mp4",
+    "size_bytes": 73793,
+    "width": 656,
+    "height": 370,
+    "fps": 23.97616914097503,
+    "frames": 44,
+    "duration": 1.835156
+   },
+   {
+    "archivo": "65540.mp4",
+    "filepath": "data/data_110/65540.mp4",
+    "size_bytes": 79092,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976093402520384,
+    "frames": 46,
+    "duration": 1.918578
+   },
+   {
+    "archivo": "17709.mp4",
+    "filepath": "data/data_30/17709.mp4",
+    "size_bytes": 91176,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 105,
+    "duration": 4.2
+   },
+   {
+    "archivo": "17711.mp4",
+    "filepath": "data/data_30/17711.mp4",
+    "size_bytes": 175030,
+    "width": 854,
+    "height": 480,
+    "fps": 29.97002997002997,
+    "frames": 81,
+    "duration": 2.7027
+   },
+   {
+    "archivo": "17710.mp4",
+    "filepath": "data/data_30/17710.mp4",
+    "size_bytes": 248593,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 70,
+    "duration": 2.335669
+   },
+   {
+    "archivo": "17713.mp4",
+    "filepath": "data/data_30/17713.mp4",
+    "size_bytes": 620618,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 91,
+    "duration": 3.033333
+   },
+   {
+    "archivo": "17712.mp4",
+    "filepath": "data/data_30/17712.mp4",
+    "size_bytes": 634610,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976061111076692,
+    "frames": 43,
+    "duration": 1.793456
+   },
+   {
+    "archivo": "17734.mp4",
+    "filepath": "data/data_30/17734.mp4",
+    "size_bytes": 843526,
+    "width": 720,
+    "height": 400,
+    "fps": 30.31091262400709,
+    "frames": 89,
+    "duration": 2.936236
+   },
+   {
+    "archivo": "17733.mp4",
+    "filepath": "data/data_30/17733.mp4",
+    "size_bytes": 858794,
+    "width": 720,
+    "height": 400,
+    "fps": 30.296090174893205,
+    "frames": 93,
+    "duration": 3.069703
+   },
+   {
+    "archivo": "69302.mp4",
+    "filepath": "data/data_118/69302.mp4",
+    "size_bytes": 6212215,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 77,
+    "duration": 2.569233
+   }
+  ],
+  "eat": [
+   {
+    "archivo": "18329.mp4",
+    "filepath": "data/data_32/18329.mp4",
+    "size_bytes": 49581,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 51,
+    "duration": 1.701702
+   },
+   {
+    "archivo": "18323.mp4",
+    "filepath": "data/data_32/18323.mp4",
+    "size_bytes": 90937,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 87,
+    "duration": 3.48
+   },
+   {
+    "archivo": "18324.mp4",
+    "filepath": "data/data_32/18324.mp4",
+    "size_bytes": 242581,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 67,
+    "duration": 2.235569
+   },
+   {
+    "archivo": "65601.mp4",
+    "filepath": "data/data_110/65601.mp4",
+    "size_bytes": 329407,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976102507664493,
+    "frames": 61,
+    "duration": 2.5442
+   },
+   {
+    "archivo": "18325.mp4",
+    "filepath": "data/data_32/18325.mp4",
+    "size_bytes": 490535,
+    "width": 640,
+    "height": 480,
+    "fps": 29.995833911956673,
+    "frames": 72,
+    "duration": 2.400333
+   },
+   {
+    "archivo": "18335.mp4",
+    "filepath": "data/data_32/18335.mp4",
+    "size_bytes": 771122,
+    "width": 720,
+    "height": 400,
+    "fps": 30.33144977650333,
+    "frames": 84,
+    "duration": 2.769403
+   },
+   {
+    "archivo": "69307.mp4",
+    "filepath": "data/data_118/69307.mp4",
+    "size_bytes": 2566247,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 61,
+    "duration": 2.035367
+   }
+  ],
+  "evening": [
+   {
+    "archivo": "19746.mp4",
+    "filepath": "data/data_34/19746.mp4",
+    "size_bytes": 41421,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 40,
+    "duration": 1.334668
+   },
+   {
+    "archivo": "19742.mp4",
+    "filepath": "data/data_34/19742.mp4",
+    "size_bytes": 78625,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 80,
+    "duration": 3.2
+   },
+   {
+    "archivo": "19743.mp4",
+    "filepath": "data/data_34/19743.mp4",
+    "size_bytes": 566372,
+    "width": 640,
+    "height": 480,
+    "fps": 29.996154339187285,
+    "frames": 78,
+    "duration": 2.600333
+   },
+   {
+    "archivo": "19748.mp4",
+    "filepath": "data/data_34/19748.mp4",
+    "size_bytes": 814761,
+    "width": 720,
+    "height": 400,
+    "fps": 30.314831204956377,
+    "frames": 88,
+    "duration": 2.90287
+   }
+  ],
+  "family": [
+   {
+    "archivo": "20987.mp4",
+    "filepath": "data/data_36/20987.mp4",
+    "size_bytes": 40126,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 41,
+    "duration": 1.368035
+   },
+   {
+    "archivo": "20986.mp4",
+    "filepath": "data/data_36/20986.mp4",
+    "size_bytes": 62159,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 61,
+    "duration": 2.035369
+   },
+   {
+    "archivo": "20979.mp4",
+    "filepath": "data/data_36/20979.mp4",
+    "size_bytes": 93709,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 81,
+    "duration": 3.24
+   },
+   {
+    "archivo": "65677.mp4",
+    "filepath": "data/data_111/65677.mp4",
+    "size_bytes": 177855,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976023976023978,
+    "frames": 68,
+    "duration": 2.836167
+   },
+   {
+    "archivo": "20981.mp4",
+    "filepath": "data/data_36/20981.mp4",
+    "size_bytes": 216028,
+    "width": 854,
+    "height": 480,
+    "fps": 29.97002997002997,
+    "frames": 78,
+    "duration": 2.6026
+   },
+   {
+    "archivo": "20978.mp4",
+    "filepath": "data/data_36/20978.mp4",
+    "size_bytes": 255195,
+    "width": 320,
+    "height": 180,
+    "fps": 24.0,
+    "frames": 101,
+    "duration": 4.208333
+   },
+   {
+    "archivo": "20980.mp4",
+    "filepath": "data/data_36/20980.mp4",
+    "size_bytes": 298311,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 83,
+    "duration": 2.769436
+   },
+   {
+    "archivo": "20982.mp4",
+    "filepath": "data/data_36/20982.mp4",
+    "size_bytes": 510576,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976023976023978,
+    "frames": 36,
+    "duration": 1.5015
+   },
+   {
+    "archivo": "20983.mp4",
+    "filepath": "data/data_36/20983.mp4",
+    "size_bytes": 637604,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 88,
+    "duration": 2.933333
+   },
+   {
+    "archivo": "20992.mp4",
+    "filepath": "data/data_36/20992.mp4",
+    "size_bytes": 762775,
+    "width": 720,
+    "height": 400,
+    "fps": 30.33585775436286,
+    "frames": 83,
+    "duration": 2.736036
+   },
+   {
+    "archivo": "69316.mp4",
+    "filepath": "data/data_118/69316.mp4",
+    "size_bytes": 4068116,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 85,
+    "duration": 2.836167
+   }
+  ],
+  "feel": [
+   {
+    "archivo": "21436.mp4",
+    "filepath": "data/data_37/21436.mp4",
+    "size_bytes": 52603,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 53,
+    "duration": 1.768435
+   },
+   {
+    "archivo": "65696.mp4",
+    "filepath": "data/data_111/65696.mp4",
+    "size_bytes": 83245,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976057950642197,
+    "frames": 47,
+    "duration": 1.960289
+   },
+   {
+    "archivo": "21432.mp4",
+    "filepath": "data/data_37/21432.mp4",
+    "size_bytes": 108046,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 93,
+    "duration": 3.72
+   },
+   {
+    "archivo": "21434.mp4",
+    "filepath": "data/data_37/21434.mp4",
+    "size_bytes": 641193,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 94,
+    "duration": 3.133333
+   },
+   {
+    "archivo": "21433.mp4",
+    "filepath": "data/data_37/21433.mp4",
+    "size_bytes": 748262,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976061111076692,
+    "frames": 43,
+    "duration": 1.793456
+   },
+   {
+    "archivo": "21442.mp4",
+    "filepath": "data/data_37/21442.mp4",
+    "size_bytes": 753367,
+    "width": 720,
+    "height": 400,
+    "fps": 30.314831204956377,
+    "frames": 88,
+    "duration": 2.90287
+   },
+   {
+    "archivo": "69319.mp4",
+    "filepath": "data/data_118/69319.mp4",
+    "size_bytes": 3861551,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 93,
+    "duration": 3.1031
+   }
+  ],
+  "fish": [
+   {
+    "archivo": "22120.mp4",
+    "filepath": "data/data_38/22120.mp4",
+    "size_bytes": 36779,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 35,
+    "duration": 1.134468
+   },
+   {
+    "archivo": "22121.mp4",
+    "filepath": "data/data_38/22121.mp4",
+    "size_bytes": 52002,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 52,
+    "duration": 1.701702
+   },
+   {
+    "archivo": "65731.mp4",
+    "filepath": "data/data_111/65731.mp4",
+    "size_bytes": 85967,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976061111076692,
+    "frames": 43,
+    "duration": 1.793456
+   },
+   {
+    "archivo": "22114.mp4",
+    "filepath": "data/data_38/22114.mp4",
+    "size_bytes": 103307,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 86,
+    "duration": 3.44
+   },
+   {
+    "archivo": "22113.mp4",
+    "filepath": "data/data_38/22113.mp4",
+    "size_bytes": 241612,
+    "width": 320,
+    "height": 180,
+    "fps": 24.0,
+    "frames": 76,
+    "duration": 3.166667
+   },
+   {
+    "archivo": "22115.mp4",
+    "filepath": "data/data_38/22115.mp4",
+    "size_bytes": 494350,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 61,
+    "duration": 2.035367
+   },
+   {
+    "archivo": "22116.mp4",
+    "filepath": "data/data_38/22116.mp4",
+    "size_bytes": 540880,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.97613043014954,
+    "frames": 30,
+    "duration": 1.251244
+   },
+   {
+    "archivo": "22117.mp4",
+    "filepath": "data/data_38/22117.mp4",
+    "size_bytes": 550984,
+    "width": 640,
+    "height": 480,
+    "fps": 29.996154339187285,
+    "frames": 78,
+    "duration": 2.600333
+   },
+   {
+    "archivo": "22130.mp4",
+    "filepath": "data/data_38/22130.mp4",
+    "size_bytes": 817860,
+    "width": 720,
+    "height": 400,
+    "fps": 30.327146751747044,
+    "frames": 85,
+    "duration": 2.802769
+   },
+   {
+    "archivo": "69325.mp4",
+    "filepath": "data/data_118/69325.mp4",
+    "size_bytes": 2655737,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 94,
+    "duration": 3.136467
+   }
+  ],
+  "food": [
+   {
+    "archivo": "22748.mp4",
+    "filepath": "data/data_39/22748.mp4",
+    "size_bytes": 49581,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 51,
+    "duration": 1.701702
+   },
+   {
+    "archivo": "22743.mp4",
+    "filepath": "data/data_38/22743.mp4",
+    "size_bytes": 97546,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 85,
+    "duration": 3.4
+   },
+   {
+    "archivo": "22745.mp4",
+    "filepath": "data/data_38/22745.mp4",
+    "size_bytes": 112713,
+    "width": 640,
+    "height": 360,
+    "fps": 29.97002997002997,
+    "frames": 73,
+    "duration": 2.435
+   },
+   {
+    "archivo": "22744.mp4",
+    "filepath": "data/data_38/22744.mp4",
+    "size_bytes": 225897,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 64,
+    "duration": 2.135469
+   },
+   {
+    "archivo": "22746.mp4",
+    "filepath": "data/data_39/22746.mp4",
+    "size_bytes": 559848,
+    "width": 640,
+    "height": 480,
+    "fps": 29.996296753487226,
+    "frames": 81,
+    "duration": 2.700333
+   },
+   {
+    "archivo": "22750.mp4",
+    "filepath": "data/data_39/22750.mp4",
+    "size_bytes": 771122,
+    "width": 720,
+    "height": 400,
+    "fps": 30.33144977650333,
+    "frames": 84,
+    "duration": 2.769403
+   },
+   {
+    "archivo": "69330.mp4",
+    "filepath": "data/data_118/69330.mp4",
+    "size_bytes": 3448584,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 81,
+    "duration": 2.7027
+   }
+  ],
+  "friend": [
+   {
+    "archivo": "23574.mp4",
+    "filepath": "data/data_40/23574.mp4",
+    "size_bytes": 60276,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 59,
+    "duration": 1.968635
+   },
+   {
+    "archivo": "23568.mp4",
+    "filepath": "data/data_40/23568.mp4",
+    "size_bytes": 74576,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 80,
+    "duration": 3.2
+   },
+   {
+    "archivo": "65782.mp4",
+    "filepath": "data/data_111/65782.mp4",
+    "size_bytes": 146666,
+    "width": 656,
+    "height": 370,
+    "fps": 23.97608959831839,
+    "frames": 73,
+    "duration": 3.0447
+   },
+   {
+    "archivo": "23570.mp4",
+    "filepath": "data/data_40/23570.mp4",
+    "size_bytes": 353381,
+    "width": 854,
+    "height": 480,
+    "fps": 29.97002997002997,
+    "frames": 107,
+    "duration": 3.570233
+   },
+   {
+    "archivo": "23569.mp4",
+    "filepath": "data/data_40/23569.mp4",
+    "size_bytes": 363697,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 97,
+    "duration": 3.23657
+   },
+   {
+    "archivo": "23572.mp4",
+    "filepath": "data/data_40/23572.mp4",
+    "size_bytes": 551746,
+    "width": 640,
+    "height": 480,
+    "fps": 29.996154339187285,
+    "frames": 78,
+    "duration": 2.600333
+   },
+   {
+    "archivo": "23578.mp4",
+    "filepath": "data/data_40/23578.mp4",
+    "size_bytes": 905863,
+    "width": 720,
+    "height": 400,
+    "fps": 30.299673622787065,
+    "frames": 92,
+    "duration": 3.036336
+   }
+  ],
+  "go": [
+   {
+    "archivo": "24952.mp4",
+    "filepath": "data/data_42/24952.mp4",
+    "size_bytes": 30220,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 34,
+    "duration": 1.134468
+   },
+   {
+    "archivo": "24962.mp4",
+    "filepath": "data/data_42/24962.mp4",
+    "size_bytes": 39079,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 43,
+    "duration": 1.434768
+   },
+   {
+    "archivo": "24956.mp4",
+    "filepath": "data/data_42/24956.mp4",
+    "size_bytes": 43775,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 46,
+    "duration": 1.534868
+   },
+   {
+    "archivo": "24960.mp4",
+    "filepath": "data/data_42/24960.mp4",
+    "size_bytes": 44663,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 47,
+    "duration": 1.534868
+   },
+   {
+    "archivo": "24961.mp4",
+    "filepath": "data/data_42/24961.mp4",
+    "size_bytes": 44663,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 47,
+    "duration": 1.534868
+   },
+   {
+    "archivo": "24954.mp4",
+    "filepath": "data/data_42/24954.mp4",
+    "size_bytes": 61763,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 61,
+    "duration": 2.035369
+   },
+   {
+    "archivo": "24955.mp4",
+    "filepath": "data/data_42/24955.mp4",
+    "size_bytes": 61763,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 61,
+    "duration": 2.035369
+   },
+   {
+    "archivo": "65824.mp4",
+    "filepath": "data/data_112/65824.mp4",
+    "size_bytes": 106943,
+    "width": 656,
+    "height": 370,
+    "fps": 23.9761408159685,
+    "frames": 41,
+    "duration": 1.710033
+   },
+   {
+    "archivo": "24940.mp4",
+    "filepath": "data/data_42/24940.mp4",
+    "size_bytes": 116941,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 88,
+    "duration": 3.52
+   },
+   {
+    "archivo": "24943.mp4",
+    "filepath": "data/data_42/24943.mp4",
+    "size_bytes": 223376,
+    "width": 854,
+    "height": 480,
+    "fps": 29.97002997002997,
+    "frames": 61,
+    "duration": 2.035367
+   },
+   {
+    "archivo": "24941.mp4",
+    "filepath": "data/data_42/24941.mp4",
+    "size_bytes": 230002,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 66,
+    "duration": 2.202202
+   },
+   {
+    "archivo": "24946.mp4",
+    "filepath": "data/data_42/24946.mp4",
+    "size_bytes": 477608,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.97616914097503,
+    "frames": 33,
+    "duration": 1.376367
+   },
+   {
+    "archivo": "24947.mp4",
+    "filepath": "data/data_42/24947.mp4",
+    "size_bytes": 479083,
+    "width": 640,
+    "height": 480,
+    "fps": 29.995238850976037,
+    "frames": 63,
+    "duration": 2.100333
+   },
+   {
+    "archivo": "24973.mp4",
+    "filepath": "data/data_42/24973.mp4",
+    "size_bytes": 917277,
+    "width": 720,
+    "height": 400,
+    "fps": 30.250376171739923,
+    "frames": 108,
+    "duration": 3.570204
+   },
+   {
+    "archivo": "69345.mp4",
+    "filepath": "data/data_118/69345.mp4",
+    "size_bytes": 2941826,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 67,
+    "duration": 2.235567
+   }
+  ],
+  "good": [
+   {
+    "archivo": "25073.mp4",
+    "filepath": "data/data_42/25073.mp4",
+    "size_bytes": 33436,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 35,
+    "duration": 1.167835
+   },
+   {
+    "archivo": "25072.mp4",
+    "filepath": "data/data_42/25072.mp4",
+    "size_bytes": 50407,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 51,
+    "duration": 1.701702
+   },
+   {
+    "archivo": "25066.mp4",
+    "filepath": "data/data_42/25066.mp4",
+    "size_bytes": 64863,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 58,
+    "duration": 2.32
+   },
+   {
+    "archivo": "65835.mp4",
+    "filepath": "data/data_112/65835.mp4",
+    "size_bytes": 77047,
+    "width": 656,
+    "height": 370,
+    "fps": 23.9761408159685,
+    "frames": 41,
+    "duration": 1.710033
+   },
+   {
+    "archivo": "25068.mp4",
+    "filepath": "data/data_42/25068.mp4",
+    "size_bytes": 188582,
+    "width": 854,
+    "height": 480,
+    "fps": 29.97002997002997,
+    "frames": 60,
+    "duration": 2.002
+   },
+   {
+    "archivo": "25067.mp4",
+    "filepath": "data/data_42/25067.mp4",
+    "size_bytes": 301554,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 74,
+    "duration": 2.469136
+   },
+   {
+    "archivo": "25069.mp4",
+    "filepath": "data/data_42/25069.mp4",
+    "size_bytes": 335089,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976252093164867,
+    "frames": 21,
+    "duration": 0.875867
+   },
+   {
+    "archivo": "25070.mp4",
+    "filepath": "data/data_42/25070.mp4",
+    "size_bytes": 389157,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 52,
+    "duration": 1.733333
+   },
+   {
+    "archivo": "25076.mp4",
+    "filepath": "data/data_42/25076.mp4",
+    "size_bytes": 734012,
+    "width": 720,
+    "height": 400,
+    "fps": 30.322944975823244,
+    "frames": 86,
+    "duration": 2.836136
+   },
+   {
+    "archivo": "69347.mp4",
+    "filepath": "data/data_118/69347.mp4",
+    "size_bytes": 2170692,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 50,
+    "duration": 1.668333
+   }
+  ],
+  "goodbye": [
+   {
+    "archivo": "25051.mp4",
+    "filepath": "data/data_42/25051.mp4",
+    "size_bytes": 56377,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 56,
+    "duration": 1.868535
+   },
+   {
+    "archivo": "25049.mp4",
+    "filepath": "data/data_42/25049.mp4",
+    "size_bytes": 58168,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 61,
+    "duration": 2.035369
+   },
+   {
+    "archivo": "25052.mp4",
+    "filepath": "data/data_42/25052.mp4",
+    "size_bytes": 79530,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 74,
+    "duration": 2.469136
+   },
+   {
+    "archivo": "25055.mp4",
+    "filepath": "data/data_42/25055.mp4",
+    "size_bytes": 638904,
+    "width": 720,
+    "height": 400,
+    "fps": 30.33585775436286,
+    "frames": 83,
+    "duration": 2.736036
+   },
+   {
+    "archivo": "25044.mp4",
+    "filepath": "data/data_42/25044.mp4",
+    "size_bytes": 640920,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 54,
+    "duration": 1.8018
+   }
+  ],
+  "happy": [
+   {
+    "archivo": "26531.mp4",
+    "filepath": "data/data_44/26531.mp4",
+    "size_bytes": 65332,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 64,
+    "duration": 2.068735
+   },
+   {
+    "archivo": "26530.mp4",
+    "filepath": "data/data_44/26530.mp4",
+    "size_bytes": 66910,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 66,
+    "duration": 2.202202
+   },
+   {
+    "archivo": "26532.mp4",
+    "filepath": "data/data_44/26532.mp4",
+    "size_bytes": 71257,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 70,
+    "duration": 2.335669
+   },
+   {
+    "archivo": "26524.mp4",
+    "filepath": "data/data_44/26524.mp4",
+    "size_bytes": 83860,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 74,
+    "duration": 2.96
+   },
+   {
+    "archivo": "26525.mp4",
+    "filepath": "data/data_44/26525.mp4",
+    "size_bytes": 211662,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 55,
+    "duration": 1.835169
+   },
+   {
+    "archivo": "26526.mp4",
+    "filepath": "data/data_44/26526.mp4",
+    "size_bytes": 402689,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 80,
+    "duration": 2.669333
+   },
+   {
+    "archivo": "26527.mp4",
+    "filepath": "data/data_44/26527.mp4",
+    "size_bytes": 568060,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 82,
+    "duration": 2.733333
+   },
+   {
+    "archivo": "26537.mp4",
+    "filepath": "data/data_44/26537.mp4",
+    "size_bytes": 920198,
+    "width": 720,
+    "height": 400,
+    "fps": 30.296090174893205,
+    "frames": 93,
+    "duration": 3.069703
+   }
+  ],
+  "have": [
+   {
+    "archivo": "26773.mp4",
+    "filepath": "data/data_45/26773.mp4",
+    "size_bytes": 28184,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 27,
+    "duration": 0.900901
+   },
+   {
+    "archivo": "26766.mp4",
+    "filepath": "data/data_45/26766.mp4",
+    "size_bytes": 391528,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 48,
+    "duration": 1.6016
+   },
+   {
+    "archivo": "26768.mp4",
+    "filepath": "data/data_45/26768.mp4",
+    "size_bytes": 446675,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 61,
+    "duration": 2.033333
+   },
+   {
+    "archivo": "26767.mp4",
+    "filepath": "data/data_45/26767.mp4",
+    "size_bytes": 524832,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 45,
+    "duration": 1.5015
+   },
+   {
+    "archivo": "26779.mp4",
+    "filepath": "data/data_45/26779.mp4",
+    "size_bytes": 672499,
+    "width": 720,
+    "height": 400,
+    "fps": 30.417767429364616,
+    "frames": 68,
+    "duration": 2.235536
+   },
+   {
+    "archivo": "69360.mp4",
+    "filepath": "data/data_118/69360.mp4",
+    "size_bytes": 2810217,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 65,
+    "duration": 2.168833
+   }
+  ],
+  "hear": [
+   {
+    "archivo": "26951.mp4",
+    "filepath": "data/data_45/26951.mp4",
+    "size_bytes": 34790,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 37,
+    "duration": 1.234568
+   },
+   {
+    "archivo": "26952.mp4",
+    "filepath": "data/data_45/26952.mp4",
+    "size_bytes": 34790,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 37,
+    "duration": 1.234568
+   },
+   {
+    "archivo": "26950.mp4",
+    "filepath": "data/data_45/26950.mp4",
+    "size_bytes": 45504,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 48,
+    "duration": 1.534868
+   },
+   {
+    "archivo": "26943.mp4",
+    "filepath": "data/data_45/26943.mp4",
+    "size_bytes": 54877,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 63,
+    "duration": 2.52
+   },
+   {
+    "archivo": "26942.mp4",
+    "filepath": "data/data_45/26942.mp4",
+    "size_bytes": 194170,
+    "width": 320,
+    "height": 180,
+    "fps": 24.0,
+    "frames": 67,
+    "duration": 2.791667
+   },
+   {
+    "archivo": "26944.mp4",
+    "filepath": "data/data_45/26944.mp4",
+    "size_bytes": 483836,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976069599104893,
+    "frames": 35,
+    "duration": 1.459789
+   },
+   {
+    "archivo": "26946.mp4",
+    "filepath": "data/data_45/26946.mp4",
+    "size_bytes": 584351,
+    "width": 640,
+    "height": 480,
+    "fps": 29.996296753487226,
+    "frames": 81,
+    "duration": 2.700333
+   },
+   {
+    "archivo": "26945.mp4",
+    "filepath": "data/data_45/26945.mp4",
+    "size_bytes": 625443,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976108018676126,
+    "frames": 38,
+    "duration": 1.584911
+   },
+   {
+    "archivo": "26956.mp4",
+    "filepath": "data/data_45/26956.mp4",
+    "size_bytes": 778493,
+    "width": 720,
+    "height": 400,
+    "fps": 30.27303306094001,
+    "frames": 100,
+    "duration": 3.30327
+   }
+  ],
+  "hello": [
+   {
+    "archivo": "27177.mp4",
+    "filepath": "data/data_45/27177.mp4",
+    "size_bytes": 31148,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 31,
+    "duration": 1.034368
+   },
+   {
+    "archivo": "27173.mp4",
+    "filepath": "data/data_45/27173.mp4",
+    "size_bytes": 443620,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 58,
+    "duration": 1.933333
+   },
+   {
+    "archivo": "27172.mp4",
+    "filepath": "data/data_45/27172.mp4",
+    "size_bytes": 746854,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 69,
+    "duration": 2.3023
+   },
+   {
+    "archivo": "27184.mp4",
+    "filepath": "data/data_45/27184.mp4",
+    "size_bytes": 763502,
+    "width": 720,
+    "height": 400,
+    "fps": 30.299673622787065,
+    "frames": 92,
+    "duration": 3.036336
+   }
+  ],
+  "help": [
+   {
+    "archivo": "27215.mp4",
+    "filepath": "data/data_46/27215.mp4",
+    "size_bytes": 30403,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 30,
+    "duration": 1.001001
+   },
+   {
+    "archivo": "27213.mp4",
+    "filepath": "data/data_46/27213.mp4",
+    "size_bytes": 48262,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 50,
+    "duration": 1.668335
+   },
+   {
+    "archivo": "27216.mp4",
+    "filepath": "data/data_46/27216.mp4",
+    "size_bytes": 58140,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 55,
+    "duration": 1.801802
+   },
+   {
+    "archivo": "27214.mp4",
+    "filepath": "data/data_46/27214.mp4",
+    "size_bytes": 58422,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 53,
+    "duration": 1.768435
+   },
+   {
+    "archivo": "27217.mp4",
+    "filepath": "data/data_46/27217.mp4",
+    "size_bytes": 70070,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 64,
+    "duration": 2.135469
+   },
+   {
+    "archivo": "65891.mp4",
+    "filepath": "data/data_112/65891.mp4",
+    "size_bytes": 163858,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976051040542554,
+    "frames": 59,
+    "duration": 2.460789
+   },
+   {
+    "archivo": "65889.mp4",
+    "filepath": "data/data_112/65889.mp4",
+    "size_bytes": 172097,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976075485966692,
+    "frames": 62,
+    "duration": 2.585911
+   },
+   {
+    "archivo": "65890.mp4",
+    "filepath": "data/data_112/65890.mp4",
+    "size_bytes": 176622,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976051040542554,
+    "frames": 59,
+    "duration": 2.460789
+   },
+   {
+    "archivo": "27206.mp4",
+    "filepath": "data/data_46/27206.mp4",
+    "size_bytes": 252754,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 71,
+    "duration": 2.369036
+   },
+   {
+    "archivo": "27209.mp4",
+    "filepath": "data/data_46/27209.mp4",
+    "size_bytes": 456540,
+    "width": 640,
+    "height": 480,
+    "fps": 30.005085607730123,
+    "frames": 59,
+    "duration": 1.966333
+   },
+   {
+    "archivo": "27208.mp4",
+    "filepath": "data/data_46/27208.mp4",
+    "size_bytes": 516089,
+    "width": 640,
+    "height": 480,
+    "fps": 30.004412413590234,
+    "frames": 68,
+    "duration": 2.266333
+   },
+   {
+    "archivo": "27207.mp4",
+    "filepath": "data/data_46/27207.mp4",
+    "size_bytes": 599357,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 58,
+    "duration": 1.935267
+   },
+   {
+    "archivo": "27221.mp4",
+    "filepath": "data/data_46/27221.mp4",
+    "size_bytes": 793255,
+    "width": 720,
+    "height": 400,
+    "fps": 30.364741641337385,
+    "frames": 77,
+    "duration": 2.535836
+   },
+   {
+    "archivo": "69364.mp4",
+    "filepath": "data/data_118/69364.mp4",
+    "size_bytes": 6123752,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 75,
+    "duration": 2.5025
+   }
+  ],
+  "home": [
+   {
+    "archivo": "27770.mp4",
+    "filepath": "data/data_46/27770.mp4",
+    "size_bytes": 33144,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 35,
+    "duration": 1.167835
+   },
+   {
+    "archivo": "27766.mp4",
+    "filepath": "data/data_46/27766.mp4",
+    "size_bytes": 77680,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 65,
+    "duration": 2.6
+   },
+   {
+    "archivo": "27765.mp4",
+    "filepath": "data/data_46/27765.mp4",
+    "size_bytes": 245752,
+    "width": 320,
+    "height": 180,
+    "fps": 24.0,
+    "frames": 128,
+    "duration": 5.333333
+   },
+   {
+    "archivo": "27767.mp4",
+    "filepath": "data/data_46/27767.mp4",
+    "size_bytes": 314150,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 88,
+    "duration": 2.93627
+   },
+   {
+    "archivo": "27768.mp4",
+    "filepath": "data/data_46/27768.mp4",
+    "size_bytes": 505469,
+    "width": 640,
+    "height": 480,
+    "fps": 30.004225947316524,
+    "frames": 71,
+    "duration": 2.366333
+   },
+   {
+    "archivo": "27775.mp4",
+    "filepath": "data/data_47/27775.mp4",
+    "size_bytes": 729056,
+    "width": 720,
+    "height": 400,
+    "fps": 30.303336703741152,
+    "frames": 91,
+    "duration": 3.00297
+   },
+   {
+    "archivo": "69366.mp4",
+    "filepath": "data/data_118/69366.mp4",
+    "size_bytes": 2769379,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 65,
+    "duration": 2.168833
+   }
+  ],
+  "house": [
+   {
+    "archivo": "28164.mp4",
+    "filepath": "data/data_47/28164.mp4",
+    "size_bytes": 43839,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 47,
+    "duration": 1.568235
+   },
+   {
+    "archivo": "28159.mp4",
+    "filepath": "data/data_47/28159.mp4",
+    "size_bytes": 101130,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 73,
+    "duration": 2.92
+   },
+   {
+    "archivo": "28160.mp4",
+    "filepath": "data/data_47/28160.mp4",
+    "size_bytes": 243908,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 72,
+    "duration": 2.402402
+   },
+   {
+    "archivo": "28161.mp4",
+    "filepath": "data/data_47/28161.mp4",
+    "size_bytes": 572732,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976023976023978,
+    "frames": 44,
+    "duration": 1.835167
+   },
+   {
+    "archivo": "28162.mp4",
+    "filepath": "data/data_47/28162.mp4",
+    "size_bytes": 634470,
+    "width": 640,
+    "height": 480,
+    "fps": 30.003371165299473,
+    "frames": 89,
+    "duration": 2.966333
+   },
+   {
+    "archivo": "28169.mp4",
+    "filepath": "data/data_47/28169.mp4",
+    "size_bytes": 865169,
+    "width": 720,
+    "height": 400,
+    "fps": 30.322944975823244,
+    "frames": 86,
+    "duration": 2.836136
+   },
+   {
+    "archivo": "69369.mp4",
+    "filepath": "data/data_118/69369.mp4",
+    "size_bytes": 2752737,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 65,
+    "duration": 2.168833
+   }
+  ],
+  "know": [
+   {
+    "archivo": "31903.mp4",
+    "filepath": "data/data_52/31903.mp4",
+    "size_bytes": 51754,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 53,
+    "duration": 1.768435
+   },
+   {
+    "archivo": "31897.mp4",
+    "filepath": "data/data_52/31897.mp4",
+    "size_bytes": 64104,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 76,
+    "duration": 3.04
+   },
+   {
+    "archivo": "31898.mp4",
+    "filepath": "data/data_52/31898.mp4",
+    "size_bytes": 218328,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 62,
+    "duration": 2.068735
+   },
+   {
+    "archivo": "66002.mp4",
+    "filepath": "data/data_112/66002.mp4",
+    "size_bytes": 265419,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976055285962776,
+    "frames": 51,
+    "duration": 2.127122
+   },
+   {
+    "archivo": "31901.mp4",
+    "filepath": "data/data_52/31901.mp4",
+    "size_bytes": 367222,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 62,
+    "duration": 2.066667
+   },
+   {
+    "archivo": "31900.mp4",
+    "filepath": "data/data_52/31900.mp4",
+    "size_bytes": 477204,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 67,
+    "duration": 2.233333
+   },
+   {
+    "archivo": "31899.mp4",
+    "filepath": "data/data_52/31899.mp4",
+    "size_bytes": 769185,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976087848385877,
+    "frames": 50,
+    "duration": 2.085411
+   },
+   {
+    "archivo": "31909.mp4",
+    "filepath": "data/data_52/31909.mp4",
+    "size_bytes": 827547,
+    "width": 720,
+    "height": 400,
+    "fps": 30.354619931024757,
+    "frames": 79,
+    "duration": 2.602569
+   }
+  ],
+  "learn": [
+   {
+    "archivo": "32612.mp4",
+    "filepath": "data/data_53/32612.mp4",
+    "size_bytes": 33081,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 33,
+    "duration": 1.101101
+   },
+   {
+    "archivo": "32604.mp4",
+    "filepath": "data/data_53/32604.mp4",
+    "size_bytes": 76703,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 70,
+    "duration": 2.8
+   },
+   {
+    "archivo": "32605.mp4",
+    "filepath": "data/data_53/32605.mp4",
+    "size_bytes": 303182,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 84,
+    "duration": 2.802803
+   },
+   {
+    "archivo": "66024.mp4",
+    "filepath": "data/data_113/66024.mp4",
+    "size_bytes": 335979,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976049322158605,
+    "frames": 63,
+    "duration": 2.627622
+   },
+   {
+    "archivo": "32607.mp4",
+    "filepath": "data/data_53/32607.mp4",
+    "size_bytes": 385715,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.976023976023978,
+    "frames": 57,
+    "duration": 2.376667
+   },
+   {
+    "archivo": "32606.mp4",
+    "filepath": "data/data_53/32606.mp4",
+    "size_bytes": 654179,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976093402520384,
+    "frames": 46,
+    "duration": 1.918578
+   },
+   {
+    "archivo": "32616.mp4",
+    "filepath": "data/data_53/32616.mp4",
+    "size_bytes": 841684,
+    "width": 720,
+    "height": 400,
+    "fps": 30.33585775436286,
+    "frames": 83,
+    "duration": 2.736036
+   },
+   {
+    "archivo": "32608.mp4",
+    "filepath": "data/data_53/32608.mp4",
+    "size_bytes": 953519,
+    "width": 640,
+    "height": 480,
+    "fps": 29.99777794237464,
+    "frames": 135,
+    "duration": 4.500333
+   }
+  ],
+  "love": [
+   {
+    "archivo": "34129.mp4",
+    "filepath": "data/data_56/34129.mp4",
+    "size_bytes": 46635,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 48,
+    "duration": 1.568235
+   },
+   {
+    "archivo": "34128.mp4",
+    "filepath": "data/data_56/34128.mp4",
+    "size_bytes": 55614,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 54,
+    "duration": 1.801802
+   },
+   {
+    "archivo": "34127.mp4",
+    "filepath": "data/data_56/34127.mp4",
+    "size_bytes": 69685,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 66,
+    "duration": 2.202202
+   },
+   {
+    "archivo": "34123.mp4",
+    "filepath": "data/data_56/34123.mp4",
+    "size_bytes": 232109,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.976023976023978,
+    "frames": 34,
+    "duration": 1.418083
+   },
+   {
+    "archivo": "34121.mp4",
+    "filepath": "data/data_56/34121.mp4",
+    "size_bytes": 620127,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 81,
+    "duration": 2.7027
+   },
+   {
+    "archivo": "34137.mp4",
+    "filepath": "data/data_56/34137.mp4",
+    "size_bytes": 831751,
+    "width": 720,
+    "height": 400,
+    "fps": 30.33585775436286,
+    "frames": 83,
+    "duration": 2.736036
+   },
+   {
+    "archivo": "34124.mp4",
+    "filepath": "data/data_56/34124.mp4",
+    "size_bytes": 861942,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 121,
+    "duration": 4.033333
+   }
+  ],
+  "money": [
+   {
+    "archivo": "36654.mp4",
+    "filepath": "data/data_59/36654.mp4",
+    "size_bytes": 42693,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 44,
+    "duration": 1.468135
+   },
+   {
+    "archivo": "36648.mp4",
+    "filepath": "data/data_59/36648.mp4",
+    "size_bytes": 144069,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 74,
+    "duration": 2.469136
+   },
+   {
+    "archivo": "66138.mp4",
+    "filepath": "data/data_113/66138.mp4",
+    "size_bytes": 177145,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976108018676126,
+    "frames": 57,
+    "duration": 2.377367
+   },
+   {
+    "archivo": "36651.mp4",
+    "filepath": "data/data_59/36651.mp4",
+    "size_bytes": 258095,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.976023976023978,
+    "frames": 36,
+    "duration": 1.5015
+   },
+   {
+    "archivo": "36660.mp4",
+    "filepath": "data/data_59/36660.mp4",
+    "size_bytes": 745165,
+    "width": 720,
+    "height": 400,
+    "fps": 30.370004933399112,
+    "frames": 76,
+    "duration": 2.502469
+   },
+   {
+    "archivo": "36652.mp4",
+    "filepath": "data/data_59/36652.mp4",
+    "size_bytes": 771080,
+    "width": 640,
+    "height": 480,
+    "fps": 29.997222479400055,
+    "frames": 108,
+    "duration": 3.600333
+   }
+  ],
+  "morning": [
+   {
+    "archivo": "36863.mp4",
+    "filepath": "data/data_59/36863.mp4",
+    "size_bytes": 45959,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 48,
+    "duration": 1.601602
+   },
+   {
+    "archivo": "36857.mp4",
+    "filepath": "data/data_59/36857.mp4",
+    "size_bytes": 155546,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 77,
+    "duration": 2.569236
+   },
+   {
+    "archivo": "36858.mp4",
+    "filepath": "data/data_59/36858.mp4",
+    "size_bytes": 302571,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 80,
+    "duration": 2.669336
+   },
+   {
+    "archivo": "36859.mp4",
+    "filepath": "data/data_59/36859.mp4",
+    "size_bytes": 519102,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 56,
+    "duration": 1.868533
+   },
+   {
+    "archivo": "36860.mp4",
+    "filepath": "data/data_59/36860.mp4",
+    "size_bytes": 607959,
+    "width": 640,
+    "height": 480,
+    "fps": 30.00405460197324,
+    "frames": 74,
+    "duration": 2.466333
+   },
+   {
+    "archivo": "36866.mp4",
+    "filepath": "data/data_59/36866.mp4",
+    "size_bytes": 792738,
+    "width": 720,
+    "height": 400,
+    "fps": 30.359615059935845,
+    "frames": 78,
+    "duration": 2.569203
+   }
+  ],
+  "music": [
+   {
+    "archivo": "37370.mp4",
+    "filepath": "data/data_60/37370.mp4",
+    "size_bytes": 42276,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 42,
+    "duration": 1.401401
+   },
+   {
+    "archivo": "37369.mp4",
+    "filepath": "data/data_60/37369.mp4",
+    "size_bytes": 52773,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 52,
+    "duration": 1.735068
+   },
+   {
+    "archivo": "37363.mp4",
+    "filepath": "data/data_60/37363.mp4",
+    "size_bytes": 158504,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 72,
+    "duration": 2.402402
+   },
+   {
+    "archivo": "66156.mp4",
+    "filepath": "data/data_113/66156.mp4",
+    "size_bytes": 183492,
+    "width": 656,
+    "height": 370,
+    "fps": 23.97608311708814,
+    "frames": 81,
+    "duration": 3.378367
+   },
+   {
+    "archivo": "37367.mp4",
+    "filepath": "data/data_60/37367.mp4",
+    "size_bytes": 628608,
+    "width": 640,
+    "height": 480,
+    "fps": 29.996296753487226,
+    "frames": 81,
+    "duration": 2.700333
+   },
+   {
+    "archivo": "37365.mp4",
+    "filepath": "data/data_60/37365.mp4",
+    "size_bytes": 662177,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 63,
+    "duration": 2.1021
+   },
+   {
+    "archivo": "37364.mp4",
+    "filepath": "data/data_60/37364.mp4",
+    "size_bytes": 683614,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 93,
+    "duration": 3.1031
+   },
+   {
+    "archivo": "37373.mp4",
+    "filepath": "data/data_60/37373.mp4",
+    "size_bytes": 939290,
+    "width": 720,
+    "height": 400,
+    "fps": 30.2792812297034,
+    "frames": 98,
+    "duration": 3.236537
+   }
+  ],
+  "need": [
+   {
+    "archivo": "37886.mp4",
+    "filepath": "data/data_61/37886.mp4",
+    "size_bytes": 46958,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 48,
+    "duration": 1.534868
+   },
+   {
+    "archivo": "37881.mp4",
+    "filepath": "data/data_61/37881.mp4",
+    "size_bytes": 101641,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 103,
+    "duration": 4.12
+   },
+   {
+    "archivo": "37882.mp4",
+    "filepath": "data/data_61/37882.mp4",
+    "size_bytes": 306011,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 81,
+    "duration": 2.702703
+   },
+   {
+    "archivo": "37894.mp4",
+    "filepath": "data/data_61/37894.mp4",
+    "size_bytes": 665164,
+    "width": 720,
+    "height": 400,
+    "fps": 30.33585775436286,
+    "frames": 83,
+    "duration": 2.736036
+   },
+   {
+    "archivo": "37884.mp4",
+    "filepath": "data/data_61/37884.mp4",
+    "size_bytes": 677171,
+    "width": 640,
+    "height": 480,
+    "fps": 30.00315822718181,
+    "frames": 95,
+    "duration": 3.166333
+   },
+   {
+    "archivo": "37883.mp4",
+    "filepath": "data/data_61/37883.mp4",
+    "size_bytes": 953459,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976023976023978,
+    "frames": 56,
+    "duration": 2.335667
+   }
+  ],
+  "night": [
+   {
+    "archivo": "38341.mp4",
+    "filepath": "data/data_62/38341.mp4",
+    "size_bytes": 41421,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 40,
+    "duration": 1.334668
+   },
+   {
+    "archivo": "38336.mp4",
+    "filepath": "data/data_62/38336.mp4",
+    "size_bytes": 162961,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 78,
+    "duration": 2.602603
+   },
+   {
+    "archivo": "38337.mp4",
+    "filepath": "data/data_62/38337.mp4",
+    "size_bytes": 513540,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 56,
+    "duration": 1.868533
+   },
+   {
+    "archivo": "38338.mp4",
+    "filepath": "data/data_62/38338.mp4",
+    "size_bytes": 637284,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 82,
+    "duration": 2.733333
+   },
+   {
+    "archivo": "38345.mp4",
+    "filepath": "data/data_62/38345.mp4",
+    "size_bytes": 694343,
+    "width": 720,
+    "height": 400,
+    "fps": 30.34975126267421,
+    "frames": 80,
+    "duration": 2.635936
+   }
+  ],
+  "no": [
+   {
+    "archivo": "38532.mp4",
+    "filepath": "data/data_62/38532.mp4",
+    "size_bytes": 40718,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 45,
+    "duration": 1.501502
+   },
+   {
+    "archivo": "38534.mp4",
+    "filepath": "data/data_62/38534.mp4",
+    "size_bytes": 52549,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 53,
+    "duration": 1.768435
+   },
+   {
+    "archivo": "38533.mp4",
+    "filepath": "data/data_62/38533.mp4",
+    "size_bytes": 52981,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 54,
+    "duration": 1.801802
+   },
+   {
+    "archivo": "66183.mp4",
+    "filepath": "data/data_114/66183.mp4",
+    "size_bytes": 66674,
+    "width": 656,
+    "height": 370,
+    "fps": 29.97002997002997,
+    "frames": 68,
+    "duration": 2.268933
+   },
+   {
+    "archivo": "38524.mp4",
+    "filepath": "data/data_62/38524.mp4",
+    "size_bytes": 132145,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 80,
+    "duration": 2.669336
+   },
+   {
+    "archivo": "38525.mp4",
+    "filepath": "data/data_62/38525.mp4",
+    "size_bytes": 235098,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 65,
+    "duration": 2.168836
+   },
+   {
+    "archivo": "38530.mp4",
+    "filepath": "data/data_62/38530.mp4",
+    "size_bytes": 330351,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 53,
+    "duration": 1.766667
+   },
+   {
+    "archivo": "38527.mp4",
+    "filepath": "data/data_62/38527.mp4",
+    "size_bytes": 414089,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 46,
+    "duration": 1.534867
+   },
+   {
+    "archivo": "38544.mp4",
+    "filepath": "data/data_62/38544.mp4",
+    "size_bytes": 663837,
+    "width": 720,
+    "height": 400,
+    "fps": 30.33585775436286,
+    "frames": 83,
+    "duration": 2.736036
+   },
+   {
+    "archivo": "38529.mp4",
+    "filepath": "data/data_62/38529.mp4",
+    "size_bytes": 761615,
+    "width": 640,
+    "height": 480,
+    "fps": 30.002804000373867,
+    "frames": 107,
+    "duration": 3.566333
+   },
+   {
+    "archivo": "69411.mp4",
+    "filepath": "data/data_118/69411.mp4",
+    "size_bytes": 2788375,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 67,
+    "duration": 2.235567
+   }
+  ],
+  "phone": [
+   {
+    "archivo": "42428.mp4",
+    "filepath": "data/data_67/42428.mp4",
+    "size_bytes": 31867,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 33,
+    "duration": 1.101101
+   },
+   {
+    "archivo": "42424.mp4",
+    "filepath": "data/data_67/42424.mp4",
+    "size_bytes": 65565,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 76,
+    "duration": 3.04
+   },
+   {
+    "archivo": "42423.mp4",
+    "filepath": "data/data_67/42423.mp4",
+    "size_bytes": 65669,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 68,
+    "duration": 2.72
+   },
+   {
+    "archivo": "42425.mp4",
+    "filepath": "data/data_67/42425.mp4",
+    "size_bytes": 504548,
+    "width": 640,
+    "height": 480,
+    "fps": 29.995455234055445,
+    "frames": 66,
+    "duration": 2.200333
+   },
+   {
+    "archivo": "42434.mp4",
+    "filepath": "data/data_67/42434.mp4",
+    "size_bytes": 791982,
+    "width": 720,
+    "height": 400,
+    "fps": 30.318840916754844,
+    "frames": 87,
+    "duration": 2.869503
+   }
+  ],
+  "pizza": [
+   {
+    "archivo": "42969.mp4",
+    "filepath": "data/data_68/42969.mp4",
+    "size_bytes": 31729,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 34,
+    "duration": 1.134468
+   },
+   {
+    "archivo": "42967.mp4",
+    "filepath": "data/data_68/42967.mp4",
+    "size_bytes": 43514,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 45,
+    "duration": 1.468135
+   },
+   {
+    "archivo": "42956.mp4",
+    "filepath": "data/data_68/42956.mp4",
+    "size_bytes": 53567,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 64,
+    "duration": 2.56
+   },
+   {
+    "archivo": "42966.mp4",
+    "filepath": "data/data_68/42966.mp4",
+    "size_bytes": 81020,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 77,
+    "duration": 2.535869
+   },
+   {
+    "archivo": "66297.mp4",
+    "filepath": "data/data_114/66297.mp4",
+    "size_bytes": 148688,
+    "width": 656,
+    "height": 370,
+    "fps": 23.97608311708814,
+    "frames": 54,
+    "duration": 2.252244
+   },
+   {
+    "archivo": "42958.mp4",
+    "filepath": "data/data_68/42958.mp4",
+    "size_bytes": 505474,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 73,
+    "duration": 2.435767
+   },
+   {
+    "archivo": "42961.mp4",
+    "filepath": "data/data_68/42961.mp4",
+    "size_bytes": 562986,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976023976023978,
+    "frames": 40,
+    "duration": 1.668333
+   },
+   {
+    "archivo": "42960.mp4",
+    "filepath": "data/data_68/42960.mp4",
+    "size_bytes": 576390,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.97613043014954,
+    "frames": 30,
+    "duration": 1.251244
+   },
+   {
+    "archivo": "42962.mp4",
+    "filepath": "data/data_68/42962.mp4",
+    "size_bytes": 642233,
+    "width": 640,
+    "height": 480,
+    "fps": 29.996667036995888,
+    "frames": 90,
+    "duration": 3.000333
+   },
+   {
+    "archivo": "42959.mp4",
+    "filepath": "data/data_68/42959.mp4",
+    "size_bytes": 681556,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 103,
+    "duration": 3.436767
+   },
+   {
+    "archivo": "42977.mp4",
+    "filepath": "data/data_68/42977.mp4",
+    "size_bytes": 797859,
+    "width": 720,
+    "height": 400,
+    "fps": 30.307082102046092,
+    "frames": 90,
+    "duration": 2.969603
+   },
+   {
+    "archivo": "69431.mp4",
+    "filepath": "data/data_119/69431.mp4",
+    "size_bytes": 3506647,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 75,
+    "duration": 2.5025
+   }
+  ],
+  "please": [
+   {
+    "archivo": "43222.mp4",
+    "filepath": "data/data_69/43222.mp4",
+    "size_bytes": 46000,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 45,
+    "duration": 1.501502
+   },
+   {
+    "archivo": "43217.mp4",
+    "filepath": "data/data_69/43217.mp4",
+    "size_bytes": 300868,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 78,
+    "duration": 2.602603
+   },
+   {
+    "archivo": "43220.mp4",
+    "filepath": "data/data_69/43220.mp4",
+    "size_bytes": 489644,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 80,
+    "duration": 2.666667
+   },
+   {
+    "archivo": "43219.mp4",
+    "filepath": "data/data_69/43219.mp4",
+    "size_bytes": 601010,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0037504688086,
+    "frames": 80,
+    "duration": 2.666333
+   },
+   {
+    "archivo": "43218.mp4",
+    "filepath": "data/data_69/43218.mp4",
+    "size_bytes": 738344,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 65,
+    "duration": 2.168833
+   },
+   {
+    "archivo": "43226.mp4",
+    "filepath": "data/data_69/43226.mp4",
+    "size_bytes": 890000,
+    "width": 720,
+    "height": 400,
+    "fps": 30.307082102046092,
+    "frames": 90,
+    "duration": 2.969603
+   },
+   {
+    "archivo": "69434.mp4",
+    "filepath": "data/data_119/69434.mp4",
+    "size_bytes": 3575416,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 86,
+    "duration": 2.869533
+   }
+  ],
+  "rain": [
+   {
+    "archivo": "45998.mp4",
+    "filepath": "data/data_74/45998.mp4",
+    "size_bytes": 39377,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 42,
+    "duration": 1.334668
+   },
+   {
+    "archivo": "45995.mp4",
+    "filepath": "data/data_74/45995.mp4",
+    "size_bytes": 176359,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.976023976023978,
+    "frames": 28,
+    "duration": 1.166667
+   },
+   {
+    "archivo": "66369.mp4",
+    "filepath": "data/data_114/66369.mp4",
+    "size_bytes": 191521,
+    "width": 656,
+    "height": 370,
+    "fps": 23.97607236414568,
+    "frames": 66,
+    "duration": 2.752744
+   },
+   {
+    "archivo": "45993.mp4",
+    "filepath": "data/data_74/45993.mp4",
+    "size_bytes": 261627,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 97,
+    "duration": 3.23657
+   },
+   {
+    "archivo": "45996.mp4",
+    "filepath": "data/data_74/45996.mp4",
+    "size_bytes": 629073,
+    "width": 640,
+    "height": 480,
+    "fps": 29.996154339187285,
+    "frames": 78,
+    "duration": 2.600333
+   },
+   {
+    "archivo": "45994.mp4",
+    "filepath": "data/data_74/45994.mp4",
+    "size_bytes": 661295,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 78,
+    "duration": 2.6026
+   },
+   {
+    "archivo": "46001.mp4",
+    "filepath": "data/data_74/46001.mp4",
+    "size_bytes": 940256,
+    "width": 720,
+    "height": 400,
+    "fps": 30.296090174893205,
+    "frames": 93,
+    "duration": 3.069703
+   }
+  ],
+  "read": [
+   {
+    "archivo": "46272.mp4",
+    "filepath": "data/data_74/46272.mp4",
+    "size_bytes": 32658,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 35,
+    "duration": 1.134468
+   },
+   {
+    "archivo": "46266.mp4",
+    "filepath": "data/data_74/46266.mp4",
+    "size_bytes": 73018,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 73,
+    "duration": 2.92
+   },
+   {
+    "archivo": "46267.mp4",
+    "filepath": "data/data_74/46267.mp4",
+    "size_bytes": 543454,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 68,
+    "duration": 2.268933
+   },
+   {
+    "archivo": "46268.mp4",
+    "filepath": "data/data_74/46268.mp4",
+    "size_bytes": 604598,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.9761408159685,
+    "frames": 41,
+    "duration": 1.710033
+   },
+   {
+    "archivo": "46269.mp4",
+    "filepath": "data/data_74/46269.mp4",
+    "size_bytes": 691122,
+    "width": 640,
+    "height": 480,
+    "fps": 30.003261224046092,
+    "frames": 92,
+    "duration": 3.066333
+   },
+   {
+    "archivo": "46276.mp4",
+    "filepath": "data/data_74/46276.mp4",
+    "size_bytes": 868500,
+    "width": 720,
+    "height": 400,
+    "fps": 30.314831204956377,
+    "frames": 88,
+    "duration": 2.90287
+   }
+  ],
+  "run": [
+   {
+    "archivo": "48810.mp4",
+    "filepath": "data/data_79/48810.mp4",
+    "size_bytes": 32784,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 32,
+    "duration": 1.067734
+   },
+   {
+    "archivo": "48809.mp4",
+    "filepath": "data/data_79/48809.mp4",
+    "size_bytes": 51998,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 52,
+    "duration": 1.735068
+   },
+   {
+    "archivo": "48797.mp4",
+    "filepath": "data/data_79/48797.mp4",
+    "size_bytes": 144024,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 91,
+    "duration": 3.03637
+   },
+   {
+    "archivo": "48800.mp4",
+    "filepath": "data/data_79/48800.mp4",
+    "size_bytes": 161255,
+    "width": 640,
+    "height": 360,
+    "fps": 29.97002997002997,
+    "frames": 104,
+    "duration": 3.47
+   },
+   {
+    "archivo": "48798.mp4",
+    "filepath": "data/data_79/48798.mp4",
+    "size_bytes": 514088,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 64,
+    "duration": 2.135467
+   },
+   {
+    "archivo": "48801.mp4",
+    "filepath": "data/data_79/48801.mp4",
+    "size_bytes": 594215,
+    "width": 640,
+    "height": 480,
+    "fps": 30.00405460197324,
+    "frames": 74,
+    "duration": 2.466333
+   },
+   {
+    "archivo": "48827.mp4",
+    "filepath": "data/data_79/48827.mp4",
+    "size_bytes": 821109,
+    "width": 720,
+    "height": 400,
+    "fps": 30.33585775436286,
+    "frames": 83,
+    "duration": 2.736036
+   }
+  ],
+  "sad": [
+   {
+    "archivo": "48978.mp4",
+    "filepath": "data/data_79/48978.mp4",
+    "size_bytes": 31713,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 31,
+    "duration": 0.967634
+   },
+   {
+    "archivo": "48971.mp4",
+    "filepath": "data/data_79/48971.mp4",
+    "size_bytes": 158765,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 100,
+    "duration": 3.33667
+   },
+   {
+    "archivo": "48973.mp4",
+    "filepath": "data/data_79/48973.mp4",
+    "size_bytes": 229142,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.97620140009176,
+    "frames": 36,
+    "duration": 1.501489
+   },
+   {
+    "archivo": "48972.mp4",
+    "filepath": "data/data_79/48972.mp4",
+    "size_bytes": 292696,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 76,
+    "duration": 2.535869
+   },
+   {
+    "archivo": "48976.mp4",
+    "filepath": "data/data_79/48976.mp4",
+    "size_bytes": 634880,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 82,
+    "duration": 2.733333
+   },
+   {
+    "archivo": "48974.mp4",
+    "filepath": "data/data_79/48974.mp4",
+    "size_bytes": 853242,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 79,
+    "duration": 2.635967
+   },
+   {
+    "archivo": "48983.mp4",
+    "filepath": "data/data_79/48983.mp4",
+    "size_bytes": 957733,
+    "width": 720,
+    "height": 400,
+    "fps": 30.296090174893205,
+    "frames": 93,
+    "duration": 3.069703
+   },
+   {
+    "archivo": "69450.mp4",
+    "filepath": "data/data_119/69450.mp4",
+    "size_bytes": 3169860,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 76,
+    "duration": 2.535867
+   }
+  ],
+  "school": [
+   {
+    "archivo": "49602.mp4",
+    "filepath": "data/data_80/49602.mp4",
+    "size_bytes": 32978,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 33,
+    "duration": 1.101101
+   },
+   {
+    "archivo": "49595.mp4",
+    "filepath": "data/data_80/49595.mp4",
+    "size_bytes": 149653,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 95,
+    "duration": 3.169837
+   },
+   {
+    "archivo": "49596.mp4",
+    "filepath": "data/data_80/49596.mp4",
+    "size_bytes": 245855,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 67,
+    "duration": 2.235569
+   },
+   {
+    "archivo": "49598.mp4",
+    "filepath": "data/data_80/49598.mp4",
+    "size_bytes": 291689,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 55,
+    "duration": 1.835
+   },
+   {
+    "archivo": "49600.mp4",
+    "filepath": "data/data_80/49600.mp4",
+    "size_bytes": 349861,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 56,
+    "duration": 1.866667
+   },
+   {
+    "archivo": "49597.mp4",
+    "filepath": "data/data_80/49597.mp4",
+    "size_bytes": 451564,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976117906085705,
+    "frames": 34,
+    "duration": 1.418078
+   },
+   {
+    "archivo": "49599.mp4",
+    "filepath": "data/data_80/49599.mp4",
+    "size_bytes": 640886,
+    "width": 640,
+    "height": 480,
+    "fps": 30.003488777764858,
+    "frames": 86,
+    "duration": 2.866333
+   },
+   {
+    "archivo": "49606.mp4",
+    "filepath": "data/data_80/49606.mp4",
+    "size_bytes": 721001,
+    "width": 720,
+    "height": 400,
+    "fps": 30.318840916754844,
+    "frames": 87,
+    "duration": 2.869503
+   },
+   {
+    "archivo": "69455.mp4",
+    "filepath": "data/data_119/69455.mp4",
+    "size_bytes": 2934480,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 69,
+    "duration": 2.3023
+   }
+  ],
+  "see": [
+   {
+    "archivo": "50125.mp4",
+    "filepath": "data/data_81/50125.mp4",
+    "size_bytes": 29775,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 30,
+    "duration": 0.967634
+   },
+   {
+    "archivo": "50120.mp4",
+    "filepath": "data/data_81/50120.mp4",
+    "size_bytes": 92547,
+    "width": 320,
+    "height": 240,
+    "fps": 50.0,
+    "frames": 123,
+    "duration": 2.46
+   },
+   {
+    "archivo": "50122.mp4",
+    "filepath": "data/data_81/50122.mp4",
+    "size_bytes": 550761,
+    "width": 640,
+    "height": 480,
+    "fps": 29.995833911956673,
+    "frames": 72,
+    "duration": 2.400333
+   },
+   {
+    "archivo": "50128.mp4",
+    "filepath": "data/data_81/50128.mp4",
+    "size_bytes": 707937,
+    "width": 720,
+    "height": 400,
+    "fps": 30.370004933399112,
+    "frames": 76,
+    "duration": 2.502469
+   },
+   {
+    "archivo": "69460.mp4",
+    "filepath": "data/data_119/69460.mp4",
+    "size_bytes": 2840562,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 68,
+    "duration": 2.268933
+   }
+  ],
+  "sign": [
+   {
+    "archivo": "51628.mp4",
+    "filepath": "data/data_83/51628.mp4",
+    "size_bytes": 47936,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 50,
+    "duration": 1.668335
+   },
+   {
+    "archivo": "51614.mp4",
+    "filepath": "data/data_83/51614.mp4",
+    "size_bytes": 100465,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 90,
+    "duration": 3.6
+   },
+   {
+    "archivo": "66478.mp4",
+    "filepath": "data/data_115/66478.mp4",
+    "size_bytes": 156758,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976108018676126,
+    "frames": 57,
+    "duration": 2.377367
+   },
+   {
+    "archivo": "51615.mp4",
+    "filepath": "data/data_83/51615.mp4",
+    "size_bytes": 291281,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 74,
+    "duration": 2.469136
+   },
+   {
+    "archivo": "51616.mp4",
+    "filepath": "data/data_83/51616.mp4",
+    "size_bytes": 477103,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.97608311708814,
+    "frames": 27,
+    "duration": 1.126122
+   },
+   {
+    "archivo": "51617.mp4",
+    "filepath": "data/data_83/51617.mp4",
+    "size_bytes": 512123,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976061111076692,
+    "frames": 43,
+    "duration": 1.793456
+   },
+   {
+    "archivo": "51621.mp4",
+    "filepath": "data/data_83/51621.mp4",
+    "size_bytes": 769758,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 119,
+    "duration": 3.966667
+   },
+   {
+    "archivo": "51622.mp4",
+    "filepath": "data/data_83/51622.mp4",
+    "size_bytes": 769758,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 119,
+    "duration": 3.966667
+   },
+   {
+    "archivo": "51637.mp4",
+    "filepath": "data/data_83/51637.mp4",
+    "size_bytes": 837727,
+    "width": 720,
+    "height": 400,
+    "fps": 30.34975126267421,
+    "frames": 80,
+    "duration": 2.635936
+   }
+  ],
+  "sleep": [
+   {
+    "archivo": "52320.mp4",
+    "filepath": "data/data_85/52320.mp4",
+    "size_bytes": 61408,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 60,
+    "duration": 2.002002
+   },
+   {
+    "archivo": "52317.mp4",
+    "filepath": "data/data_85/52317.mp4",
+    "size_bytes": 230191,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.976023976023978,
+    "frames": 33,
+    "duration": 1.376375
+   },
+   {
+    "archivo": "52316.mp4",
+    "filepath": "data/data_85/52316.mp4",
+    "size_bytes": 508854,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 73,
+    "duration": 2.435767
+   },
+   {
+    "archivo": "52318.mp4",
+    "filepath": "data/data_85/52318.mp4",
+    "size_bytes": 643531,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 88,
+    "duration": 2.933333
+   },
+   {
+    "archivo": "52324.mp4",
+    "filepath": "data/data_85/52324.mp4",
+    "size_bytes": 749265,
+    "width": 720,
+    "height": 400,
+    "fps": 30.359615059935845,
+    "frames": 78,
+    "duration": 2.569203
+   },
+   {
+    "archivo": "69479.mp4",
+    "filepath": "data/data_119/69479.mp4",
+    "size_bytes": 4148061,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 97,
+    "duration": 3.236567
+   }
+  ],
+  "sorry": [
+   {
+    "archivo": "53370.mp4",
+    "filepath": "data/data_87/53370.mp4",
+    "size_bytes": 46951,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 44,
+    "duration": 1.434768
+   },
+   {
+    "archivo": "53371.mp4",
+    "filepath": "data/data_87/53371.mp4",
+    "size_bytes": 52587,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 51,
+    "duration": 1.701702
+   },
+   {
+    "archivo": "53365.mp4",
+    "filepath": "data/data_87/53365.mp4",
+    "size_bytes": 136535,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 118,
+    "duration": 4.72
+   },
+   {
+    "archivo": "66536.mp4",
+    "filepath": "data/data_115/66536.mp4",
+    "size_bytes": 154053,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976051040542554,
+    "frames": 59,
+    "duration": 2.460789
+   },
+   {
+    "archivo": "53366.mp4",
+    "filepath": "data/data_87/53366.mp4",
+    "size_bytes": 409869,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 110,
+    "duration": 3.670337
+   },
+   {
+    "archivo": "53367.mp4",
+    "filepath": "data/data_87/53367.mp4",
+    "size_bytes": 589042,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0037504688086,
+    "frames": 80,
+    "duration": 2.666333
+   },
+   {
+    "archivo": "53375.mp4",
+    "filepath": "data/data_87/53375.mp4",
+    "size_bytes": 709231,
+    "width": 720,
+    "height": 400,
+    "fps": 30.37541047851998,
+    "frames": 75,
+    "duration": 2.469102
+   }
+  ],
+  "speak": [
+   {
+    "archivo": "53622.mp4",
+    "filepath": "data/data_87/53622.mp4",
+    "size_bytes": 41058,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 45,
+    "duration": 1.501502
+   },
+   {
+    "archivo": "53623.mp4",
+    "filepath": "data/data_87/53623.mp4",
+    "size_bytes": 56200,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 56,
+    "duration": 1.868535
+   },
+   {
+    "archivo": "53620.mp4",
+    "filepath": "data/data_87/53620.mp4",
+    "size_bytes": 86006,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 90,
+    "duration": 3.6
+   },
+   {
+    "archivo": "53621.mp4",
+    "filepath": "data/data_87/53621.mp4",
+    "size_bytes": 659908,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 88,
+    "duration": 2.933333
+   },
+   {
+    "archivo": "53626.mp4",
+    "filepath": "data/data_87/53626.mp4",
+    "size_bytes": 756801,
+    "width": 720,
+    "height": 400,
+    "fps": 30.33144977650333,
+    "frames": 84,
+    "duration": 2.769403
+   }
+  ],
+  "student": [
+   {
+    "archivo": "55343.mp4",
+    "filepath": "data/data_90/55343.mp4",
+    "size_bytes": 57505,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 55,
+    "duration": 1.835169
+   },
+   {
+    "archivo": "55337.mp4",
+    "filepath": "data/data_90/55337.mp4",
+    "size_bytes": 145326,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 108,
+    "duration": 3.603604
+   },
+   {
+    "archivo": "55338.mp4",
+    "filepath": "data/data_90/55338.mp4",
+    "size_bytes": 240975,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 69,
+    "duration": 2.302302
+   },
+   {
+    "archivo": "55339.mp4",
+    "filepath": "data/data_90/55339.mp4",
+    "size_bytes": 244030,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 67,
+    "duration": 2.235569
+   },
+   {
+    "archivo": "55341.mp4",
+    "filepath": "data/data_90/55341.mp4",
+    "size_bytes": 485318,
+    "width": 640,
+    "height": 480,
+    "fps": 29.996000533262233,
+    "frames": 75,
+    "duration": 2.500333
+   },
+   {
+    "archivo": "55340.mp4",
+    "filepath": "data/data_90/55340.mp4",
+    "size_bytes": 581796,
+    "width": 640,
+    "height": 480,
+    "fps": 29.996154339187285,
+    "frames": 78,
+    "duration": 2.600333
+   },
+   {
+    "archivo": "55348.mp4",
+    "filepath": "data/data_90/55348.mp4",
+    "size_bytes": 821570,
+    "width": 720,
+    "height": 400,
+    "fps": 30.359615059935845,
+    "frames": 78,
+    "duration": 2.569203
+   },
+   {
+    "archivo": "69494.mp4",
+    "filepath": "data/data_119/69494.mp4",
+    "size_bytes": 3956968,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 93,
+    "duration": 3.1031
+   }
+  ],
+  "sun": [
+   {
+    "archivo": "55808.mp4",
+    "filepath": "data/data_91/55808.mp4",
+    "size_bytes": 52335,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 53,
+    "duration": 1.701702
+   },
+   {
+    "archivo": "55803.mp4",
+    "filepath": "data/data_91/55803.mp4",
+    "size_bytes": 288674,
+    "width": 320,
+    "height": 180,
+    "fps": 24.0,
+    "frames": 125,
+    "duration": 5.208333
+   },
+   {
+    "archivo": "55805.mp4",
+    "filepath": "data/data_91/55805.mp4",
+    "size_bytes": 296178,
+    "width": 1280,
+    "height": 720,
+    "fps": 23.976023976023978,
+    "frames": 38,
+    "duration": 1.584917
+   },
+   {
+    "archivo": "55804.mp4",
+    "filepath": "data/data_91/55804.mp4",
+    "size_bytes": 618590,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 93,
+    "duration": 3.1031
+   },
+   {
+    "archivo": "55806.mp4",
+    "filepath": "data/data_91/55806.mp4",
+    "size_bytes": 625913,
+    "width": 640,
+    "height": 480,
+    "fps": 29.996296753487226,
+    "frames": 81,
+    "duration": 2.700333
+   },
+   {
+    "archivo": "55814.mp4",
+    "filepath": "data/data_91/55814.mp4",
+    "size_bytes": 803117,
+    "width": 720,
+    "height": 400,
+    "fps": 30.307082102046092,
+    "frames": 90,
+    "duration": 2.969603
+   }
+  ],
+  "teacher": [
+   {
+    "archivo": "57045.mp4",
+    "filepath": "data/data_93/57045.mp4",
+    "size_bytes": 52286,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 51,
+    "duration": 1.701702
+   },
+   {
+    "archivo": "57044.mp4",
+    "filepath": "data/data_93/57044.mp4",
+    "size_bytes": 58919,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 57,
+    "duration": 1.901902
+   },
+   {
+    "archivo": "57039.mp4",
+    "filepath": "data/data_93/57039.mp4",
+    "size_bytes": 237328,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 68,
+    "duration": 2.268936
+   },
+   {
+    "archivo": "66593.mp4",
+    "filepath": "data/data_116/66593.mp4",
+    "size_bytes": 288274,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976093402520384,
+    "frames": 69,
+    "duration": 2.877867
+   },
+   {
+    "archivo": "57042.mp4",
+    "filepath": "data/data_93/57042.mp4",
+    "size_bytes": 485836,
+    "width": 640,
+    "height": 480,
+    "fps": 29.995833911956673,
+    "frames": 72,
+    "duration": 2.400333
+   },
+   {
+    "archivo": "57040.mp4",
+    "filepath": "data/data_93/57040.mp4",
+    "size_bytes": 520895,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976064919806554,
+    "frames": 39,
+    "duration": 1.626622
+   },
+   {
+    "archivo": "57041.mp4",
+    "filepath": "data/data_93/57041.mp4",
+    "size_bytes": 782579,
+    "width": 640,
+    "height": 480,
+    "fps": 30.00306153689152,
+    "frames": 98,
+    "duration": 3.266333
+   },
+   {
+    "archivo": "57051.mp4",
+    "filepath": "data/data_93/57051.mp4",
+    "size_bytes": 952183,
+    "width": 720,
+    "height": 400,
+    "fps": 30.299673622787065,
+    "frames": 92,
+    "duration": 3.036336
+   }
+  ],
+  "think": [
+   {
+    "archivo": "57977.mp4",
+    "filepath": "data/data_96/57977.mp4",
+    "size_bytes": 35581,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 34,
+    "duration": 1.134468
+   },
+   {
+    "archivo": "57973.mp4",
+    "filepath": "data/data_96/57973.mp4",
+    "size_bytes": 125221,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 82,
+    "duration": 2.736069
+   },
+   {
+    "archivo": "66609.mp4",
+    "filepath": "data/data_116/66609.mp4",
+    "size_bytes": 231619,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976102507664493,
+    "frames": 61,
+    "duration": 2.5442
+   },
+   {
+    "archivo": "57975.mp4",
+    "filepath": "data/data_96/57975.mp4",
+    "size_bytes": 594297,
+    "width": 640,
+    "height": 480,
+    "fps": 30.003896609949344,
+    "frames": 77,
+    "duration": 2.566333
+   },
+   {
+    "archivo": "57974.mp4",
+    "filepath": "data/data_96/57974.mp4",
+    "size_bytes": 596041,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.97616914097503,
+    "frames": 33,
+    "duration": 1.376367
+   },
+   {
+    "archivo": "57982.mp4",
+    "filepath": "data/data_96/57982.mp4",
+    "size_bytes": 652879,
+    "width": 720,
+    "height": 400,
+    "fps": 30.404788475195293,
+    "frames": 70,
+    "duration": 2.302269
+   },
+   {
+    "archivo": "69505.mp4",
+    "filepath": "data/data_119/69505.mp4",
+    "size_bytes": 3614696,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 82,
+    "duration": 2.736067
+   }
+  ],
+  "time": [
+   {
+    "archivo": "58503.mp4",
+    "filepath": "data/data_96/58503.mp4",
+    "size_bytes": 31122,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 30,
+    "duration": 0.967634
+   },
+   {
+    "archivo": "58502.mp4",
+    "filepath": "data/data_96/58502.mp4",
+    "size_bytes": 59574,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 61,
+    "duration": 2.035369
+   },
+   {
+    "archivo": "66644.mp4",
+    "filepath": "data/data_116/66644.mp4",
+    "size_bytes": 182337,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976023976023978,
+    "frames": 76,
+    "duration": 3.169833
+   },
+   {
+    "archivo": "58498.mp4",
+    "filepath": "data/data_96/58498.mp4",
+    "size_bytes": 261989,
+    "width": 854,
+    "height": 480,
+    "fps": 29.97002997002997,
+    "frames": 75,
+    "duration": 2.5025
+   },
+   {
+    "archivo": "58497.mp4",
+    "filepath": "data/data_96/58497.mp4",
+    "size_bytes": 401205,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 114,
+    "duration": 3.803804
+   },
+   {
+    "archivo": "58499.mp4",
+    "filepath": "data/data_96/58499.mp4",
+    "size_bytes": 614905,
+    "width": 640,
+    "height": 480,
+    "fps": 30.003896609949344,
+    "frames": 77,
+    "duration": 2.566333
+   },
+   {
+    "archivo": "58508.mp4",
+    "filepath": "data/data_96/58508.mp4",
+    "size_bytes": 753067,
+    "width": 720,
+    "height": 400,
+    "fps": 30.370004933399112,
+    "frames": 76,
+    "duration": 2.502469
+   },
+   {
+    "archivo": "69511.mp4",
+    "filepath": "data/data_119/69511.mp4",
+    "size_bytes": 2748896,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 61,
+    "duration": 2.035367
+   }
+  ],
+  "tired": [
+   {
+    "archivo": "58589.mp4",
+    "filepath": "data/data_96/58589.mp4",
+    "size_bytes": 180017,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 99,
+    "duration": 3.303303
+   },
+   {
+    "archivo": "58591.mp4",
+    "filepath": "data/data_96/58591.mp4",
+    "size_bytes": 310778,
+    "width": 854,
+    "height": 480,
+    "fps": 29.97002997002997,
+    "frames": 83,
+    "duration": 2.769433
+   },
+   {
+    "archivo": "58593.mp4",
+    "filepath": "data/data_96/58593.mp4",
+    "size_bytes": 391074,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 33,
+    "duration": 1.1011
+   },
+   {
+    "archivo": "58590.mp4",
+    "filepath": "data/data_96/58590.mp4",
+    "size_bytes": 648299,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 85,
+    "duration": 2.836167
+   },
+   {
+    "archivo": "58600.mp4",
+    "filepath": "data/data_96/58600.mp4",
+    "size_bytes": 672842,
+    "width": 720,
+    "height": 400,
+    "fps": 30.431545100693857,
+    "frames": 66,
+    "duration": 2.168802
+   },
+   {
+    "archivo": "58594.mp4",
+    "filepath": "data/data_96/58594.mp4",
+    "size_bytes": 690640,
+    "width": 640,
+    "height": 480,
+    "fps": 30.003488777764858,
+    "frames": 86,
+    "duration": 2.866333
+   },
+   {
+    "archivo": "58592.mp4",
+    "filepath": "data/data_96/58592.mp4",
+    "size_bytes": 737824,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 65,
+    "duration": 2.168833
+   }
+  ],
+  "today": [
+   {
+    "archivo": "58684.mp4",
+    "filepath": "data/data_97/58684.mp4",
+    "size_bytes": 31989,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 34,
+    "duration": 1.134468
+   },
+   {
+    "archivo": "58683.mp4",
+    "filepath": "data/data_97/58683.mp4",
+    "size_bytes": 34430,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 37,
+    "duration": 1.167835
+   },
+   {
+    "archivo": "58682.mp4",
+    "filepath": "data/data_97/58682.mp4",
+    "size_bytes": 41368,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 42,
+    "duration": 1.401401
+   },
+   {
+    "archivo": "58681.mp4",
+    "filepath": "data/data_97/58681.mp4",
+    "size_bytes": 51642,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 49,
+    "duration": 1.634968
+   },
+   {
+    "archivo": "58677.mp4",
+    "filepath": "data/data_97/58677.mp4",
+    "size_bytes": 75089,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97002997002997,
+    "frames": 72,
+    "duration": 2.4024
+   },
+   {
+    "archivo": "58679.mp4",
+    "filepath": "data/data_97/58679.mp4",
+    "size_bytes": 545374,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 70,
+    "duration": 2.333333
+   },
+   {
+    "archivo": "58678.mp4",
+    "filepath": "data/data_97/58678.mp4",
+    "size_bytes": 592142,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 78,
+    "duration": 2.6026
+   },
+   {
+    "archivo": "58687.mp4",
+    "filepath": "data/data_97/58687.mp4",
+    "size_bytes": 732318,
+    "width": 720,
+    "height": 400,
+    "fps": 30.34975126267421,
+    "frames": 80,
+    "duration": 2.635936
+   },
+   {
+    "archivo": "69512.mp4",
+    "filepath": "data/data_119/69512.mp4",
+    "size_bytes": 3165346,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 73,
+    "duration": 2.435767
+   }
+  ],
+  "tomorrow": [
+   {
+    "archivo": "58810.mp4",
+    "filepath": "data/data_97/58810.mp4",
+    "size_bytes": 32305,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 32,
+    "duration": 1.001001
+   },
+   {
+    "archivo": "58805.mp4",
+    "filepath": "data/data_97/58805.mp4",
+    "size_bytes": 131396,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 90,
+    "duration": 3.003003
+   },
+   {
+    "archivo": "66655.mp4",
+    "filepath": "data/data_116/66655.mp4",
+    "size_bytes": 218021,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976023976023978,
+    "frames": 60,
+    "duration": 2.5025
+   },
+   {
+    "archivo": "58808.mp4",
+    "filepath": "data/data_97/58808.mp4",
+    "size_bytes": 500051,
+    "width": 640,
+    "height": 480,
+    "fps": 29.995455234055445,
+    "frames": 66,
+    "duration": 2.200333
+   },
+   {
+    "archivo": "58806.mp4",
+    "filepath": "data/data_97/58806.mp4",
+    "size_bytes": 532474,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 77,
+    "duration": 2.569233
+   },
+   {
+    "archivo": "58807.mp4",
+    "filepath": "data/data_97/58807.mp4",
+    "size_bytes": 669497,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 58,
+    "duration": 1.935267
+   },
+   {
+    "archivo": "58814.mp4",
+    "filepath": "data/data_97/58814.mp4",
+    "size_bytes": 773613,
+    "width": 720,
+    "height": 400,
+    "fps": 30.345004312553908,
+    "frames": 81,
+    "duration": 2.669303
+   }
+  ],
+  "tree": [
+   {
+    "archivo": "59551.mp4",
+    "filepath": "data/data_99/59551.mp4",
+    "size_bytes": 34104,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 38,
+    "duration": 1.267935
+   },
+   {
+    "archivo": "59546.mp4",
+    "filepath": "data/data_99/59546.mp4",
+    "size_bytes": 107840,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 89,
+    "duration": 3.56
+   },
+   {
+    "archivo": "59547.mp4",
+    "filepath": "data/data_99/59547.mp4",
+    "size_bytes": 244236,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 70,
+    "duration": 2.335669
+   },
+   {
+    "archivo": "66673.mp4",
+    "filepath": "data/data_116/66673.mp4",
+    "size_bytes": 256255,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976051040542554,
+    "frames": 59,
+    "duration": 2.460789
+   },
+   {
+    "archivo": "59548.mp4",
+    "filepath": "data/data_99/59548.mp4",
+    "size_bytes": 717654,
+    "width": 640,
+    "height": 480,
+    "fps": 29.996774540372,
+    "frames": 93,
+    "duration": 3.100333
+   },
+   {
+    "archivo": "59555.mp4",
+    "filepath": "data/data_99/59555.mp4",
+    "size_bytes": 746675,
+    "width": 720,
+    "height": 400,
+    "fps": 30.380964122796204,
+    "frames": 74,
+    "duration": 2.435736
+   }
+  ],
+  "understand": [
+   {
+    "archivo": "60551.mp4",
+    "filepath": "data/data_100/60551.mp4",
+    "size_bytes": 48149,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 50,
+    "duration": 1.634968
+   },
+   {
+    "archivo": "60545.mp4",
+    "filepath": "data/data_100/60545.mp4",
+    "size_bytes": 134325,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 101,
+    "duration": 3.370037
+   },
+   {
+    "archivo": "66704.mp4",
+    "filepath": "data/data_116/66704.mp4",
+    "size_bytes": 202357,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976108018676126,
+    "frames": 57,
+    "duration": 2.377367
+   },
+   {
+    "archivo": "60548.mp4",
+    "filepath": "data/data_100/60548.mp4",
+    "size_bytes": 457206,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 77,
+    "duration": 2.566667
+   },
+   {
+    "archivo": "60547.mp4",
+    "filepath": "data/data_100/60547.mp4",
+    "size_bytes": 594584,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0037504688086,
+    "frames": 80,
+    "duration": 2.666333
+   },
+   {
+    "archivo": "60546.mp4",
+    "filepath": "data/data_100/60546.mp4",
+    "size_bytes": 688543,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.97610001458863,
+    "frames": 42,
+    "duration": 1.751744
+   },
+   {
+    "archivo": "60556.mp4",
+    "filepath": "data/data_100/60556.mp4",
+    "size_bytes": 927350,
+    "width": 720,
+    "height": 400,
+    "fps": 30.299673622787065,
+    "frames": 92,
+    "duration": 3.036336
+   }
+  ],
+  "walk": [
+   {
+    "archivo": "62170.mp4",
+    "filepath": "data/data_102/62170.mp4",
+    "size_bytes": 48480,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 44,
+    "duration": 1.401401
+   },
+   {
+    "archivo": "62169.mp4",
+    "filepath": "data/data_102/62169.mp4",
+    "size_bytes": 65970,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 64,
+    "duration": 2.135469
+   },
+   {
+    "archivo": "62168.mp4",
+    "filepath": "data/data_102/62168.mp4",
+    "size_bytes": 73715,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 72,
+    "duration": 2.369036
+   },
+   {
+    "archivo": "66743.mp4",
+    "filepath": "data/data_116/66743.mp4",
+    "size_bytes": 111073,
+    "width": 656,
+    "height": 370,
+    "fps": 23.97611436154171,
+    "frames": 53,
+    "duration": 2.210533
+   },
+   {
+    "archivo": "62158.mp4",
+    "filepath": "data/data_102/62158.mp4",
+    "size_bytes": 174164,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 94,
+    "duration": 3.13647
+   },
+   {
+    "archivo": "66742.mp4",
+    "filepath": "data/data_116/66742.mp4",
+    "size_bytes": 286652,
+    "width": 656,
+    "height": 370,
+    "fps": 23.97607236414568,
+    "frames": 66,
+    "duration": 2.752744
+   },
+   {
+    "archivo": "62159.mp4",
+    "filepath": "data/data_102/62159.mp4",
+    "size_bytes": 307720,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 87,
+    "duration": 2.902903
+   },
+   {
+    "archivo": "62160.mp4",
+    "filepath": "data/data_102/62160.mp4",
+    "size_bytes": 329916,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 29,
+    "duration": 0.967633
+   },
+   {
+    "archivo": "62163.mp4",
+    "filepath": "data/data_102/62163.mp4",
+    "size_bytes": 397168,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 34,
+    "duration": 1.134467
+   },
+   {
+    "archivo": "62164.mp4",
+    "filepath": "data/data_102/62164.mp4",
+    "size_bytes": 622066,
+    "width": 640,
+    "height": 480,
+    "fps": 29.996296753487226,
+    "frames": 81,
+    "duration": 2.700333
+   },
+   {
+    "archivo": "62175.mp4",
+    "filepath": "data/data_102/62175.mp4",
+    "size_bytes": 897227,
+    "width": 720,
+    "height": 400,
+    "fps": 30.285792482026128,
+    "frames": 96,
+    "duration": 3.169803
+   }
+  ],
+  "want": [
+   {
+    "archivo": "62250.mp4",
+    "filepath": "data/data_102/62250.mp4",
+    "size_bytes": 28833,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 26,
+    "duration": 0.867534
+   },
+   {
+    "archivo": "62251.mp4",
+    "filepath": "data/data_102/62251.mp4",
+    "size_bytes": 35419,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 39,
+    "duration": 1.301301
+   },
+   {
+    "archivo": "62244.mp4",
+    "filepath": "data/data_102/62244.mp4",
+    "size_bytes": 142438,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 82,
+    "duration": 2.736069
+   },
+   {
+    "archivo": "62247.mp4",
+    "filepath": "data/data_102/62247.mp4",
+    "size_bytes": 231040,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 36,
+    "duration": 1.2012
+   },
+   {
+    "archivo": "62246.mp4",
+    "filepath": "data/data_102/62246.mp4",
+    "size_bytes": 288355,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 75,
+    "duration": 2.502503
+   },
+   {
+    "archivo": "62248.mp4",
+    "filepath": "data/data_102/62248.mp4",
+    "size_bytes": 432937,
+    "width": 640,
+    "height": 480,
+    "fps": 29.99411880023525,
+    "frames": 51,
+    "duration": 1.700333
+   },
+   {
+    "archivo": "62245.mp4",
+    "filepath": "data/data_102/62245.mp4",
+    "size_bytes": 552919,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 72,
+    "duration": 2.4024
+   },
+   {
+    "archivo": "62259.mp4",
+    "filepath": "data/data_102/62259.mp4",
+    "size_bytes": 741514,
+    "width": 720,
+    "height": 400,
+    "fps": 30.33144977650333,
+    "frames": 84,
+    "duration": 2.769403
+   },
+   {
+    "archivo": "69524.mp4",
+    "filepath": "data/data_119/69524.mp4",
+    "size_bytes": 2933195,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 69,
+    "duration": 2.3023
+   }
+  ],
+  "water": [
+   {
+    "archivo": "62506.mp4",
+    "filepath": "data/data_102/62506.mp4",
+    "size_bytes": 46065,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 50,
+    "duration": 1.634968
+   },
+   {
+    "archivo": "62505.mp4",
+    "filepath": "data/data_102/62505.mp4",
+    "size_bytes": 72947,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 69,
+    "duration": 2.302302
+   },
+   {
+    "archivo": "62500.mp4",
+    "filepath": "data/data_102/62500.mp4",
+    "size_bytes": 73610,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97002997002997,
+    "frames": 111,
+    "duration": 3.7037
+   },
+   {
+    "archivo": "66752.mp4",
+    "filepath": "data/data_117/66752.mp4",
+    "size_bytes": 84582,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976121739981405,
+    "frames": 49,
+    "duration": 2.0437
+   },
+   {
+    "archivo": "62501.mp4",
+    "filepath": "data/data_102/62501.mp4",
+    "size_bytes": 234527,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 66,
+    "duration": 2.202202
+   },
+   {
+    "archivo": "62499.mp4",
+    "filepath": "data/data_102/62499.mp4",
+    "size_bytes": 238212,
+    "width": 320,
+    "height": 180,
+    "fps": 24.0,
+    "frames": 122,
+    "duration": 5.083333
+   },
+   {
+    "archivo": "62502.mp4",
+    "filepath": "data/data_102/62502.mp4",
+    "size_bytes": 253896,
+    "width": 854,
+    "height": 480,
+    "fps": 29.97002997002997,
+    "frames": 92,
+    "duration": 3.069733
+   },
+   {
+    "archivo": "62503.mp4",
+    "filepath": "data/data_102/62503.mp4",
+    "size_bytes": 643214,
+    "width": 640,
+    "height": 480,
+    "fps": 30.003614893360645,
+    "frames": 83,
+    "duration": 2.766333
+   },
+   {
+    "archivo": "62510.mp4",
+    "filepath": "data/data_102/62510.mp4",
+    "size_bytes": 778371,
+    "width": 720,
+    "height": 400,
+    "fps": 30.327146751747044,
+    "frames": 85,
+    "duration": 2.802769
+   }
+  ],
+  "work": [
+   {
+    "archivo": "63795.mp4",
+    "filepath": "data/data_105/63795.mp4",
+    "size_bytes": 37411,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 40,
+    "duration": 1.334668
+   },
+   {
+    "archivo": "63799.mp4",
+    "filepath": "data/data_105/63799.mp4",
+    "size_bytes": 53146,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 51,
+    "duration": 1.701702
+   },
+   {
+    "archivo": "63789.mp4",
+    "filepath": "data/data_105/63789.mp4",
+    "size_bytes": 65601,
+    "width": 320,
+    "height": 240,
+    "fps": 25.0,
+    "frames": 64,
+    "duration": 2.56
+   },
+   {
+    "archivo": "66804.mp4",
+    "filepath": "data/data_117/66804.mp4",
+    "size_bytes": 209397,
+    "width": 656,
+    "height": 370,
+    "fps": 23.97608311708814,
+    "frames": 54,
+    "duration": 2.252244
+   },
+   {
+    "archivo": "63790.mp4",
+    "filepath": "data/data_105/63790.mp4",
+    "size_bytes": 299908,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 80,
+    "duration": 2.669336
+   },
+   {
+    "archivo": "63788.mp4",
+    "filepath": "data/data_105/63788.mp4",
+    "size_bytes": 323341,
+    "width": 320,
+    "height": 180,
+    "fps": 24.0,
+    "frames": 127,
+    "duration": 5.291667
+   },
+   {
+    "archivo": "63791.mp4",
+    "filepath": "data/data_105/63791.mp4",
+    "size_bytes": 477331,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 42,
+    "duration": 1.4014
+   },
+   {
+    "archivo": "63793.mp4",
+    "filepath": "data/data_105/63793.mp4",
+    "size_bytes": 537202,
+    "width": 640,
+    "height": 480,
+    "fps": 30.003896609949344,
+    "frames": 77,
+    "duration": 2.566333
+   },
+   {
+    "archivo": "63792.mp4",
+    "filepath": "data/data_105/63792.mp4",
+    "size_bytes": 565488,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 51,
+    "duration": 1.7017
+   },
+   {
+    "archivo": "63806.mp4",
+    "filepath": "data/data_105/63806.mp4",
+    "size_bytes": 671168,
+    "width": 720,
+    "height": 400,
+    "fps": 30.39254074001042,
+    "frames": 72,
+    "duration": 2.369002
+   }
+  ],
+  "write": [
+   {
+    "archivo": "64065.mp4",
+    "filepath": "data/data_106/64065.mp4",
+    "size_bytes": 40552,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 39,
+    "duration": 1.267935
+   },
+   {
+    "archivo": "64056.mp4",
+    "filepath": "data/data_106/64056.mp4",
+    "size_bytes": 128050,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 85,
+    "duration": 2.83617
+   },
+   {
+    "archivo": "66815.mp4",
+    "filepath": "data/data_117/66815.mp4",
+    "size_bytes": 203233,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976079038384693,
+    "frames": 58,
+    "duration": 2.419078
+   },
+   {
+    "archivo": "64057.mp4",
+    "filepath": "data/data_106/64057.mp4",
+    "size_bytes": 297981,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 79,
+    "duration": 2.635969
+   },
+   {
+    "archivo": "64061.mp4",
+    "filepath": "data/data_106/64061.mp4",
+    "size_bytes": 390571,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 61,
+    "duration": 2.033333
+   },
+   {
+    "archivo": "64059.mp4",
+    "filepath": "data/data_106/64059.mp4",
+    "size_bytes": 425669,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976075485966692,
+    "frames": 31,
+    "duration": 1.292956
+   },
+   {
+    "archivo": "64058.mp4",
+    "filepath": "data/data_106/64058.mp4",
+    "size_bytes": 573079,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 75,
+    "duration": 2.5025
+   },
+   {
+    "archivo": "64060.mp4",
+    "filepath": "data/data_106/64060.mp4",
+    "size_bytes": 581216,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 85,
+    "duration": 2.833333
+   },
+   {
+    "archivo": "64068.mp4",
+    "filepath": "data/data_106/64068.mp4",
+    "size_bytes": 903870,
+    "width": 720,
+    "height": 400,
+    "fps": 30.303336703741152,
+    "frames": 91,
+    "duration": 3.00297
+   },
+   {
+    "archivo": "69544.mp4",
+    "filepath": "data/data_119/69544.mp4",
+    "size_bytes": 3171843,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 83,
+    "duration": 2.769433
+   }
+  ],
+  "yes": [
+   {
+    "archivo": "64292.mp4",
+    "filepath": "data/data_106/64292.mp4",
+    "size_bytes": 45920,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 48,
+    "duration": 1.601602
+   },
+   {
+    "archivo": "64280.mp4",
+    "filepath": "data/data_106/64280.mp4",
+    "size_bytes": 51395,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97002997002997,
+    "frames": 63,
+    "duration": 2.1021
+   },
+   {
+    "archivo": "64293.mp4",
+    "filepath": "data/data_106/64293.mp4",
+    "size_bytes": 54044,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 54,
+    "duration": 1.801802
+   },
+   {
+    "archivo": "64291.mp4",
+    "filepath": "data/data_106/64291.mp4",
+    "size_bytes": 54664,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 56,
+    "duration": 1.868535
+   },
+   {
+    "archivo": "66820.mp4",
+    "filepath": "data/data_117/66820.mp4",
+    "size_bytes": 149865,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976057950642197,
+    "frames": 47,
+    "duration": 1.960289
+   },
+   {
+    "archivo": "64281.mp4",
+    "filepath": "data/data_106/64281.mp4",
+    "size_bytes": 245413,
+    "width": 736,
+    "height": 414,
+    "fps": 29.97,
+    "frames": 71,
+    "duration": 2.369036
+   },
+   {
+    "archivo": "64288.mp4",
+    "filepath": "data/data_106/64288.mp4",
+    "size_bytes": 332995,
+    "width": 640,
+    "height": 480,
+    "fps": 29.994445473060544,
+    "frames": 54,
+    "duration": 1.800333
+   },
+   {
+    "archivo": "64283.mp4",
+    "filepath": "data/data_106/64283.mp4",
+    "size_bytes": 341578,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.97616914097503,
+    "frames": 22,
+    "duration": 0.917578
+   },
+   {
+    "archivo": "64287.mp4",
+    "filepath": "data/data_106/64287.mp4",
+    "size_bytes": 438070,
+    "width": 640,
+    "height": 480,
+    "fps": 30.004412413590234,
+    "frames": 68,
+    "duration": 2.266333
+   },
+   {
+    "archivo": "64284.mp4",
+    "filepath": "data/data_106/64284.mp4",
+    "size_bytes": 602026,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 56,
+    "duration": 1.868533
+   },
+   {
+    "archivo": "64300.mp4",
+    "filepath": "data/data_106/64300.mp4",
+    "size_bytes": 688113,
+    "width": 720,
+    "height": 400,
+    "fps": 30.307082102046092,
+    "frames": 90,
+    "duration": 2.969603
+   },
+   {
+    "archivo": "69546.mp4",
+    "filepath": "data/data_119/69546.mp4",
+    "size_bytes": 3033178,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 72,
+    "duration": 2.4024
+   }
+  ],
+  "yesterday": [
+   {
+    "archivo": "64311.mp4",
+    "filepath": "data/data_106/64311.mp4",
+    "size_bytes": 47777,
+    "width": 288,
+    "height": 192,
+    "fps": 29.97,
+    "frames": 50,
+    "duration": 1.601602
+   },
+   {
+    "archivo": "64304.mp4",
+    "filepath": "data/data_106/64304.mp4",
+    "size_bytes": 74191,
+    "width": 320,
+    "height": 240,
+    "fps": 29.97,
+    "frames": 61,
+    "duration": 2.035369
+   },
+   {
+    "archivo": "66822.mp4",
+    "filepath": "data/data_117/66822.mp4",
+    "size_bytes": 182625,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976075485966692,
+    "frames": 62,
+    "duration": 2.585911
+   },
+   {
+    "archivo": "66821.mp4",
+    "filepath": "data/data_117/66821.mp4",
+    "size_bytes": 187140,
+    "width": 656,
+    "height": 370,
+    "fps": 23.976023976023978,
+    "frames": 64,
+    "duration": 2.669333
+   },
+   {
+    "archivo": "64305.mp4",
+    "filepath": "data/data_106/64305.mp4",
+    "size_bytes": 452408,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 62,
+    "duration": 2.068733
+   },
+   {
+    "archivo": "64306.mp4",
+    "filepath": "data/data_106/64306.mp4",
+    "size_bytes": 458273,
+    "width": 1280,
+    "height": 720,
+    "fps": 29.97002997002997,
+    "frames": 65,
+    "duration": 2.168833
+   },
+   {
+    "archivo": "64309.mp4",
+    "filepath": "data/data_106/64309.mp4",
+    "size_bytes": 501016,
+    "width": 640,
+    "height": 480,
+    "fps": 30.0,
+    "frames": 73,
+    "duration": 2.433333
+   },
+   {
+    "archivo": "64308.mp4",
+    "filepath": "data/data_106/64308.mp4",
+    "size_bytes": 640268,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976023976023978,
+    "frames": 40,
+    "duration": 1.668333
+   },
+   {
+    "archivo": "64307.mp4",
+    "filepath": "data/data_106/64307.mp4",
+    "size_bytes": 654946,
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97002997002997,
+    "frames": 55,
+    "duration": 1.835167
+   },
+   {
+    "archivo": "64315.mp4",
+    "filepath": "data/data_106/64315.mp4",
+    "size_bytes": 878747,
+    "width": 720,
+    "height": 400,
+    "fps": 30.247780072037703,
+    "frames": 109,
+    "duration": 3.60357
+   }
+  ]
+ }
+}

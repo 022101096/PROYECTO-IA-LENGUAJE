@@ -14,6 +14,8 @@ en orden [mano izquierda, mano derecha]; una mano ausente se envía como ceros.
 from __future__ import annotations
 
 import json
+import os
+import shutil
 import threading
 import time
 from pathlib import Path
@@ -23,7 +25,9 @@ import numpy as np
 from . import config
 
 RUTA_MODELO = config.MODELOS / "asl_palabras"
-RUTA_PLANTILLAS = config.MODELOS / "senas_usuario.json"
+RUTA_PLANTILLAS = Path(
+    os.environ.get("ASL_VOCABULARIO", config.MODELOS / "senas_usuario.json")
+)
 
 # Traducción de las 51 palabras del modelo preentrenado (las letras se dejan igual).
 PALABRAS_ES = {
@@ -239,68 +243,132 @@ def _dtw(a: np.ndarray, b: np.ndarray) -> float:
 
 
 class PlantillasUsuario:
-    """Vocabulario personal: secuencias grabadas y comparadas con DTW."""
+    """Vocabulario personal: secuencias grabadas y comparadas con DTW.
+
+    Se guarda en disco de forma atómica (``models/senas_usuario.json``) y se
+    conserva una copia ``.bak``. Al recargar la página el vocabulario sigue ahí.
+    """
 
     def __init__(self, ruta: Path = RUTA_PLANTILLAS):
         self.ruta = Path(ruta)
-        self.datos = {"palabras": {}}
+        self.ruta_respaldo = self.ruta.with_suffix(self.ruta.suffix + ".bak")
+        self.datos = {"version": 1, "palabras": {}}
+        self._lock = threading.RLock()
+        self._mtime = None
         self.cargar()
 
+    def _leer(self, ruta: Path):
+        datos = json.loads(ruta.read_text(encoding="utf-8"))
+        if not isinstance(datos, dict):
+            raise ValueError("El archivo de vocabulario no tiene el formato esperado.")
+        datos.setdefault("palabras", {})
+        return datos
+
     def cargar(self):
-        if self.ruta.exists():
+        with self._lock:
+            if not self.ruta.exists():
+                self.datos = {"version": 1, "palabras": {}}
+                self._mtime = None
+                return self
             try:
-                self.datos = json.loads(self.ruta.read_text(encoding="utf-8"))
+                self.datos = self._leer(self.ruta)
             except Exception:
-                self.datos = {"palabras": {}}
-        self.datos.setdefault("palabras", {})
-        return self
+                # Si el archivo se corrompió, se recupera la copia de seguridad.
+                try:
+                    self.datos = self._leer(self.ruta_respaldo)
+                except Exception:
+                    self.datos = {"version": 1, "palabras": {}}
+            self._mtime = self.ruta.stat().st_mtime
+            return self
+
+    def refrescar(self):
+        """Recarga el archivo si otra petición o proceso lo modificó."""
+        with self._lock:
+            if self.ruta.exists():
+                mtime = self.ruta.stat().st_mtime
+                if self._mtime is None or mtime > self._mtime + 1e-6:
+                    self.cargar()
+            return self
 
     def guardar(self):
-        self.ruta.parent.mkdir(parents=True, exist_ok=True)
-        self.ruta.write_text(
-            json.dumps(self.datos, ensure_ascii=False, indent=1), encoding="utf-8"
-        )
+        with self._lock:
+            self.ruta.parent.mkdir(parents=True, exist_ok=True)
+            self.datos["actualizado"] = time.strftime("%Y-%m-%d %H:%M:%S")
+            self.datos["version"] = int(self.datos.get("version", 1))
+            temporal = self.ruta.with_suffix(self.ruta.suffix + ".tmp")
+            texto = json.dumps(self.datos, ensure_ascii=False, indent=1)
+            temporal.write_text(texto, encoding="utf-8")
+            if self.ruta.exists():
+                try:
+                    shutil.copyfile(self.ruta, self.ruta_respaldo)
+                except OSError:
+                    pass
+            os.replace(temporal, self.ruta)
+            self._mtime = self.ruta.stat().st_mtime
+            return self.ruta
 
     def agregar(self, palabra: str, secuencia):
         palabra = palabra.strip().lower()
         if not palabra:
             raise ValueError("La palabra está vacía.")
         seq = normalizar_secuencia(secuencia, largo=24, escalar=True)
-        entradas = self.datos["palabras"].setdefault(palabra, [])
-        entradas.append({"seq": seq.round(4).tolist(), "creado": time.time()})
-        if len(entradas) > 8:
-            del entradas[:-8]
-        # Recalibra el umbral con las distancias entre ejemplos de la misma palabra.
-        if len(entradas) >= 2:
-            mallas = [np.asarray(e["seq"], dtype=np.float32) for e in entradas]
-            distancias = [
-                _dtw(mallas[i], mallas[j])
-                for i in range(len(mallas)) for j in range(i + 1, len(mallas))
-            ]
-            mediana = float(np.median(distancias)) if distancias else UMBRAL_PLANTILLA
-            umbral = round(min(1.2, max(0.32, mediana * 1.8)), 3)
-            for entrada in entradas:
-                entrada["umbral"] = umbral
-        self.guardar()
-        return len(entradas)
+        with self._lock:
+            self.refrescar()
+            entradas = self.datos["palabras"].setdefault(palabra, [])
+            entradas.append({"seq": seq.round(4).tolist(), "creado": time.time()})
+            if len(entradas) > 8:
+                del entradas[:-8]
+            # Recalibra el umbral con las distancias entre ejemplos de la misma palabra.
+            if len(entradas) >= 2:
+                mallas = [np.asarray(e["seq"], dtype=np.float32) for e in entradas]
+                distancias = [
+                    _dtw(mallas[i], mallas[j])
+                    for i in range(len(mallas)) for j in range(i + 1, len(mallas))
+                ]
+                mediana = float(np.median(distancias)) if distancias else UMBRAL_PLANTILLA
+                umbral = round(min(1.2, max(0.32, mediana * 1.8)), 3)
+                for entrada in entradas:
+                    entrada["umbral"] = umbral
+            self.guardar()
+            return {
+                "ejemplos": len(entradas),
+                "umbral": entradas[-1].get("umbral"),
+                "guardado_en": str(self.ruta),
+                "actualizado": self.datos.get("actualizado"),
+            }
 
     def olvidar(self, palabra: str):
-        self.datos["palabras"].pop(palabra.strip().lower(), None)
-        self.guardar()
+        with self._lock:
+            self.refrescar()
+            self.datos["palabras"].pop(palabra.strip().lower(), None)
+            self.guardar()
 
     def listar(self):
-        return {
-            palabra: len(entradas)
-            for palabra, entradas in sorted(self.datos["palabras"].items())
-        }
+        with self._lock:
+            self.refrescar()
+            return {
+                palabra: len(entradas)
+                for palabra, entradas in sorted(self.datos["palabras"].items())
+            }
 
     def total(self):
-        return sum(len(v) for v in self.datos["palabras"].values())
+        with self._lock:
+            self.refrescar()
+            return sum(len(v) for v in self.datos["palabras"].values())
+
+    def ruta_texto(self):
+        return str(self.ruta)
 
     def reconocer(self, seq, sensibilidad: float = 1.0):
+        with self._lock:
+            self.refrescar()
+            plantillas = {
+                palabra: [dict(e) for e in entradas]
+                for palabra, entradas in self.datos["palabras"].items()
+            }
         candidatas = []
         resumen = np.concatenate([seq.mean(axis=0), seq.std(axis=0)])
-        for palabra, entradas in self.datos["palabras"].items():
+        for palabra, entradas in plantillas.items():
             for entrada in entradas:
                 plantilla = np.asarray(entrada["seq"], dtype=np.float32)
                 plantilla_resumen = np.concatenate(
@@ -357,16 +425,56 @@ class PlantillasUsuario:
 
 
 class MotorPalabras:
-    """Combina el modelo preentrenado, las plantillas del usuario y la traducción."""
+    """Combina las señas entrenadas con videos, el modelo preentrenado y las
+    plantillas personales del usuario (la prioridad es personal > video > 77)."""
 
     def __init__(self):
         self.modelo = RedPalabras()
         self.plantillas = PlantillasUsuario()
+        self.video = None
+        self.error_video = None
         self.error_modelo = None
         try:
             self.modelo.cargar()
         except Exception as exc:  # el modo personalizado sigue funcionando
             self.error_modelo = f"{type(exc).__name__}: {exc}"
+        try:
+            from .palabras_video import ClasificadorPalabrasVideo
+
+            self.video = ClasificadorPalabrasVideo().cargar()
+        except Exception as exc:
+            self.error_video = f"{type(exc).__name__}: {exc}"
+
+    def _predicciones_video(self, bruto, top: int):
+        if self.video is None:
+            return [], None
+        try:
+            p, orden = self.video.predecir(bruto, top=max(top, 5))
+            filas = []
+            for indice in orden:
+                clase = self.video.clases[int(indice)]
+                filas.append(
+                    {
+                        "etiqueta": clase,
+                        "palabra": PALABRAS_ES.get(clase.lower(), clase),
+                        "prob": round(float(p[int(indice)]), 4),
+                    }
+                )
+            aceptada, confianza, margen = self.video.evaluar_confianza(p)
+            return filas, {
+                "aceptada": bool(aceptada),
+                "confianza": round(confianza, 4),
+                "margen": round(margen, 4),
+                "umbral": self.video.umbral,
+                "margen_umbral": self.video.margen,
+                "clases": len(self.video.clases),
+                "clases_validas": len(self.video.clases_validas),
+                "exactitud": self.video.exactitud,
+                "falsos_positivos": self.video.falsos_positivos,
+            }
+        except Exception as exc:
+            self.error_video = f"{type(exc).__name__}: {exc}"
+            return [], None
 
     def reconocer(self, seq, usar_modelo: bool = True, top: int = 5, sensibilidad: float = 1.0):
         inicio = time.perf_counter()
@@ -381,6 +489,7 @@ class MotorPalabras:
                 "personalizada": None,
                 "top": [],
                 "modelo": self.error_modelo is None,
+                "modelo_videos": self.video is not None,
                 "plantillas": self.plantillas.total(),
                 "palabra": None,
                 "motivo": "sin_manos",
@@ -391,6 +500,7 @@ class MotorPalabras:
         normalizada = normalizar_secuencia(bruto, escalar=False)
         para_dtw = normalizar_secuencia(bruto, escalar=True)
         personalizada = self.plantillas.reconocer(para_dtw, sensibilidad)
+        video_top, video_info = self._predicciones_video(bruto, top)
 
         predicciones = []
         if usar_modelo and self.error_modelo is None:
@@ -408,18 +518,46 @@ class MotorPalabras:
         resultado = {
             "ok": True,
             "personalizada": personalizada,
-            "top": predicciones,
+            "top": video_top or predicciones,
+            "top_modelo": predicciones,
+            "video": video_info,
             "modelo": self.error_modelo is None,
+            "modelo_videos": self.video is not None,
+            "error_video": self.error_video,
             "plantillas": self.plantillas.total(),
+            "guardado_en": self.plantillas.ruta_texto(),
             "ms": round((time.perf_counter() - inicio) * 1000, 1),
         }
 
         if personalizada:
             resultado.update(personalizada)
+        elif video_info and video_info["aceptada"] and video_top:
+            primero = video_top[0]
+            alternativas = [
+                {"palabra": fila["palabra"], "confianza": fila["prob"]}
+                for fila in video_top[1:4]
+                if fila["prob"] >= 0.08
+            ]
+            resultado.update(
+                {
+                    "palabra": primero["palabra"],
+                    "etiqueta": primero["etiqueta"],
+                    "confianza": primero["prob"],
+                    "origen": "video",
+                    "alternativas": alternativas,
+                }
+            )
         elif len(predicciones) >= 2:
+            # El modelo experimental de 77 signos solo decide cuando NO hay
+            # modelo de videos. Si el modelo de videos está cargado, su rechazo
+            # calibrado es autoritativo: dejar que el experimental invente una
+            # palabra convertiría señas desconocidas (p. ej. "dog") en letras
+            # sueltas con alta confianza.
+            video_disponible = self.video is not None and self.error_video is None
             primero, segundo = predicciones[0], predicciones[1]
             if (
-                primero["prob"] >= UMBRAL_MODELO
+                not video_disponible
+                and primero["prob"] >= UMBRAL_MODELO
                 and primero["prob"] - segundo["prob"] >= MARGEN_MODELO
             ):
                 resultado.update(

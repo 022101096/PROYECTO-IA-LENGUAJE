@@ -25,9 +25,10 @@ Petición del usuario:
   **https://specialists-cadillac-ment-sydney.trycloudflare.com**
 - `cloudflared` activo (PID 22320 al momento de documentar). El túnel es temporal:
   si se reinicia el equipo o el proceso, la URL puede cambiar.
-- Plantillas de usuario: **0** (se limpiaron los restos de pruebas).
-- Modelo de letras por landmarks: `models/letras_manos.pt` (519 KB), cargado de forma perezosa.
-- Modelo de palabras preentrenado (77 clases): activo (experimental).
+- Plantillas de usuario: **0** (se limpiaron los restos de pruebas; persisten en `models/senas_usuario.json`).
+- Modelo de letras por landmarks: `models/letras_manos.pt` (ensemble de 3 semillas, 28 clases), carga perezosa.
+- Modelo de palabras con videos: `models/asl_palabras_videos.pt` (50 palabras válidas + 18 clases negativas, 3 pliegues), con recorte de manos y rechazo calibrado.
+- Modelo preentrenado de 77 signos: solo **respaldo experimental** cuando el modelo de videos no está disponible.
 - Dispositivo de inferencia: `cuda` (NVIDIA RTX 5060 Ti).
 
 ---
@@ -77,15 +78,25 @@ Sin esto, la mano se deforma a 16:9 y el modelo falla.
 **Respaldo:** si el modelo de landmarks no está disponible, se usa el ViT (`/api/letra`)
 sobre la imagen completa (menos preciso).
 
-### 3.2 Palabras (señas personales con DTW)
+### 3.2 Palabras (señas propias + modelo de videos WLASL)
 
-- `src/palabras.py`: plantillas grabadas por el usuario, normalizadas a **24 cuadros**,
-  DTW con **prefiltro top 14** por media/desviación, umbral recalibrado por palabra.
+Prioridad al reconocer una seña:
+1. **Plantillas propias** (`src/palabras.py`): lo más fiable. Se graban 3-5 repeticiones;
+   normalizadas a **24 cuadros**, DTW con **prefiltro top 14** por media/desviación y
+   umbral recalibrado por palabra.
+2. **Modelo de videos** (`src/palabras_video.py`): CNN1D + BiGRU + atención entrenado con
+   landmarks de **WLASL** (mismo MediaPipe que en vivo). Entrada 32×252 (posición,
+   velocidad y aceleración), ensemble de 3 pliegues y TTA de **3 ventanas solapadas del
+   88 %**. Recorta la racha con manos visibles antes de predecir.
+3. **Modelo preentrenado de 77 signos**: solo si el modelo de videos no está cargado.
+   Si el modelo de videos está presente, su rechazo calibrado es autoritativo.
+
 - Se agrega una palabra a la oración tras **2 lecturas seguidas** de la misma seña.
 - **Alternativas de corrección:** el motor devuelve `alternativas` (otras palabras que
   caen dentro de su umbral). El frontend las muestra como chips: un toque corrige la
   última palabra de la oración.
-- Modelo preentrenado de 77 signos: **experimental**, solo como pista (no fiable).
+- Las 18 clases negativas (palabras WLASL fuera del vocabulario de la app) nunca se
+  devuelven al usuario: solo sirven para rechazar señas desconocidas.
 
 ### 3.3 Oraciones
 
@@ -96,30 +107,49 @@ sobre la imagen completa (menos preciso).
 
 ---
 
-## 4. Métricas (modelo final de letras)
+## 4. Métricas (modelos finales)
 
-Evaluación en **1.730 muestras de test** (dataset `reports/letras_landmarks_full2.json`):
+### 4.1 Letras (landmarks)
+
+Evaluación en **1.730 muestras de test** (dataset `reports/letras_landmarks_full2.json`),
+ensemble de **3 semillas**:
 
 | Métrica | Valor |
 |---|---|
-| Top-1 | **96,36 %** |
-| Top-3 | **98,44 %** |
+| Top-1 | **96,4 %** |
+| Top-3 | **98,2 %** |
 | Muestras train | 2.612 |
 | Clases | 28 |
-| Tamaño del modelo | 519 KB |
+| Semillas | 42, 43, 44 |
 
-Recall por clase (destacado):
-- Perfectas (~100 %): B, E, I, J, K, O, R, S, T, V, Y, Z, del.
-- Muy altas: A 96,4 %, C 93,2 %, F 98,6 %, G 94,3 %, H 95,7 %, L 98,6 %, P 97,6 %, U 98,3 %, W 98,3 %, X 96,8 %.
-- Débiles: **M 90,9 %**, **N 71,4 %** (formas casi idénticas), **Q 84,1 %**, **D 86,4 %**, **space 77,4 %**.
+Recall por clase (destacado), `reports/letras_manos_final.json`:
+- Perfectas (100 %): A, B, E, I, J, K, O, R, S, V, del.
+- Muy altas: C 95,5 %, F 98,6 %, G 98,1 %, H 95,7 %, L 98,6 %, P 97,6 %, T 98,5 %, U 98,3 %, W 98,3 %, X 96,8 %, Y 98,6 %, Z 98,6 %.
+- Débiles: **N 71,4 %** (confunde con M/P), **space 75,8 %**, **D 86,4 %** (confunde con O), **Q 87,3 %** (confunde con del), **M 89,1 %**.
 
-Comparación con el ViT anterior (test 82,23 %): el ViT fallaba en
-**S 8,75 %, T 2 %, X 11,25 %, M 43,5 %, K 55 %, Y 50,5 %**; el modelo de landmarks
-los lleva a ~100 % (M ~91 %).
+### 4.2 Palabras (modelo de videos WLASL)
 
-Piloto previo (394 muestras, 10 clases): top-1 95,3 % / top-3 99,4 %.
+Evaluación *out-of-fold* a nivel de video, solo palabras del vocabulario de la app
+(n = 344), `reports/palabras_videos_calibrado.json`:
 
-Archivo con el resumen completo: `reports/letras_manos_final.json`.
+| Métrica | Valor |
+|---|---|
+| Top-1 | **75,3 %** |
+| Top-5 | **93,6 %** |
+| Clases entrenadas | 68 (50 válidas + 18 ajenas) |
+| Videos OOF | 477 |
+| Umbral | **0,49** |
+| Margen | 0,0 |
+| Cobertura | 63,7 % |
+| Precisión al aceptar | 88,6 % |
+| Falsos positivos en señas ajenas | **2,3 %** |
+
+Recall débil: `eat` 50 %, `drink` 61,5 %, `hello` 66,7 % (solo 3 videos),
+`learn` 28,6 %, `school` 25 %, `speak` 25 %. Fuertes: `family`, `friend`, `have`,
+`no`, `sad`, `sign`, `teacher`, `think`, `tired`, `understand`, `water` ≈ 100 %.
+
+Archivos: `reports/palabras_videos.json` (entrenamiento) y
+`reports/palabras_videos_calibrado.json` (umbral/rechazo).
 
 ---
 
@@ -131,10 +161,15 @@ Archivo con el resumen completo: `reports/letras_manos_final.json`.
   `tools/extraer_letras_landmarks.py` → `reports/letras_landmarks_full2.json`
   (4.816 muestras tras filtrar manos no detectadas).
 - Distribución de manos en el dataset: **2.555 derechas / 183 izquierdas**.
-- Entrenamiento: `tools/entrenar_letras_manos.py`
+- Entrenamiento de letras: `tools/entrenar_letras_manos.py`
   - Split por bloques contiguos (train 70 % / test 15 % del final).
   - Aumento: rotación ±12°, escala, anisotropía, ruido gaussiano.
-  - Pesos por clase, label smoothing, AdamW, CosineAnnealing, 300 épocas.
+  - Pesos por clase, label smoothing, AdamW, CosineAnnealing, 3 semillas (42-44), ~220 épocas.
+- Palabras: landmarks de **WLASL** extraídos con el mismo MediaPipe
+  (`reports/wlasl_landmarks_v2.json`, 546 registros, 477 utilizables, 68 clases).
+  Entrenamiento `tools/entrenar_palabras_videos.py`: CNN1D + BiGRU + atención ligera,
+  32×252, 3 pliegues, mixup 0,2, augmentation fuerte (recorte, velocidad, rotación,
+  espejo, ruido, pérdidas de mano). Calibración con `tools/calibrar_palabras_videos.py`.
 
 Comandos:
 
@@ -144,9 +179,15 @@ Comandos:
   --clases "A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z,del,space" `
   --train 140 --test 70 --salida reports\letras_landmarks_full2.json
 
-# Entrenar
+# Entrenar letras (ensemble de 3 semillas)
 & .\.venv\Scripts\python.exe tools\entrenar_letras_manos.py `
-  --datos reports\letras_landmarks_full2.json --salida models\letras_manos.pt --epocas 300
+  --datos reports\letras_landmarks_full2.json --epocas 220 --semillas 3
+
+# Entrenar palabras con videos WLASL
+& .\.venv\Scripts\python.exe tools\entrenar_palabras_videos.py --epocas 120 --mixup 0.2
+
+# Calibrar umbral/margen y rechazo de señas ajenas
+& .\.venv\Scripts\python.exe tools\calibrar_palabras_videos.py --fp-max 0.03 --precision-min 0.88
 ```
 
 ---
@@ -160,12 +201,19 @@ Comandos:
 | `tools/extraer_letras_landmarks.py` | **Nuevo.** Extrae landmarks del dataset con MediaPipe en Chrome (Playwright). |
 | `tools/smoke_letras_vivo.py` | **Nuevo.** Test end-to-end del deletreo en navegador inyectando manos reales. |
 | `app/app_vivo.py` | Endpoint `POST /api/letra_manos` (+ `Manos`, flag `espejo`); `/api/estado` reporta `letras_manos`; rutas dev `/dev/raw_img`, `/dev/raw_landmarks`. |
-| `app/static/vivo.js` | Letras por landmarks (principal) con respaldo ViT; corrección de aspecto; `chkEspejo`; `esperandoSuelta` (anti-duplicado); chips de alternativas; gancho `?devtest=1`. |
-| `app/static/vivo.html` | Textos actualizados, checkbox **Espejo**, footer con 96 %. |
-| `src/palabras.py` | Devuelve `alternativas` en el reconocimiento DTW. |
-| `models/letras_manos.pt` | Modelo final (28 clases, 88 features, 519 KB). |
+| `app/static/vivo.js` | Letras por landmarks (principal) con respaldo ViT; corrección de aspecto; `chkEspejo`; `esperandoSuelta` (anti-duplicado); chips de alternativas; marca de tiempo monotónica compartida para MediaPipe; gancho `?devtest=1`. |
+| `app/static/vivo.html` | Textos actualizados, checkbox **Espejo**, footer con 96,4 %. |
+| `src/palabras.py` | Plantillas DTW + prioridad plantillas > videos > 77 signos; `alternativas`; persistencia atómica con `.bak`. |
+| `src/palabras_video.py` | **Nuevo.** Ensemble CNN1D+BiGRU+atención, `recortar_manos`, TTA de 3 ventanas, filtrado a palabras válidas y rechazo calibrado. |
+| `tools/entrenar_palabras_videos.py` | **Nuevo.** Entrenamiento con landmarks WLASL, mixup, augmentation fuerte, OOF y métricas solo válidas. |
+| `tools/calibrar_palabras_videos.py` | **Nuevo.** Reconstruye OOF, elige umbral/margen y mide falsos positivos en señas ajenas. |
+| `tools/smoke_video_panel.py` | **Nuevo.** Prueba el panel «Probar con un video» con clips WLASL (aceptar/rechazar). |
+| `models/letras_manos.pt` | Modelo final de letras (ensemble de 3 semillas, 28 clases, 88 features). |
+| `models/asl_palabras_videos.pt` | Modelo de palabras (68 clases: 50 válidas + 18 ajenas, 3 pliegues). |
 | `reports/letras_landmarks_*.json` | Landmarks extraídos (piloto, full, full2). |
-| `reports/letras_manos_final.json` | Resumen de métricas finales. |
+| `reports/letras_manos_final.json` | Resumen de métricas finales de letras. |
+| `reports/palabras_videos*.json` | Entrenamiento y calibración del modelo de palabras. |
+| `reports/wlasl_landmarks_v2.json` | Landmarks MediaPipe de los videos WLASL. |
 
 ---
 
@@ -173,10 +221,10 @@ Comandos:
 
 | Ruta | Descripción |
 |---|---|
-| `GET /api/estado` | Estado; incluye `letras_manos: bool`. |
+| `GET /api/estado` | Estado; incluye `letras_manos`, `modelo_videos`, `clases_videos` (válidas), `clases_video_totales`, `exactitud_videos`, `umbral_videos`, `margen_videos`, `falsos_videos`. |
 | `POST /api/letra_manos` | `{ manos: [[[x,y,z]*21], ...], espejo?: bool }` → top-5 letras. |
 | `POST /api/letra` | Respaldo ViT sobre imagen base64. |
-| `POST /api/palabra` | Reconocer seña (DTW + modelo). Devuelve `palabra`, `confianza`, `alternativas`. |
+| `POST /api/palabra` | Reconocer seña (plantillas DTW + videos + modelo). Devuelve `palabra`, `confianza`, `origen`, `alternativas`, `video`, `top_modelo`. |
 | `POST /api/ensenar` | Guardar ejemplo de seña. |
 | `GET /api/plantillas` | Palabras enseñadas. |
 | `POST /api/olvidar` | Borrar una palabra. |
@@ -215,28 +263,36 @@ Túnel público:
 & .\.venv\Scripts\python.exe tools\smoke_vivo.py                 # UI, cámara simulada, 0 errores
 & .\.venv\Scripts\python.exe tools\smoke_letras_vivo.py          # deletreo real inyectado (A→A→AB)
 & .\.venv\Scripts\python.exe tools\validar_dtw.py                # palabras: 6/6 + rechaza desconocida
+& .\.venv\Scripts\python.exe tools\smoke_video_panel.py --video data\wlasl_videos\hello\27172.mp4 --esperado hola
+& .\.venv\Scripts\python.exe tools\smoke_video_panel.py --video data\wlasl_videos\dog\17083.mp4 --rechazar
 & .\.venv\Scripts\python.exe tools\test_publico_latencia.py "https://...trycloudflare.com"
 ```
 
 Resultados obtenidos:
-- `smoke_vivo.py`: 0 errores de consola.
+- `smoke_vivo.py`: 0 errores de consola; «50 señas (video) · 75 % OOF».
 - `smoke_letras_vivo.py`: A aceptada → A no se duplica → AB → palabra agregada. 0 errores.
 - `validar_dtw.py`: 6/6 aciertos, rechaza movimiento desconocido.
+- `smoke_video_panel.py`: `hello` → «hola 78 %»; `dog` → «Sin una seña suficientemente segura».
+- Persistencia: palabra enseñada sobrevive al reinicio del servidor; `/api/olvidar` la elimina.
 - Latencia pública: enseñanza ~330–350 ms; reconocimiento ~350–770 ms.
-- Endpoint público `/api/letra_manos`: ~96,7 % en 60 muestras, ~15 ms (2 ms de inferencia).
 
 ---
 
 ## 10. Limitaciones honestas
 
-- **M/N** son formas casi idénticas (M ~91 %, N ~71 %); top-3 las cubre casi siempre.
+- **M/N** son formas casi idénticas (M 89 %, N 71 %); top-3 las cubre casi siempre.
 - **J/Z** son letras dinámicas; un cuadro estático no captura bien el movimiento.
 - El modelo es 93 % mano derecha; para zurdos hay que activar **Espejo**.
+- El modelo de palabras es una demo: top-1 75 % en videos WLASL. Las señas con pocos
+  ejemplos (`hello`, `eat`, `drink`, `learn`, `school`, `speak`) fallan más; las señas
+  propias con DTW siguen siendo la vía fiable.
+- Cobertura calibrada ~64 %: el modelo prefiere rechazar antes que inventar. Al rechazar
+  muestra «Sin una seña suficientemente segura».
 - El reconocimiento de **oraciones ASL continuas** de fábrica no está disponible con los
   datos actuales. La vía fiable es **señas propias + deletreo inteligente**.
 - El túnel de Cloudflare es temporal (puede cambiar de URL).
 - Las plantillas de señas son **globales** (se guardan en el servidor y las comparten
-  todos los visitantes).
+  todos los visitantes); `models/senas_usuario.json` no se versiona.
 
 ---
 
@@ -245,7 +301,7 @@ Resultados obtenidos:
 - Repositorio: **https://github.com/022101096/PROYECTO-IA-LENGUAJE**
 - Rama por defecto: `main`. Commit inicial limpio: `d89601e`; **commit final: `b2ae8ab`**.
 - Se subieron **92 archivos** (código, docs, contexto y modelos pequeños).
-- Incluidos: `models/letras_manos.pt` (519 KB) y `models/asl_palabras/best_model.pth` (37 MB).
+- Incluidos: `models/letras_manos.pt` (1,5 MB), `models/asl_palabras_videos.pt` (8,5 MB) y `models/asl_palabras/best_model.pth` (37 MB).
 - **Excluidos por `.gitignore`:** `data/` (2,27 GB), `models/asl_vit_cabeza*.pt` y
   `models/asl_vit.onnx` (327 MB c/u), `models/asl_i3d/`, `models/hand_landmarker.task`,
   `.venv/`, capturas y figuras.

@@ -145,8 +145,10 @@ class ClasificadorLetrasManos:
         self.ruta = Path(ruta)
         self.clases: list[str] = []
         self.red = None
+        self.redes = []
         self.dispositivo = None
         self.exactitud = None
+        self.exactitud_top3 = None
         self.error = None
         self.cargado = False
         self._lock = None
@@ -166,11 +168,17 @@ class ClasificadorLetrasManos:
         datos = torch.load(self.ruta, map_location="cpu", weights_only=False)
         self.clases = [str(c) for c in datos["clases"]]
         self.dim_entrada = int(datos.get("dim_entrada", DIM_ENTRADA))
-        self.red = _red(len(self.clases), self.dim_entrada)
-        self.red.load_state_dict(datos["estado"])
         self.dispositivo = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-        self.red.to(self.dispositivo).eval()
+        estados = datos.get("estados") or [datos["estado"]]
+        self.redes = []
+        for estado in estados:
+            red = _red(len(self.clases), self.dim_entrada)
+            red.load_state_dict(estado)
+            red.to(self.dispositivo).eval()
+            self.redes.append(red)
+        self.red = self.redes[0]          # compatibilidad con código anterior
         self.exactitud = datos.get("exactitud")
+        self.exactitud_top3 = datos.get("exactitud_top3")
         self._lock = threading.Lock()
         self.cargado = True
         return self
@@ -189,11 +197,14 @@ class ClasificadorLetrasManos:
             vector = variantes[0]
         x = torch.from_numpy(np.stack(variantes).astype(np.float32)).to(self.dispositivo)
         with self._lock, torch.no_grad():
-            logits = self.red(x).float().cpu().numpy()
-        logits = logits - logits.max(axis=1, keepdims=True)
-        e = np.exp(logits)
-        p_variantes = e / e.sum(axis=1, keepdims=True)
-        p = p_variantes.mean(axis=0)          # promedio de las variantes (TTA)
+            salidas = []
+            for red in self.redes:
+                logits = red(x).float().cpu().numpy()
+                logits = logits - logits.max(axis=1, keepdims=True)
+                e = np.exp(logits)
+                p_variantes = e / e.sum(axis=1, keepdims=True)
+                salidas.append(p_variantes.mean(axis=0))
+        p = np.mean(salidas, axis=0)          # ensemble + TTA
         orden = np.argsort(-p)[:top]
         return p, orden, vector
 

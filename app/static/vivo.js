@@ -19,6 +19,8 @@ const estado = {
   landmarker: null,
   mediapipeListo: false,
   mediapipeError: null,
+  analizandoVideo: false,
+  ultimoTiempoMediaPipe: 0,
   letrasManos: false,
   frames: [],
   ultimoVideoTime: -1,
@@ -47,6 +49,36 @@ const estado = {
   ultimaSugerencia: 0,
   captureCanvas: document.createElement("canvas"),
 };
+
+const CLAVE_ORACION = "asl.oracion.v1";
+
+// MediaPipe en modo VIDEO exige marcas de tiempo estrictamente crecientes. La
+// cámara y el panel de video comparten el detector, así que ambos piden la
+// marca por aquí en vez de usar performance.now() directamente.
+function tiempoMediaPipe(extra = 0) {
+  estado.ultimoTiempoMediaPipe = Math.max(
+    performance.now() + extra,
+    estado.ultimoTiempoMediaPipe + 1
+  );
+  return estado.ultimoTiempoMediaPipe;
+}
+
+function guardarOracion() {
+  try {
+    localStorage.setItem(CLAVE_ORACION, JSON.stringify(estado.oracion));
+  } catch (_) { /* el navegador puede bloquear el almacenamiento */ }
+}
+
+function restaurarOracion() {
+  try {
+    const guardada = JSON.parse(localStorage.getItem(CLAVE_ORACION) || "[]");
+    if (Array.isArray(guardada)) {
+      estado.oracion = guardada.filter((p) => typeof p === "string" && p.trim());
+    }
+  } catch (_) {
+    estado.oracion = [];
+  }
+}
 
 estado.captureCanvas.width = 320;
 estado.captureCanvas.height = 240;
@@ -118,6 +150,7 @@ function agregarPalabra(palabra, origen = "", confianza = null) {
   if (!limpia) return;
   estado.oracion.push(limpia);
   estado.ultimoAgregado = performance.now();
+  guardarOracion();
   renderOracion();
   const detalle = confianza !== null ? ` (${Math.round(confianza * 100)} %)` : "";
   log(`+ ${limpia}${detalle}${origen ? ` · ${origen}` : ""}`, "ok");
@@ -149,6 +182,7 @@ function pintarAlternativas(alternativas, agregada) {
       const ultimo = estado.oracion.length - 1;
       if (ultimo >= 0 && estado.oracion[ultimo] === agregada) {
         estado.oracion[ultimo] = alt.palabra;
+        guardarOracion();
         renderOracion();
         log(`Corregido: ${agregada} → ${alt.palabra}`, "ok");
       }
@@ -186,9 +220,13 @@ function renderTop(lista) {
   });
 }
 
-function vectorDeManos(resultado) {
+function vectorDeManos(resultado, elemento = video) {
   const izquierda = new Float32Array(63);
   const derecha = new Float32Array(63);
+  // MediaPipe normaliza x por el ancho y y por el alto del cuadro. El modelo de
+  // palabras se entrenó con los videos corregidos a unidades cuadradas, así que
+  // se aplica la misma corrección de aspecto que en la extracción de WLASL.
+  const aspecto = (elemento.videoWidth || 1) / (elemento.videoHeight || 1);
   if (resultado && resultado.landmarks) {
     resultado.landmarks.forEach((puntos, indice) => {
       let mano = "left";
@@ -196,9 +234,9 @@ function vectorDeManos(resultado) {
       if (etiqueta) mano = etiqueta.toLowerCase();
       const destino = mano.startsWith("left") ? izquierda : derecha;
       for (let j = 0; j < 21; j += 1) {
-        destino[j * 3] = puntos[j].x;
+        destino[j * 3] = puntos[j].x * aspecto;
         destino[j * 3 + 1] = puntos[j].y;
-        destino[j * 3 + 2] = puntos[j].z;
+        destino[j * 3 + 2] = puntos[j].z * aspecto;
       }
     });
   }
@@ -340,9 +378,9 @@ function bucle(tiempo) {
   estado.ultimoVideoTime = video.currentTime;
 
   let resultado = null;
-  if (estado.landmarker) {
+  if (estado.landmarker && !estado.analizandoVideo) {
     try {
-      resultado = estado.landmarker.detectForVideo(video, tiempo);
+      resultado = estado.landmarker.detectForVideo(video, tiempoMediaPipe());
     } catch (error) {
       if (estado.mediapipeListo) log(`Fallo de MediaPipe: ${error.message}`, "mal");
       estado.landmarker = null;
@@ -393,8 +431,10 @@ async function inferirPalabra() {
   if (estado.palabraOcupada || estado.enseñando) return;
   const ahora = performance.now();
   if (ahora - estado.ultimaInferenciaPalabra < 380) return;
-  const recientes = estado.frames.slice(-20);
-  if (recientes.length < 16) return;
+  // Una seña completa dura cerca de un segundo: se analizan los últimos ~45
+  // cuadros (el servidor los remuestrea a la ventana fija del modelo).
+  const recientes = estado.frames.slice(-45);
+  if (recientes.length < 28) return;
   const conMano = recientes.filter((f) => f.mano).length / recientes.length;
   if (conMano < 0.6) return;
 
@@ -415,7 +455,12 @@ async function inferirPalabra() {
     if (respuesta.palabra && confianza >= minimo) {
       if (respuesta.palabra === estado.ultimaPalabra) estado.aciertosPalabra += 1;
       else { estado.ultimaPalabra = respuesta.palabra; estado.aciertosPalabra = 1; }
-      pista.textContent = `${respuesta.origen === "personalizada" ? "Tu seña" : "Modelo"} · ${Math.round(confianza * 100)} %${respuesta.etiqueta ? ` · ${respuesta.etiqueta}` : ""}`;
+      const origen = respuesta.origen === "personalizada"
+        ? "Tu seña"
+        : respuesta.origen === "video"
+          ? "Modelo de video"
+          : "Modelo experimental";
+      pista.textContent = `${origen} · ${Math.round(confianza * 100)} %${respuesta.etiqueta ? ` · ${respuesta.etiqueta}` : ""}`;
       if (
         estado.aciertosPalabra >= 2
         && respuesta.palabra !== estado.palabraBloqueada
@@ -631,6 +676,12 @@ async function refrescarPlantillas() {
     });
     $("txtPlantillas").textContent = `${respuesta.total || 0} ejemplos`;
     $("pillPlantillas").className = `punto ${respuesta.total ? "ok" : ""}`;
+    const persistencia = $("txtPersistencia");
+    if (persistencia) {
+      persistencia.textContent = respuesta.total
+        ? `Guardado en ${respuesta.guardado_en || "el servidor"} · ${respuesta.total} ejemplos${respuesta.actualizado ? ` · ${respuesta.actualizado}` : ""}`
+        : "Aún no has enseñado palabras. Se guardarán automáticamente al grabarlas.";
+    }
   } catch (error) {
     log(`No se pudieron cargar tus señas: ${error.message}`, "mal");
   }
@@ -695,7 +746,10 @@ async function grabarPalabra(palabra, repeticiones, estadoTexto) {
       palabra,
       seq: utiles.map((f) => f.v),
     });
-    log(`Ejemplo ${respuesta.ejemplos} de "${palabra}" guardado.`, "ok");
+    log(
+      `Ejemplo ${respuesta.ejemplos} de "${palabra}" guardado${respuesta.guardado_en ? ` en ${respuesta.guardado_en}` : ""}.`,
+      "ok"
+    );
     await dormir(550);
   }
 }
@@ -725,7 +779,7 @@ async function enseñarPalabra() {
   try {
     await grabarPalabra(palabra, repeticiones, estadoTexto);
     await refrescarPlantillas();
-    estadoTexto.textContent = "Listo. Prueba la seña frente a la cámara.";
+    estadoTexto.textContent = "Listo y guardado. Prueba la seña frente a la cámara.";
   } catch (error) {
     log(`No se pudo enseñar la palabra: ${error.message}`, "mal");
     estadoTexto.textContent = "Error al grabar. Inténtalo otra vez.";
@@ -787,6 +841,186 @@ function escucharBoton(id, funcion) {
   if (elemento) elemento.addEventListener("click", funcion);
 }
 
+// ---------------------------------------------------------------------------
+// Probar una seña completa con un video subido por el usuario
+// ---------------------------------------------------------------------------
+let urlVideoPrueba = null;
+
+function esperarVideoListo(elemento) {
+  return new Promise((resolver, rechazar) => {
+    if (elemento.readyState >= 2 && elemento.videoWidth > 0) {
+      resolver();
+      return;
+    }
+    let hecho = false;
+    const listo = () => {
+      if (hecho) return;
+      hecho = true;
+      resolver();
+    };
+    elemento.addEventListener("loadeddata", listo, { once: true });
+    elemento.addEventListener(
+      "error",
+      () => {
+        if (hecho) return;
+        hecho = true;
+        rechazar(new Error("No se pudo leer el video."));
+      },
+      { once: true }
+    );
+    setTimeout(() => {
+      if (!hecho) {
+        hecho = true;
+        rechazar(new Error("El video tardó demasiado en cargar."));
+      }
+    }, 15000);
+  });
+}
+
+function buscarEnVideo(elemento, tiempo) {
+  return new Promise((resolver) => {
+    let hecho = false;
+    const listo = () => {
+      if (hecho) return;
+      hecho = true;
+      elemento.removeEventListener("seeked", listo);
+      resolver();
+    };
+    elemento.addEventListener("seeked", listo);
+    try {
+      elemento.currentTime = Math.max(0, tiempo);
+    } catch (_) {
+      listo();
+    }
+    setTimeout(() => {
+      if (!hecho) {
+        hecho = true;
+        elemento.removeEventListener("seeked", listo);
+        resolver();
+      }
+    }, 1200);
+  });
+}
+
+function renderTopPrueba(respuesta) {
+  const contenedor = $("topVideoPrueba");
+  contenedor.innerHTML = "";
+  (respuesta.top || []).slice(0, 5).forEach((item) => {
+    const fila = document.createElement("div");
+    fila.className = "top-fila";
+    const nombre = document.createElement("span");
+    nombre.textContent = item.palabra || item.etiqueta || "—";
+    const barra = document.createElement("div");
+    barra.className = "barra-prob";
+    const relleno = document.createElement("i");
+    relleno.style.width = `${Math.round((item.prob || 0) * 100)}%`;
+    barra.appendChild(relleno);
+    const pct = document.createElement("span");
+    pct.textContent = `${Math.round((item.prob || 0) * 100)} %`;
+    fila.append(nombre, barra, pct);
+    contenedor.appendChild(fila);
+  });
+  if (respuesta.palabra) {
+    const boton = document.createElement("button");
+    boton.className = "chip";
+    boton.textContent = `Añadir «${respuesta.palabra}» a la oración`;
+    boton.addEventListener("click", () => {
+      agregarPalabra(respuesta.palabra, respuesta.origen || "video", respuesta.confianza);
+      boton.remove();
+    });
+    contenedor.appendChild(boton);
+  }
+}
+
+async function probarVideo() {
+  const archivo = $("videoPrueba").files && $("videoPrueba").files[0];
+  if (!archivo) {
+    log("Elige primero un video corto.", "mal");
+    return;
+  }
+  if (!estado.landmarker) {
+    log("MediaPipe no está disponible; no se puede analizar el video.", "mal");
+    return;
+  }
+  const elemento = $("videoPruebaVista");
+  const estadoTexto = $("estadoVideoPrueba");
+  const boton = $("btnProbarVideo");
+  boton.disabled = true;
+  estado.analizandoVideo = true;
+  estadoTexto.textContent = "Analizando el video…";
+  try {
+    elemento.pause();
+    await esperarVideoListo(elemento);
+    const cuadros = 32;
+    const duracion = Number(elemento.duration) || 2.5;
+    const inicio = Math.min(duracion * 0.06, 0.4);
+    const fin = Math.max(inicio + 0.2, duracion * 0.94);
+    const seq = [];
+    let conManos = 0;
+    for (let k = 0; k < cuadros; k += 1) {
+      const t = inicio + ((fin - inicio) * k) / Math.max(cuadros - 1, 1);
+      await buscarEnVideo(elemento, Math.min(t, Math.max(duracion - 0.05, 0)));
+      let resultado = null;
+      try {
+        resultado = estado.landmarker.detectForVideo(elemento, tiempoMediaPipe(k * 45));
+      } catch (_) {
+        resultado = null;
+      }
+      if (resultado && resultado.landmarks && resultado.landmarks.length) conManos += 1;
+      seq.push(vectorDeManos(resultado, elemento));
+    }
+    if (!conManos) {
+      estadoTexto.textContent = "No se detectó una mano en el video.";
+      log("El video no muestra una mano detectable.", "mal");
+      return;
+    }
+    const respuesta = await api("/api/palabra", {
+      seq,
+      invertir: false,
+      sensibilidad: 1,
+      usar_modelo: true,
+    });
+    renderTopPrueba(respuesta);
+    const confianza = respuesta.confianza ? ` · ${Math.round(respuesta.confianza * 100)} %` : "";
+    const origen = respuesta.palabra ? ` · ${respuesta.origen || "modelo"}` : "";
+    estadoTexto.textContent = respuesta.palabra
+      ? `Seña reconocida: ${respuesta.palabra}${confianza}${origen} (${conManos}/${cuadros} cuadros con mano)`
+      : `Sin una seña suficientemente segura (${conManos}/${cuadros} cuadros con mano).`;
+    log(
+      respuesta.palabra
+        ? `Video: seña reconocida "${respuesta.palabra}"${confianza}.`
+        : "Video: la seña no superó el umbral de confianza.",
+      respuesta.palabra ? "ok" : ""
+    );
+  } catch (error) {
+    estadoTexto.textContent = "No se pudo analizar el video.";
+    log(`Error al probar el video: ${error.message}`, "mal");
+  } finally {
+    estado.analizandoVideo = false;
+    boton.disabled = false;
+  }
+}
+
+const entradaVideoPrueba = $("videoPrueba");
+if (entradaVideoPrueba) {
+  entradaVideoPrueba.addEventListener("change", (evento) => {
+    const archivo = evento.target.files && evento.target.files[0];
+    const elemento = $("videoPruebaVista");
+    if (!archivo) {
+      elemento.style.display = "none";
+      return;
+    }
+    if (urlVideoPrueba) URL.revokeObjectURL(urlVideoPrueba);
+    urlVideoPrueba = URL.createObjectURL(archivo);
+    elemento.src = urlVideoPrueba;
+    elemento.style.display = "block";
+    elemento.load();
+    $("estadoVideoPrueba").textContent = "Video cargado. Pulsa Probar video.";
+    $("topVideoPrueba").innerHTML = "";
+  });
+}
+escucharBoton("btnProbarVideo", probarVideo);
+
 escucharBoton("btnCamara", iniciarCamara);
 escucharBoton("btnPausa", () => {
   estado.pausado = !estado.pausado;
@@ -804,6 +1038,7 @@ escucharBoton("btnBorrar", () => {
     pedirSugerencias();
   } else if (estado.oracion.length) {
     estado.oracion.pop();
+    guardarOracion();
     renderOracion();
   }
 });
@@ -811,6 +1046,7 @@ escucharBoton("btnLimpiar", () => {
   estado.oracion = [];
   estado.textoActual = "";
   estado.palabraBloqueada = null;
+  guardarOracion();
   renderOracion();
   renderActual();
   limpiarChips();
@@ -851,17 +1087,33 @@ $("chkTop").addEventListener("change", () => { top5.innerHTML = ""; });
 async function cargarEstado() {
   try {
     const respuesta = await fetch("/api/estado").then((r) => r.json());
-    if (respuesta.modelo_palabras) {
+    if (respuesta.modelo_videos) {
       $("pillModelo").className = "punto ok";
+      const exactitud = respuesta.exactitud_videos !== null && respuesta.exactitud_videos !== undefined
+        ? ` · ${Math.round(respuesta.exactitud_videos * 100)} % OOF`
+        : "";
+      $("txtModelo").textContent = `Modelo: ${respuesta.clases_videos} señas (video)${exactitud}`;
+      log(
+        `Modelo de señas con videos: ${respuesta.clases_videos} palabras · umbral ${respuesta.umbral_videos}${exactitud}.`,
+        "ok"
+      );
+    } else if (respuesta.modelo_palabras) {
+      $("pillModelo").className = "punto espera";
       $("txtModelo").textContent = `Modelo: ${respuesta.clases_modelo} signos (exp.)`;
     } else {
       $("pillModelo").className = "punto mal";
       $("txtModelo").textContent = "Modelo: error";
       log(`Modelo de palabras: ${respuesta.error_modelo}`, "mal");
     }
+    if (respuesta.error_video) {
+      log(`Modelo de videos no disponible: ${respuesta.error_video}`, "mal");
+    }
     $("txtPlantillas").textContent = `${respuesta.plantillas || 0} ejemplos`;
     $("pillPlantillas").className = `punto ${respuesta.plantillas ? "ok" : ""}`;
     log(`Servidor listo · dispositivo ${respuesta.dispositivo} · ${respuesta.clases_modelo} signos.`);
+    if (respuesta.guardado_en) {
+      log(`Vocabulario persistente en ${respuesta.guardado_en}.`);
+    }
     if (respuesta.letras_disponibles) {
       log("Modelo de letras disponible; se cargará en la primera lectura.");
     }
@@ -881,10 +1133,14 @@ window.addEventListener("beforeunload", () => {
   if (video.srcObject) video.srcObject.getTracks().forEach((p) => p.stop());
 });
 
+restaurarOracion();
 pintarEstado();
 renderOracion();
 renderActual();
 log("Página cargada. Activa la cámara para comenzar.");
+if (estado.oracion.length) {
+  log("Oración anterior restaurada desde este navegador.", "ok");
+}
 cargarEstado();
 iniciarMediaPipe();
 

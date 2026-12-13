@@ -2,6 +2,7 @@
 data/
 reports/figures/
 reports/*.png
+reports/wlasl_landmarks_v2.json
 capturas*.png
 captura_publica.png
 *.zip
@@ -15,6 +16,8 @@ models/asl_i3d/
 models/openvino/
 models/cache/
 models/senas_usuario.json
+models/senas_usuario.json.bak
+models/letras_manos_respaldo_*.pt
 
 # --- Entorno y temporales ---
 .venv/

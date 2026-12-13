@@ -39,40 +39,57 @@ oraciones) desde la cámara del navegador (celular/laptop). FastAPI + MediaPipe 
     `videoWidth/videoHeight` (el dataset es cuadrado).
   - **Espejo** (`chkEspejo`) para mano izquierda: servidor hace `x → -x`.
   - Respaldo: ViT `/api/letra` si no hay modelo de landmarks.
-- **Palabras:** señas propias con **DTW** (`src/palabras.py`), plantillas de 24 cuadros.
-  El modelo preentrenado de 77 signos es **experimental**. Devuelve `alternativas`.
+- **Palabras:** prioridad **plantillas propias DTW** (`src/palabras.py`, 24 cuadros) >
+  **modelo de videos WLASL** (`src/palabras_video.py`, CNN1D+BiGRU+atención, 68 clases:
+  50 válidas + 18 negativas) > **modelo de 77 signos** solo si falta el de videos.
+  - Recorte de la racha con manos visibles y TTA de 3 ventanas solapadas del 88 %.
+  - Las 18 clases ajenas nunca se devuelven; sirven para rechazar señas desconocidas.
+  - Umbral calibrado 0,49; margen 0,0; ~2,3 % de falsos positivos en señas ajenas.
+  - Devuelve `alternativas`; persistencia atómica de plantillas con `.bak`.
 - **Oraciones:** palabras reconocidas se agregan tras 2 lecturas seguidas; deletreo se
-  autocorrige con diccionario; chips para corregir la última palabra.
+  autocorrige con diccionario; chips para corregir la última palabra; oración persistida
+  en `localStorage` del navegador.
 
-## Métricas del modelo de letras (no romperlas)
+## Métricas (no romperlas)
 
-- Top-1 **96,36 %**, Top-3 **98,44 %** (1.730 muestras test).
-- Débiles: N 71 %, Q 84 %, D 86 %, space 77 %, M 91 %. El resto ~95–100 %.
-- No reentrenar sin volver a medir; el dataset de landmarks está en
-  `reports/letras_landmarks_full2.json`.
+- Letras: Top-1 **96,4 %**, Top-3 **98,2 %** (1.730 muestras test, ensemble de 3 semillas).
+  Débiles: N 71,4 %, space 75,8 %, D 86,4 %, Q 87,3 %, M 89,1 %. El resto ~95–100 %.
+  Dataset: `reports/letras_landmarks_full2.json`.
+- Palabras: OOF top-1 **75,3 %**, top-5 **93,6 %** en las 50 palabras válidas (477 videos).
+  Cobertura calibrada 63,7 %, precisión 88,6 %, falsos positivos 2,3 %.
+- No reentrenar sin volver a medir y recalibrar.
 
 ## Reglas de trabajo
 
 - No cambiar la **corrección de aspecto** ni el orden de features sin reentrenar.
 - Si se cambia `normalizar_mano`/features, hay que **reentrenar** y verificar top-1/3.
 - Mantener la ruta de landmarks como principal y el ViT como respaldo.
+- Mantener el **recorte de manos + corrección de aspecto** en el modelo de palabras:
+  WLASL y el vivo deben usar el mismo pipeline.
+- No dejar que el modelo de 77 signos decida cuando el modelo de videos está cargado:
+  su rechazo calibrado es autoritativo (evita falsos positivos en señas desconocidas).
 - Producción debe correr **sin** `ASL_DEV`.
 - Las plantillas de señas (`models/senas_usuario.json`) son **globales**; limpiarlas
-  tras pruebas (dejar en 0).
+  tras pruebas (dejar en 0). El archivo está en `.gitignore`.
 - Tras cambios, ejecutar:
-  `tools/smoke_vivo.py`, `tools/smoke_letras_vivo.py`, `tools/validar_dtw.py`.
+  `tools/smoke_vivo.py`, `tools/smoke_letras_vivo.py`, `tools/validar_dtw.py` y
+  `tools/smoke_video_panel.py` (aceptar `hello`, rechazar `dog`).
 
 ## Comandos clave
 
 ```powershell
-# Entrenar letras
+# Entrenar letras (ensemble de 3 semillas)
 & .\.venv\Scripts\python.exe tools\entrenar_letras_manos.py `
-  --datos reports\letras_landmarks_full2.json --salida models\letras_manos.pt --epocas 300
+  --datos reports\letras_landmarks_full2.json --epocas 220 --semillas 3
 
 # Extraer landmarks del dataset (requiere ASL_DEV=1)
 & .\.venv\Scripts\python.exe tools\extraer_letras_landmarks.py `
   --clases "A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z,del,space" `
   --train 140 --test 70 --salida reports\letras_landmarks_full2.json
+
+# Entrenar y calibrar palabras con videos WLASL
+& .\.venv\Scripts\python.exe tools\entrenar_palabras_videos.py --epocas 120 --mixup 0.2
+& .\.venv\Scripts\python.exe tools\calibrar_palabras_videos.py --fp-max 0.03 --precision-min 0.88
 
 # Reiniciar servidor
 $conn = Get-NetTCPConnection -LocalPort 7861 -State Listen -ErrorAction SilentlyContinue
@@ -85,5 +102,7 @@ Start-Process -FilePath ".\.venv\Scripts\python.exe" -ArgumentList '-u','app\app
 
 - M/N se confunden (formas casi idénticas); J/Z son dinámicas.
 - Dataset 93 % mano derecha (usar Espejo para zurdos).
+- Modelo de palabras: top-1 75 %; señas con pocos videos (`hello`, `eat`, `drink`,
+  `learn`, `school`, `speak`) fallan más. Cobertura ~64 %: prefiere rechazar a inventar.
 - No hay reconocimiento de oraciones ASL continuas de fábrica.
 - El túnel de Cloudflare es temporal.
