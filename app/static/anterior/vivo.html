@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="icon" href="data:,">
+  <title>ASL en vivo · palabras y oraciones</title>
+  <link rel="stylesheet" href="/static/vivo.css">
+</head>
+<body>
+<header>
+  <div class="marca">
+    <div class="logo">ASL</div>
+    <div>
+      <h1>ASL en vivo</h1>
+      <p class="sub">Señas, palabras y oraciones desde la cámara · respuesta en menos de 2 segundos</p>
+    </div>
+  </div>
+  <div class="estado-general">
+    <span class="pastilla"><i class="punto" id="pillCamara"></i><span id="txtCamara">Cámara apagada</span></span>
+    <span class="pastilla"><i class="punto" id="pillManos"></i><span id="txtManos">Manos: —</span></span>
+    <span class="pastilla"><i class="punto" id="pillModelo"></i><span id="txtModelo">Modelo: cargando</span></span>
+    <span class="pastilla"><i class="punto" id="pillPlantillas"></i><span id="txtPlantillas">0 ejemplos</span></span>
+  </div>
+</header>
+
+<main>
+  <section class="tarjeta">
+    <div class="video-caja">
+      <video id="video" autoplay playsinline muted></video>
+      <canvas id="overlay"></canvas>
+      <div class="sin-camara" id="sinCamara">
+        <div>
+          <strong>Activa la cámara para empezar</strong>
+          Funciona en laptop y celular. El video se procesa en tu navegador; solo los puntos de la mano viajan al servidor.
+        </div>
+      </div>
+      <div class="insignias">
+        <span class="pastilla" id="badgeModo">Modo: señas</span>
+        <span class="pastilla" id="badgeFps">0 fps</span>
+        <span class="pastilla" id="badgeLatencia">— ms</span>
+      </div>
+      <div class="cuenta-regresiva" id="cuenta"></div>
+    </div>
+
+    <div class="barra">
+      <button class="principal" id="btnCamara">Activar cámara</button>
+      <button id="btnPausa" disabled>Pausar</button>
+      <button class="mini" id="btnBorrar">Borrar palabra</button>
+      <button class="mini" id="btnLimpiar">Limpiar oración</button>
+      <button class="mini" id="btnCopiar">Copiar</button>
+      <button class="mini violeta" id="btnLeer">Leer en voz alta</button>
+    </div>
+
+    <div class="pantalla-texto">
+      <div class="etiqueta">Oración reconocida</div>
+      <div id="oracion" class="vacia">…</div>
+      <div class="linea-secundaria">
+        <span id="actual"></span>
+        <span id="pista">Levanta la mano y mantén la seña ~1 segundo.</span>
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+  </section>
+
+  <aside class="tarjeta panel">
+    <div class="tabs">
+      <button id="tabSenas" class="activo">Señas / palabras</button>
+      <button id="tabDeletreo">Deletreo inteligente</button>
+    </div>
+
+    <div class="seccion" id="panelSenas">
+      <h2>Reconocimiento de palabras</h2>
+      <p><b>Lo más fiable son tus propias señas.</b> Graba 3-5 repeticiones de cada palabra y el sistema la reconocerá al instante, sin reentrenar. Cuando la misma seña se repite en dos lecturas seguidas, se agrega a la oración.</p>
+      <p>También hay un <b>modelo de señas completas entrenado con videos</b> (WLASL): reconoce palabras como <b>hola, comer, beber, agua, sí, no, familia, amigo</b> y muchas más. Es un modelo de demostración: puede fallar si la seña se hace muy distinto a la del video.</p>
+      <p>El modelo preentrenado de 77 signos queda como pista <b>experimental</b>.</p>
+      <div class="top5" id="top5"></div>
+    </div>
+
+    <div class="seccion" id="panelDeletreo" style="display:none">
+      <h2>Deletreo con autocompletado</h2>
+      <p>Deletrea con el alfabeto ASL. El reconocimiento usa los <b>puntos de la mano</b> (21 articulaciones), así que funciona con distintos fondos, luces y cámaras. Al separar la mano (o pulsar <b>Terminar palabra</b>) el sistema corrige y completa la palabra con un diccionario español. Así puedes escribir cualquier nombre o palabra que no esté en el vocabulario de señas.</p>
+      <p id="sugerencias" style="color:var(--acento)"></p>
+      <button class="mini" id="btnTerminar">Terminar palabra</button>
+    </div>
+
+    <div class="seccion">
+      <h2>Enseñar una palabra nueva</h2>
+      <p>Graba 3 a 5 repeticiones de la seña. El aprendizaje es instantáneo y se guarda en el equipo. Ideal para verbos y cosas de tu día a día.</p>
+      <div class="fila">
+        <input type="text" id="ensenarPalabra" placeholder="Ej.: comer, gracias, mi casa" autocomplete="off">
+        <select id="ensenarReps">
+          <option value="3">3 repeticiones</option>
+          <option value="5" selected>5 repeticiones</option>
+          <option value="7">7 repeticiones</option>
+        </select>
+      </div>
+      <div class="fila" style="margin-top:9px">
+        <button class="violeta" id="btnEnseñar">Grabar ejemplos</button>
+        <span id="estadoEnseñanza" style="color:var(--tenue);font-size:12px"></span>
+      </div>
+      <div class="enseñadas" id="listaEnseñadas" style="margin-top:10px"></div>
+      <p id="txtPersistencia" style="color:var(--tenue);font-size:12px;margin-top:6px">
+        El vocabulario se guarda en el servidor; al recargar la página sigue disponible.
+      </p>
+    </div>
+
+    <div class="seccion">
+      <h2>Entrenamiento rápido</h2>
+      <p>Escribe varias palabras separadas por comas y graba todas seguidas. El sistema te pedirá cada seña con una cuenta regresiva. Perfecto para preparar tu vocabulario de verbos y frases diarias.</p>
+      <div class="fila">
+        <input type="text" id="listaPalabras" placeholder="Ej.: comer, beber, gracias, mi casa" autocomplete="off">
+      </div>
+      <div class="fila" style="margin-top:9px">
+        <button class="violeta" id="btnEntrenarLista">Entrenar lista</button>
+        <span id="estadoLista" style="color:var(--tenue);font-size:12px"></span>
+      </div>
+    </div>
+
+    <div class="seccion">
+      <h2>Probar con un video</h2>
+      <p>Sube un video corto con una seña completa —por ejemplo <b>eat</b> o <b>hello</b>— y el sistema analiza los mismos 21 puntos de la mano que usa en vivo. Sirve para comprobar el modelo entrenado con videos.</p>
+      <input type="file" id="videoPrueba" accept="video/*">
+      <video id="videoPruebaVista" muted playsinline controls
+             style="display:none;max-width:100%;margin-top:8px;border-radius:8px"></video>
+      <div class="fila" style="margin-top:8px">
+        <button class="violeta" id="btnProbarVideo">Probar video</button>
+        <span id="estadoVideoPrueba" style="color:var(--tenue);font-size:12px"></span>
+      </div>
+      <div class="top5" id="topVideoPrueba"></div>
+    </div>
+
+    <div class="seccion">
+      <h2>Ajustes</h2>
+      <label class="opcion">Confianza mínima <b id="valorConfianza">45 %</b></label>
+      <input type="range" id="sliderConfianza" min="0.3" max="0.8" step="0.01" value="0.45">
+      <label class="opcion" style="margin-top:8px">Tolerancia de tus señas <b id="valorSensibilidad">1.00×</b></label>
+      <input type="range" id="sliderSensibilidad" min="0.6" max="1.5" step="0.05" value="1">
+      <div class="fila" style="margin-top:10px">
+        <label class="opcion"><input type="checkbox" id="chkInvertir"> Invertir manos</label>
+        <label class="opcion"><input type="checkbox" id="chkTop" checked> Ver probabilidades</label>
+      </div>
+      <div class="fila" style="margin-top:8px">
+        <label class="opcion"><input type="checkbox" id="chkModelo" checked> Usar modelo preentrenado (experimental)</label>
+      </div>
+      <div class="fila" style="margin-top:8px">
+        <label class="opcion"><input type="checkbox" id="chkEspejo"> Espejo · si deletreas con la mano izquierda</label>
+      </div>
+    </div>
+
+    <div class="seccion">
+      <h2>Actividad</h2>
+      <div id="registro"></div>
+    </div>
+  </aside>
+</main>
+
+<footer>
+  Deletreo: modelo de letras por puntos de la mano (96,4 % en test interno), con respaldo Vision Transformer. Palabras: modelo de señas completas entrenado con videos WLASL + tus propias señas con DTW (la mejor precisión) + modelo preentrenado de 77 signos (experimental).
+  <br>Tu vocabulario enseñado y la oración se guardan en el servidor y en este navegador; al recargar no se pierden.
+  <br>¿Deletreas con la mano izquierda? Activa <b>Espejo</b> en Ajustes.
+  <br>Consejo: luz frontal, fondo despejado y mano completa dentro del cuadro. En el celular usa Chrome o Safari actualizado; el enlace debe abrirse con HTTPS para permitir la cámara.
+</footer>
+
+<script type="module" src="/static/vivo.js"></script>
+</body>
+</html>

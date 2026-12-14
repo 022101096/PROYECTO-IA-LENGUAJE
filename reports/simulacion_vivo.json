@@ -1,0 +1,19 @@
+{
+ "theta": 0.2,
+ "alfa": 0.7,
+ "palabras": {
+  "acierto": 0.755,
+  "incluye": 0.782,
+  "equivocada": 0.047,
+  "duda": 0.163,
+  "nada": 0.008,
+  "de_mas": 0.028,
+  "opciones": 0.948
+ },
+ "oraciones": {
+  "oraciones": 200,
+  "error_por_sena": 0.196,
+  "exactas": 0.46,
+  "sobrantes": 0.033
+ }
+}

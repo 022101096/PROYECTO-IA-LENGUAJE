@@ -1,0 +1,4591 @@
+{
+ "senas": [
+  {
+   "id": "i",
+   "en": "I",
+   "es": "yo",
+   "tipo": "pron",
+   "citizen": [
+    "ME"
+   ],
+   "wlasl": [
+    "me",
+    "i"
+   ]
+  },
+  {
+   "id": "you",
+   "en": "you",
+   "es": "tú",
+   "tipo": "pron",
+   "citizen": [
+    "YOU"
+   ],
+   "wlasl": [
+    "you"
+   ]
+  },
+  {
+   "id": "he / she",
+   "en": "he / she",
+   "es": "él / ella",
+   "tipo": "pron",
+   "citizen": [
+    "HE"
+   ],
+   "wlasl": [
+    "he",
+    "she"
+   ]
+  },
+  {
+   "id": "we",
+   "en": "we",
+   "es": "nosotros",
+   "tipo": "pron",
+   "citizen": [
+    "WE",
+    "US"
+   ],
+   "wlasl": [
+    "we",
+    "us"
+   ]
+  },
+  {
+   "id": "they",
+   "en": "they",
+   "es": "ellos",
+   "tipo": "pron",
+   "citizen": [
+    "THEY1",
+    "THEY2"
+   ],
+   "wlasl": [
+    "they"
+   ]
+  },
+  {
+   "id": "my",
+   "en": "my",
+   "es": "mi",
+   "tipo": "pos",
+   "citizen": [
+    "MY",
+    "MINE"
+   ],
+   "wlasl": [
+    "my",
+    "mine"
+   ]
+  },
+  {
+   "id": "your",
+   "en": "your",
+   "es": "tu",
+   "tipo": "pos",
+   "citizen": [
+    "YOUR"
+   ],
+   "wlasl": [
+    "your"
+   ]
+  },
+  {
+   "id": "our",
+   "en": "our",
+   "es": "nuestro",
+   "tipo": "pos",
+   "citizen": [
+    "OUR"
+   ],
+   "wlasl": [
+    "our"
+   ]
+  },
+  {
+   "id": "hello",
+   "en": "hello",
+   "es": "hola",
+   "tipo": "x",
+   "citizen": [
+    "HELLO"
+   ],
+   "wlasl": [
+    "hello",
+    "hi"
+   ]
+  },
+  {
+   "id": "goodbye",
+   "en": "goodbye",
+   "es": "adiós",
+   "tipo": "x",
+   "citizen": [
+    "BYE"
+   ],
+   "wlasl": [
+    "goodbye",
+    "bye"
+   ]
+  },
+  {
+   "id": "please",
+   "en": "please",
+   "es": "por favor",
+   "tipo": "x",
+   "citizen": [
+    "PLEASE"
+   ],
+   "wlasl": [
+    "please"
+   ]
+  },
+  {
+   "id": "thank you",
+   "en": "thank you",
+   "es": "gracias",
+   "tipo": "x",
+   "citizen": [
+    "THANKYOU"
+   ],
+   "wlasl": [
+    "thank you",
+    "thanks"
+   ]
+  },
+  {
+   "id": "sorry",
+   "en": "sorry",
+   "es": "perdón",
+   "tipo": "x",
+   "citizen": [
+    "SORRY"
+   ],
+   "wlasl": [
+    "sorry"
+   ]
+  },
+  {
+   "id": "welcome",
+   "en": "welcome",
+   "es": "bienvenido",
+   "tipo": "x",
+   "citizen": [
+    "WELCOME1",
+    "WELCOME2"
+   ],
+   "wlasl": [
+    "welcome"
+   ]
+  },
+  {
+   "id": "yes",
+   "en": "yes",
+   "es": "sí",
+   "tipo": "x",
+   "citizen": [
+    "YES"
+   ],
+   "wlasl": [
+    "yes"
+   ]
+  },
+  {
+   "id": "no",
+   "en": "no",
+   "es": "no",
+   "tipo": "x",
+   "citizen": [
+    "NO"
+   ],
+   "wlasl": [
+    "no"
+   ]
+  },
+  {
+   "id": "ok",
+   "en": "OK",
+   "es": "de acuerdo",
+   "tipo": "x",
+   "citizen": [
+    "OK",
+    "ALRIGHT"
+   ],
+   "wlasl": [
+    "ok"
+   ]
+  },
+  {
+   "id": "maybe",
+   "en": "maybe",
+   "es": "quizás",
+   "tipo": "adv",
+   "citizen": [
+    "MAYBE"
+   ],
+   "wlasl": [
+    "maybe"
+   ]
+  },
+  {
+   "id": "congratulations",
+   "en": "congratulations",
+   "es": "felicidades",
+   "tipo": "x",
+   "citizen": [
+    "CONGRATULATIONS"
+   ],
+   "wlasl": [
+    "congratulations"
+   ]
+  },
+  {
+   "id": "i love you",
+   "en": "I love you",
+   "es": "te amo",
+   "tipo": "x",
+   "citizen": [
+    "ILOVEYOU"
+   ],
+   "wlasl": [
+    "i love you"
+   ]
+  },
+  {
+   "id": "excuse me",
+   "en": "excuse me",
+   "es": "disculpa",
+   "tipo": "x",
+   "citizen": [
+    "EXCUSE"
+   ],
+   "wlasl": [
+    "excuse"
+   ]
+  },
+  {
+   "id": "what",
+   "en": "what",
+   "es": "qué",
+   "tipo": "q",
+   "citizen": [
+    "WHAT1",
+    "WHAT2",
+    "W.H.A.T"
+   ],
+   "wlasl": [
+    "what"
+   ]
+  },
+  {
+   "id": "who",
+   "en": "who",
+   "es": "quién",
+   "tipo": "q",
+   "citizen": [
+    "WHO"
+   ],
+   "wlasl": [
+    "who"
+   ]
+  },
+  {
+   "id": "where",
+   "en": "where",
+   "es": "dónde",
+   "tipo": "q",
+   "citizen": [
+    "WHERE"
+   ],
+   "wlasl": [
+    "where"
+   ]
+  },
+  {
+   "id": "when",
+   "en": "when",
+   "es": "cuándo",
+   "tipo": "q",
+   "citizen": [
+    "WHEN"
+   ],
+   "wlasl": [
+    "when"
+   ]
+  },
+  {
+   "id": "why",
+   "en": "why",
+   "es": "por qué",
+   "tipo": "q",
+   "citizen": [
+    "WHY"
+   ],
+   "wlasl": [
+    "why"
+   ]
+  },
+  {
+   "id": "how",
+   "en": "how",
+   "es": "cómo",
+   "tipo": "q",
+   "citizen": [
+    "HOW1",
+    "HOW2"
+   ],
+   "wlasl": [
+    "how"
+   ]
+  },
+  {
+   "id": "which",
+   "en": "which",
+   "es": "cuál",
+   "tipo": "q",
+   "citizen": [
+    "WHICH"
+   ],
+   "wlasl": [
+    "which"
+   ]
+  },
+  {
+   "id": "eat",
+   "en": "eat",
+   "es": "comer",
+   "tipo": "v",
+   "citizen": [
+    "EAT1",
+    "EAT2"
+   ],
+   "wlasl": [
+    "eat",
+    "food"
+   ]
+  },
+  {
+   "id": "drink",
+   "en": "drink",
+   "es": "beber",
+   "tipo": "v",
+   "citizen": [
+    "DRINK1",
+    "DRINK2"
+   ],
+   "wlasl": [
+    "drink"
+   ]
+  },
+  {
+   "id": "want",
+   "en": "want",
+   "es": "querer",
+   "tipo": "v",
+   "citizen": [
+    "WANT1",
+    "WANT2"
+   ],
+   "wlasl": [
+    "want"
+   ]
+  },
+  {
+   "id": "need",
+   "en": "need",
+   "es": "necesitar",
+   "tipo": "v",
+   "citizen": [
+    "NEED",
+    "MUST"
+   ],
+   "wlasl": [
+    "need"
+   ]
+  },
+  {
+   "id": "have",
+   "en": "have",
+   "es": "tener",
+   "tipo": "v",
+   "citizen": [
+    "HAVE"
+   ],
+   "wlasl": [
+    "have"
+   ]
+  },
+  {
+   "id": "like",
+   "en": "like",
+   "es": "gustar",
+   "tipo": "v",
+   "citizen": [
+    "LIKE"
+   ],
+   "wlasl": [
+    "like"
+   ]
+  },
+  {
+   "id": "don't like",
+   "en": "don't like",
+   "es": "no gustar",
+   "tipo": "v",
+   "citizen": [
+    "DONTLIKE",
+    "DISLIKE"
+   ],
+   "wlasl": [
+    "dislike"
+   ]
+  },
+  {
+   "id": "don't want",
+   "en": "don't want",
+   "es": "no querer",
+   "tipo": "v",
+   "citizen": [
+    "DONTWANT"
+   ],
+   "wlasl": [
+    "don't want"
+   ]
+  },
+  {
+   "id": "don't know",
+   "en": "don't know",
+   "es": "no saber",
+   "tipo": "v",
+   "citizen": [
+    "DONTKNOW"
+   ],
+   "wlasl": [
+    "don't know"
+   ]
+  },
+  {
+   "id": "don't understand",
+   "en": "don't understand",
+   "es": "no entender",
+   "tipo": "v",
+   "citizen": [
+    "NOTUNDERSTAND"
+   ],
+   "wlasl": [
+    "don't understand"
+   ]
+  },
+  {
+   "id": "love",
+   "en": "love",
+   "es": "amar",
+   "tipo": "v",
+   "citizen": [
+    "LOVE"
+   ],
+   "wlasl": [
+    "love"
+   ]
+  },
+  {
+   "id": "hate",
+   "en": "hate",
+   "es": "odiar",
+   "tipo": "v",
+   "citizen": [
+    "HATE"
+   ],
+   "wlasl": [
+    "hate"
+   ]
+  },
+  {
+   "id": "know",
+   "en": "know",
+   "es": "saber",
+   "tipo": "v",
+   "citizen": [
+    "KNOW"
+   ],
+   "wlasl": [
+    "know"
+   ]
+  },
+  {
+   "id": "understand",
+   "en": "understand",
+   "es": "entender",
+   "tipo": "v",
+   "citizen": [
+    "UNDERSTAND"
+   ],
+   "wlasl": [
+    "understand"
+   ]
+  },
+  {
+   "id": "think",
+   "en": "think",
+   "es": "pensar",
+   "tipo": "v",
+   "citizen": [
+    "THINK"
+   ],
+   "wlasl": [
+    "think"
+   ]
+  },
+  {
+   "id": "remember",
+   "en": "remember",
+   "es": "recordar",
+   "tipo": "v",
+   "citizen": [
+    "REMEMBER1",
+    "REMEMBER2"
+   ],
+   "wlasl": [
+    "remember"
+   ]
+  },
+  {
+   "id": "forget",
+   "en": "forget",
+   "es": "olvidar",
+   "tipo": "v",
+   "citizen": [
+    "FORGETFUL"
+   ],
+   "wlasl": [
+    "forget"
+   ]
+  },
+  {
+   "id": "learn",
+   "en": "learn",
+   "es": "aprender",
+   "tipo": "v",
+   "citizen": [
+    "LEARN"
+   ],
+   "wlasl": [
+    "learn"
+   ]
+  },
+  {
+   "id": "study",
+   "en": "study",
+   "es": "estudiar",
+   "tipo": "v",
+   "citizen": [
+    "STUDY"
+   ],
+   "wlasl": [
+    "study"
+   ]
+  },
+  {
+   "id": "teach",
+   "en": "teach",
+   "es": "enseñar",
+   "tipo": "v",
+   "citizen": [
+    "TEACH1",
+    "TEACH2"
+   ],
+   "wlasl": [
+    "teach"
+   ]
+  },
+  {
+   "id": "read",
+   "en": "read",
+   "es": "leer",
+   "tipo": "v",
+   "citizen": [
+    "READ"
+   ],
+   "wlasl": [
+    "read"
+   ]
+  },
+  {
+   "id": "write",
+   "en": "write",
+   "es": "escribir",
+   "tipo": "v",
+   "citizen": [
+    "WRITE"
+   ],
+   "wlasl": [
+    "write"
+   ]
+  },
+  {
+   "id": "see",
+   "en": "see",
+   "es": "ver",
+   "tipo": "v",
+   "citizen": [
+    "SEE"
+   ],
+   "wlasl": [
+    "see"
+   ]
+  },
+  {
+   "id": "look",
+   "en": "look",
+   "es": "mirar",
+   "tipo": "v",
+   "citizen": [
+    "LOOKAT",
+    "WATCH"
+   ],
+   "wlasl": [
+    "look",
+    "look at",
+    "watch"
+   ]
+  },
+  {
+   "id": "hear",
+   "en": "hear",
+   "es": "oír",
+   "tipo": "v",
+   "citizen": [
+    "HEAR1",
+    "HEAR2"
+   ],
+   "wlasl": [
+    "hear"
+   ]
+  },
+  {
+   "id": "listen",
+   "en": "listen",
+   "es": "escuchar",
+   "tipo": "v",
+   "citizen": [
+    "LISTEN"
+   ],
+   "wlasl": [
+    "listen"
+   ]
+  },
+  {
+   "id": "talk",
+   "en": "talk",
+   "es": "hablar",
+   "tipo": "v",
+   "citizen": [
+    "TALK1",
+    "TALK2"
+   ],
+   "wlasl": [
+    "talk",
+    "speak"
+   ]
+  },
+  {
+   "id": "say",
+   "en": "say",
+   "es": "decir",
+   "tipo": "v",
+   "citizen": [
+    "TELL"
+   ],
+   "wlasl": [
+    "tell",
+    "say"
+   ]
+  },
+  {
+   "id": "ask",
+   "en": "ask",
+   "es": "preguntar",
+   "tipo": "v",
+   "citizen": [
+    "ASK"
+   ],
+   "wlasl": [
+    "ask"
+   ]
+  },
+  {
+   "id": "answer",
+   "en": "answer",
+   "es": "responder",
+   "tipo": "v",
+   "citizen": [
+    "ANSWER"
+   ],
+   "wlasl": [
+    "answer"
+   ]
+  },
+  {
+   "id": "sign",
+   "en": "sign",
+   "es": "hacer señas",
+   "tipo": "v",
+   "citizen": [
+    "SIGN",
+    "SIGNLANGUAGE"
+   ],
+   "wlasl": [
+    "sign",
+    "sign language"
+   ]
+  },
+  {
+   "id": "go",
+   "en": "go",
+   "es": "ir",
+   "tipo": "v",
+   "citizen": [
+    "GO"
+   ],
+   "wlasl": [
+    "go"
+   ]
+  },
+  {
+   "id": "come",
+   "en": "come",
+   "es": "venir",
+   "tipo": "v",
+   "citizen": [
+    "COME",
+    "COMEHERE"
+   ],
+   "wlasl": [
+    "come"
+   ]
+  },
+  {
+   "id": "leave",
+   "en": "leave",
+   "es": "salir",
+   "tipo": "v",
+   "citizen": [
+    "LEAVE"
+   ],
+   "wlasl": [
+    "leave"
+   ]
+  },
+  {
+   "id": "arrive",
+   "en": "arrive",
+   "es": "llegar",
+   "tipo": "v",
+   "citizen": [
+    "ARRIVE"
+   ],
+   "wlasl": [
+    "arrive"
+   ]
+  },
+  {
+   "id": "walk",
+   "en": "walk",
+   "es": "caminar",
+   "tipo": "v",
+   "citizen": [
+    "WALK1",
+    "WALK2"
+   ],
+   "wlasl": [
+    "walk"
+   ]
+  },
+  {
+   "id": "run",
+   "en": "run",
+   "es": "correr",
+   "tipo": "v",
+   "citizen": [
+    "RUN1",
+    "RUN2"
+   ],
+   "wlasl": [
+    "run"
+   ]
+  },
+  {
+   "id": "drive",
+   "en": "drive",
+   "es": "conducir",
+   "tipo": "v",
+   "citizen": [
+    "DRIVE"
+   ],
+   "wlasl": [
+    "drive"
+   ]
+  },
+  {
+   "id": "travel",
+   "en": "travel",
+   "es": "viajar",
+   "tipo": "v",
+   "citizen": [
+    "TRAVEL",
+    "TRIP1",
+    "TRIP2"
+   ],
+   "wlasl": [
+    "travel"
+   ]
+  },
+  {
+   "id": "fly",
+   "en": "fly",
+   "es": "volar",
+   "tipo": "v",
+   "citizen": [
+    "FLY"
+   ],
+   "wlasl": [
+    "fly"
+   ]
+  },
+  {
+   "id": "work",
+   "en": "work",
+   "es": "trabajar",
+   "tipo": "v",
+   "citizen": [
+    "WORK"
+   ],
+   "wlasl": [
+    "work"
+   ]
+  },
+  {
+   "id": "help",
+   "en": "help",
+   "es": "ayudar",
+   "tipo": "v",
+   "citizen": [
+    "HELP"
+   ],
+   "wlasl": [
+    "help"
+   ]
+  },
+  {
+   "id": "play",
+   "en": "play",
+   "es": "jugar",
+   "tipo": "v",
+   "citizen": [
+    "PLAY"
+   ],
+   "wlasl": [
+    "play"
+   ]
+  },
+  {
+   "id": "sleep",
+   "en": "sleep",
+   "es": "dormir",
+   "tipo": "v",
+   "citizen": [
+    "SLEEP"
+   ],
+   "wlasl": [
+    "sleep"
+   ]
+  },
+  {
+   "id": "wake up",
+   "en": "wake up",
+   "es": "despertar",
+   "tipo": "v",
+   "citizen": [
+    "AWAKE"
+   ],
+   "wlasl": [
+    "wake up",
+    "awake"
+   ]
+  },
+  {
+   "id": "rest",
+   "en": "rest",
+   "es": "descansar",
+   "tipo": "v",
+   "citizen": [
+    "REST",
+    "RELAX1",
+    "RELAX2"
+   ],
+   "wlasl": [
+    "rest",
+    "relax"
+   ]
+  },
+  {
+   "id": "sit",
+   "en": "sit",
+   "es": "sentarse",
+   "tipo": "v",
+   "citizen": [
+    "SIT"
+   ],
+   "wlasl": [
+    "sit"
+   ]
+  },
+  {
+   "id": "stand",
+   "en": "stand",
+   "es": "pararse",
+   "tipo": "v",
+   "citizen": [
+    "STAND1",
+    "STAND2",
+    "STAND-UP"
+   ],
+   "wlasl": [
+    "stand"
+   ]
+  },
+  {
+   "id": "stop",
+   "en": "stop",
+   "es": "parar",
+   "tipo": "v",
+   "citizen": [
+    "STOP"
+   ],
+   "wlasl": [
+    "stop"
+   ]
+  },
+  {
+   "id": "start",
+   "en": "start",
+   "es": "empezar",
+   "tipo": "v",
+   "citizen": [
+    "START"
+   ],
+   "wlasl": [
+    "start",
+    "begin"
+   ]
+  },
+  {
+   "id": "finish",
+   "en": "finish",
+   "es": "terminar",
+   "tipo": "v",
+   "citizen": [
+    "FINISH"
+   ],
+   "wlasl": [
+    "finish"
+   ]
+  },
+  {
+   "id": "wait",
+   "en": "wait",
+   "es": "esperar",
+   "tipo": "v",
+   "citizen": [
+    "WAIT"
+   ],
+   "wlasl": [
+    "wait"
+   ]
+  },
+  {
+   "id": "stay",
+   "en": "stay",
+   "es": "quedarse",
+   "tipo": "v",
+   "citizen": [
+    "STAY"
+   ],
+   "wlasl": [
+    "stay"
+   ]
+  },
+  {
+   "id": "live",
+   "en": "live",
+   "es": "vivir",
+   "tipo": "v",
+   "citizen": [
+    "LIVE1",
+    "LIVE2"
+   ],
+   "wlasl": [
+    "live"
+   ]
+  },
+  {
+   "id": "make",
+   "en": "make",
+   "es": "hacer",
+   "tipo": "v",
+   "citizen": [
+    "MAKE"
+   ],
+   "wlasl": [
+    "make"
+   ]
+  },
+  {
+   "id": "give",
+   "en": "give",
+   "es": "dar",
+   "tipo": "v",
+   "citizen": [
+    "GIVE"
+   ],
+   "wlasl": [
+    "give"
+   ]
+  },
+  {
+   "id": "take",
+   "en": "take",
+   "es": "tomar",
+   "tipo": "v",
+   "citizen": [
+    "TAKE"
+   ],
+   "wlasl": [
+    "take"
+   ]
+  },
+  {
+   "id": "get",
+   "en": "get",
+   "es": "obtener",
+   "tipo": "v",
+   "citizen": [
+    "GET"
+   ],
+   "wlasl": [
+    "get"
+   ]
+  },
+  {
+   "id": "bring",
+   "en": "bring",
+   "es": "traer",
+   "tipo": "v",
+   "citizen": [
+    "BRING"
+   ],
+   "wlasl": [
+    "bring"
+   ]
+  },
+  {
+   "id": "buy",
+   "en": "buy",
+   "es": "comprar",
+   "tipo": "v",
+   "citizen": [
+    "BUY"
+   ],
+   "wlasl": [
+    "buy"
+   ]
+  },
+  {
+   "id": "sell",
+   "en": "sell",
+   "es": "vender",
+   "tipo": "v",
+   "citizen": [
+    "SELL"
+   ],
+   "wlasl": [
+    "sell"
+   ]
+  },
+  {
+   "id": "pay",
+   "en": "pay",
+   "es": "pagar",
+   "tipo": "v",
+   "citizen": [
+    "PAY"
+   ],
+   "wlasl": [
+    "pay"
+   ]
+  },
+  {
+   "id": "cook",
+   "en": "cook",
+   "es": "cocinar",
+   "tipo": "v",
+   "citizen": [
+    "COOK"
+   ],
+   "wlasl": [
+    "cook"
+   ]
+  },
+  {
+   "id": "clean",
+   "en": "clean",
+   "es": "limpiar",
+   "tipo": "v",
+   "citizen": [
+    "CLEAN"
+   ],
+   "wlasl": [
+    "clean"
+   ]
+  },
+  {
+   "id": "wash",
+   "en": "wash",
+   "es": "lavar",
+   "tipo": "v",
+   "citizen": [
+    "WASH1",
+    "WASH2",
+    "WASHHANDS"
+   ],
+   "wlasl": [
+    "wash"
+   ]
+  },
+  {
+   "id": "open",
+   "en": "open",
+   "es": "abrir",
+   "tipo": "v",
+   "citizen": [
+    "OPEN"
+   ],
+   "wlasl": [
+    "open"
+   ]
+  },
+  {
+   "id": "close",
+   "en": "close",
+   "es": "cerrar",
+   "tipo": "v",
+   "citizen": [
+    "CLOSE"
+   ],
+   "wlasl": [
+    "close"
+   ]
+  },
+  {
+   "id": "find",
+   "en": "find",
+   "es": "encontrar",
+   "tipo": "v",
+   "citizen": [
+    "FIND"
+   ],
+   "wlasl": [
+    "find"
+   ]
+  },
+  {
+   "id": "look for",
+   "en": "look for",
+   "es": "buscar",
+   "tipo": "v",
+   "citizen": [
+    "LOOKFOR"
+   ],
+   "wlasl": [
+    "search",
+    "look for"
+   ]
+  },
+  {
+   "id": "lose",
+   "en": "lose",
+   "es": "perder",
+   "tipo": "v",
+   "citizen": [
+    "LOST",
+    "LOSE"
+   ],
+   "wlasl": [
+    "lose",
+    "lost"
+   ]
+  },
+  {
+   "id": "use",
+   "en": "use",
+   "es": "usar",
+   "tipo": "v",
+   "citizen": [
+    "USE"
+   ],
+   "wlasl": [
+    "use"
+   ]
+  },
+  {
+   "id": "try",
+   "en": "try",
+   "es": "intentar",
+   "tipo": "v",
+   "citizen": [
+    "TRY"
+   ],
+   "wlasl": [
+    "try"
+   ]
+  },
+  {
+   "id": "can",
+   "en": "can",
+   "es": "poder",
+   "tipo": "v",
+   "citizen": [
+    "CAN1"
+   ],
+   "wlasl": [
+    "can"
+   ]
+  },
+  {
+   "id": "can't",
+   "en": "can't",
+   "es": "no poder",
+   "tipo": "v",
+   "citizen": [
+    "CANNOT"
+   ],
+   "wlasl": [
+    "can't",
+    "cannot"
+   ]
+  },
+  {
+   "id": "meet",
+   "en": "meet",
+   "es": "conocer",
+   "tipo": "v",
+   "citizen": [
+    "MEET"
+   ],
+   "wlasl": [
+    "meet"
+   ]
+  },
+  {
+   "id": "visit",
+   "en": "visit",
+   "es": "visitar",
+   "tipo": "v",
+   "citizen": [
+    "VISIT"
+   ],
+   "wlasl": [
+    "visit"
+   ]
+  },
+  {
+   "id": "call",
+   "en": "call",
+   "es": "llamar",
+   "tipo": "v",
+   "citizen": [
+    "CALL1",
+    "CALL2"
+   ],
+   "wlasl": [
+    "call"
+   ]
+  },
+  {
+   "id": "laugh",
+   "en": "laugh",
+   "es": "reír",
+   "tipo": "v",
+   "citizen": [
+    "LAUGH"
+   ],
+   "wlasl": [
+    "laugh"
+   ]
+  },
+  {
+   "id": "cry",
+   "en": "cry",
+   "es": "llorar",
+   "tipo": "v",
+   "citizen": [
+    "CRY1",
+    "CRY2",
+    "CRY3",
+    "CRY4"
+   ],
+   "wlasl": [
+    "cry"
+   ]
+  },
+  {
+   "id": "smile",
+   "en": "smile",
+   "es": "sonreír",
+   "tipo": "v",
+   "citizen": [
+    "SMILE1",
+    "SMILE2"
+   ],
+   "wlasl": [
+    "smile"
+   ]
+  },
+  {
+   "id": "dance",
+   "en": "dance",
+   "es": "bailar",
+   "tipo": "v",
+   "citizen": [
+    "DANCE"
+   ],
+   "wlasl": [
+    "dance"
+   ]
+  },
+  {
+   "id": "sing",
+   "en": "sing",
+   "es": "cantar",
+   "tipo": "v",
+   "citizen": [
+    "SING"
+   ],
+   "wlasl": [
+    "sing"
+   ]
+  },
+  {
+   "id": "swim",
+   "en": "swim",
+   "es": "nadar",
+   "tipo": "v",
+   "citizen": [
+    "SWIM1",
+    "SWIM2"
+   ],
+   "wlasl": [
+    "swim"
+   ]
+  },
+  {
+   "id": "draw",
+   "en": "draw",
+   "es": "dibujar",
+   "tipo": "v",
+   "citizen": [
+    "DRAW"
+   ],
+   "wlasl": [
+    "draw"
+   ]
+  },
+  {
+   "id": "change",
+   "en": "change",
+   "es": "cambiar",
+   "tipo": "v",
+   "citizen": [
+    "CHANGE"
+   ],
+   "wlasl": [
+    "change"
+   ]
+  },
+  {
+   "id": "feel",
+   "en": "feel",
+   "es": "sentir",
+   "tipo": "v",
+   "citizen": [
+    "FEEL"
+   ],
+   "wlasl": [
+    "feel"
+   ]
+  },
+  {
+   "id": "hope",
+   "en": "hope",
+   "es": "desear",
+   "tipo": "v",
+   "citizen": [
+    "HOPE",
+    "WISH"
+   ],
+   "wlasl": [
+    "hope",
+    "wish"
+   ]
+  },
+  {
+   "id": "believe",
+   "en": "believe",
+   "es": "creer",
+   "tipo": "v",
+   "citizen": [
+    "BELIEVE1",
+    "BELIEVE2"
+   ],
+   "wlasl": [
+    "believe"
+   ]
+  },
+  {
+   "id": "win",
+   "en": "win",
+   "es": "ganar",
+   "tipo": "v",
+   "citizen": [
+    "WIN"
+   ],
+   "wlasl": [
+    "win"
+   ]
+  },
+  {
+   "id": "practice",
+   "en": "practice",
+   "es": "practicar",
+   "tipo": "v",
+   "citizen": [
+    "PRACTICE"
+   ],
+   "wlasl": [
+    "practice"
+   ]
+  },
+  {
+   "id": "show",
+   "en": "show",
+   "es": "mostrar",
+   "tipo": "v",
+   "citizen": [
+    "SHOW"
+   ],
+   "wlasl": [
+    "show"
+   ]
+  },
+  {
+   "id": "send",
+   "en": "send",
+   "es": "enviar",
+   "tipo": "v",
+   "citizen": [
+    "SEND"
+   ],
+   "wlasl": [
+    "send"
+   ]
+  },
+  {
+   "id": "share",
+   "en": "share",
+   "es": "compartir",
+   "tipo": "v",
+   "citizen": [
+    "SHARE"
+   ],
+   "wlasl": [
+    "share"
+   ]
+  },
+  {
+   "id": "fix",
+   "en": "fix",
+   "es": "arreglar",
+   "tipo": "v",
+   "citizen": [
+    "FIX"
+   ],
+   "wlasl": [
+    "fix"
+   ]
+  },
+  {
+   "id": "choose",
+   "en": "choose",
+   "es": "elegir",
+   "tipo": "v",
+   "citizen": [
+    "SELECT",
+    "PICK"
+   ],
+   "wlasl": [
+    "choose",
+    "select",
+    "pick"
+   ]
+  },
+  {
+   "id": "agree",
+   "en": "agree",
+   "es": "aceptar",
+   "tipo": "v",
+   "citizen": [
+    "AGREEMENT"
+   ],
+   "wlasl": [
+    "agree"
+   ]
+  },
+  {
+   "id": "die",
+   "en": "die",
+   "es": "morir",
+   "tipo": "v",
+   "citizen": [
+    "DIE",
+    "DEATH"
+   ],
+   "wlasl": [
+    "die",
+    "dead",
+    "death"
+   ]
+  },
+  {
+   "id": "happy",
+   "en": "happy",
+   "es": "feliz",
+   "tipo": "adj",
+   "citizen": [
+    "HAPPY"
+   ],
+   "wlasl": [
+    "happy"
+   ]
+  },
+  {
+   "id": "sad",
+   "en": "sad",
+   "es": "triste",
+   "tipo": "adj",
+   "citizen": [
+    "SAD"
+   ],
+   "wlasl": [
+    "sad"
+   ]
+  },
+  {
+   "id": "angry",
+   "en": "angry",
+   "es": "enojado",
+   "tipo": "adj",
+   "citizen": [
+    "ANGRY",
+    "MAD"
+   ],
+   "wlasl": [
+    "angry",
+    "mad"
+   ]
+  },
+  {
+   "id": "tired",
+   "en": "tired",
+   "es": "cansado",
+   "tipo": "adj",
+   "citizen": [
+    "TIRED"
+   ],
+   "wlasl": [
+    "tired"
+   ]
+  },
+  {
+   "id": "sick",
+   "en": "sick",
+   "es": "enfermo",
+   "tipo": "adj",
+   "citizen": [
+    "SICK"
+   ],
+   "wlasl": [
+    "sick"
+   ]
+  },
+  {
+   "id": "hungry",
+   "en": "hungry",
+   "es": "hambriento",
+   "tipo": "adj",
+   "citizen": [
+    "HUNGRY"
+   ],
+   "wlasl": [
+    "hungry"
+   ]
+  },
+  {
+   "id": "thirsty",
+   "en": "thirsty",
+   "es": "sediento",
+   "tipo": "adj",
+   "citizen": [
+    "THIRSTY"
+   ],
+   "wlasl": [
+    "thirsty"
+   ]
+  },
+  {
+   "id": "scared",
+   "en": "scared",
+   "es": "asustado",
+   "tipo": "adj",
+   "citizen": [
+    "SCARED"
+   ],
+   "wlasl": [
+    "scared",
+    "afraid"
+   ]
+  },
+  {
+   "id": "bored",
+   "en": "bored",
+   "es": "aburrido",
+   "tipo": "adj",
+   "citizen": [
+    "BORED1",
+    "BORED2"
+   ],
+   "wlasl": [
+    "bored"
+   ]
+  },
+  {
+   "id": "excited",
+   "en": "excited",
+   "es": "emocionado",
+   "tipo": "adj",
+   "citizen": [
+    "EXCITED"
+   ],
+   "wlasl": [
+    "excited"
+   ]
+  },
+  {
+   "id": "busy",
+   "en": "busy",
+   "es": "ocupado",
+   "tipo": "adj",
+   "citizen": [
+    "BUSY"
+   ],
+   "wlasl": [
+    "busy"
+   ]
+  },
+  {
+   "id": "ready",
+   "en": "ready",
+   "es": "listo",
+   "tipo": "adj",
+   "citizen": [
+    "READY"
+   ],
+   "wlasl": [
+    "ready"
+   ]
+  },
+  {
+   "id": "surprised",
+   "en": "surprised",
+   "es": "sorprendido",
+   "tipo": "adj",
+   "citizen": [
+    "SURPRISE"
+   ],
+   "wlasl": [
+    "surprise"
+   ]
+  },
+  {
+   "id": "nervous",
+   "en": "nervous",
+   "es": "preocupado",
+   "tipo": "adj",
+   "citizen": [
+    "WORRY"
+   ],
+   "wlasl": [
+    "worry"
+   ]
+  },
+  {
+   "id": "confused",
+   "en": "confused",
+   "es": "confundido",
+   "tipo": "adj",
+   "citizen": [
+    "CONFUSED1",
+    "CONFUSED2"
+   ],
+   "wlasl": [
+    "confused"
+   ]
+  },
+  {
+   "id": "good",
+   "en": "good",
+   "es": "bueno",
+   "tipo": "adj",
+   "citizen": [
+    "GOOD"
+   ],
+   "wlasl": [
+    "good"
+   ]
+  },
+  {
+   "id": "bad",
+   "en": "bad",
+   "es": "malo",
+   "tipo": "adj",
+   "citizen": [
+    "BAD"
+   ],
+   "wlasl": [
+    "bad"
+   ]
+  },
+  {
+   "id": "fine",
+   "en": "fine",
+   "es": "bien",
+   "tipo": "adj",
+   "citizen": [
+    "FINE1",
+    "FINE2"
+   ],
+   "wlasl": [
+    "fine"
+   ]
+  },
+  {
+   "id": "better",
+   "en": "better",
+   "es": "mejor",
+   "tipo": "adj",
+   "citizen": [
+    "BETTER"
+   ],
+   "wlasl": [
+    "better"
+   ]
+  },
+  {
+   "id": "beautiful",
+   "en": "beautiful",
+   "es": "hermoso",
+   "tipo": "adj",
+   "citizen": [
+    "PRETTY"
+   ],
+   "wlasl": [
+    "beautiful",
+    "pretty"
+   ]
+  },
+  {
+   "id": "ugly",
+   "en": "ugly",
+   "es": "feo",
+   "tipo": "adj",
+   "citizen": [
+    "UGLY"
+   ],
+   "wlasl": [
+    "ugly"
+   ]
+  },
+  {
+   "id": "big",
+   "en": "big",
+   "es": "grande",
+   "tipo": "adj",
+   "citizen": [
+    "BIG"
+   ],
+   "wlasl": [
+    "big",
+    "large"
+   ]
+  },
+  {
+   "id": "small",
+   "en": "small",
+   "es": "pequeño",
+   "tipo": "adj",
+   "citizen": [
+    "SMALL",
+    "TINY"
+   ],
+   "wlasl": [
+    "small"
+   ]
+  },
+  {
+   "id": "tall",
+   "en": "tall",
+   "es": "alto",
+   "tipo": "adj",
+   "citizen": [
+    "TALL1",
+    "TALL2"
+   ],
+   "wlasl": [
+    "tall"
+   ]
+  },
+  {
+   "id": "new",
+   "en": "new",
+   "es": "nuevo",
+   "tipo": "adj",
+   "citizen": [
+    "NEW"
+   ],
+   "wlasl": [
+    "new"
+   ]
+  },
+  {
+   "id": "old",
+   "en": "old",
+   "es": "viejo",
+   "tipo": "adj",
+   "citizen": [
+    "OLD"
+   ],
+   "wlasl": [
+    "old"
+   ]
+  },
+  {
+   "id": "young",
+   "en": "young",
+   "es": "joven",
+   "tipo": "adj",
+   "citizen": [
+    "YOUNG"
+   ],
+   "wlasl": [
+    "young"
+   ]
+  },
+  {
+   "id": "hot",
+   "en": "hot",
+   "es": "caliente",
+   "tipo": "adj",
+   "citizen": [
+    "HOT"
+   ],
+   "wlasl": [
+    "hot"
+   ]
+  },
+  {
+   "id": "cold",
+   "en": "cold",
+   "es": "frío",
+   "tipo": "adj",
+   "citizen": [
+    "COLD"
+   ],
+   "wlasl": [
+    "cold"
+   ]
+  },
+  {
+   "id": "easy",
+   "en": "easy",
+   "es": "fácil",
+   "tipo": "adj",
+   "citizen": [
+    "EASY"
+   ],
+   "wlasl": [
+    "easy"
+   ]
+  },
+  {
+   "id": "difficult",
+   "en": "difficult",
+   "es": "difícil",
+   "tipo": "adj",
+   "citizen": [
+    "HARD"
+   ],
+   "wlasl": [
+    "hard",
+    "difficult"
+   ]
+  },
+  {
+   "id": "important",
+   "en": "important",
+   "es": "importante",
+   "tipo": "adj",
+   "citizen": [
+    "IMPORTANT"
+   ],
+   "wlasl": [
+    "important"
+   ]
+  },
+  {
+   "id": "different",
+   "en": "different",
+   "es": "diferente",
+   "tipo": "adj",
+   "citizen": [
+    "DIFFERENT"
+   ],
+   "wlasl": [
+    "different"
+   ]
+  },
+  {
+   "id": "same",
+   "en": "same",
+   "es": "igual",
+   "tipo": "adj",
+   "citizen": [
+    "SAME1",
+    "SAME2",
+    "SAMESAME"
+   ],
+   "wlasl": [
+    "same"
+   ]
+  },
+  {
+   "id": "right",
+   "en": "right",
+   "es": "correcto",
+   "tipo": "adj",
+   "citizen": [
+    "RIGHT1",
+    "RIGHT2",
+    "RIGHT3"
+   ],
+   "wlasl": [
+    "right",
+    "correct"
+   ]
+  },
+  {
+   "id": "wrong",
+   "en": "wrong",
+   "es": "equivocado",
+   "tipo": "adj",
+   "citizen": [
+    "WRONG"
+   ],
+   "wlasl": [
+    "wrong"
+   ]
+  },
+  {
+   "id": "fast",
+   "en": "fast",
+   "es": "rápido",
+   "tipo": "adj",
+   "citizen": [
+    "FAST"
+   ],
+   "wlasl": [
+    "fast",
+    "quick"
+   ]
+  },
+  {
+   "id": "slow",
+   "en": "slow",
+   "es": "lento",
+   "tipo": "adj",
+   "citizen": [
+    "SLOW"
+   ],
+   "wlasl": [
+    "slow"
+   ]
+  },
+  {
+   "id": "funny",
+   "en": "funny",
+   "es": "gracioso",
+   "tipo": "adj",
+   "citizen": [
+    "FUNNY"
+   ],
+   "wlasl": [
+    "funny"
+   ]
+  },
+  {
+   "id": "smart",
+   "en": "smart",
+   "es": "inteligente",
+   "tipo": "adj",
+   "citizen": [
+    "SMART",
+    "INTELLIGENT"
+   ],
+   "wlasl": [
+    "smart"
+   ]
+  },
+  {
+   "id": "strong",
+   "en": "strong",
+   "es": "fuerte",
+   "tipo": "adj",
+   "citizen": [
+    "STRONG"
+   ],
+   "wlasl": [
+    "strong"
+   ]
+  },
+  {
+   "id": "delicious",
+   "en": "delicious",
+   "es": "delicioso",
+   "tipo": "adj",
+   "citizen": [
+    "DELICIOUS"
+   ],
+   "wlasl": [
+    "delicious"
+   ]
+  },
+  {
+   "id": "dirty",
+   "en": "dirty",
+   "es": "sucio",
+   "tipo": "adj",
+   "citizen": [
+    "DIRTY"
+   ],
+   "wlasl": [
+    "dirty"
+   ]
+  },
+  {
+   "id": "expensive",
+   "en": "expensive",
+   "es": "caro",
+   "tipo": "adj",
+   "citizen": [
+    "EXPENSIVE"
+   ],
+   "wlasl": [
+    "expensive"
+   ]
+  },
+  {
+   "id": "free",
+   "en": "free",
+   "es": "libre",
+   "tipo": "adj",
+   "citizen": [
+    "FREE",
+    "FREEDOM"
+   ],
+   "wlasl": [
+    "free"
+   ]
+  },
+  {
+   "id": "deaf",
+   "en": "deaf",
+   "es": "sordo",
+   "tipo": "adj",
+   "citizen": [
+    "DEAF1",
+    "DEAF2"
+   ],
+   "wlasl": [
+    "deaf"
+   ]
+  },
+  {
+   "id": "hearing",
+   "en": "hearing",
+   "es": "oyente",
+   "tipo": "adj",
+   "citizen": [
+    "HEARING"
+   ],
+   "wlasl": [
+    "hearing"
+   ]
+  },
+  {
+   "id": "nice",
+   "en": "nice",
+   "es": "amable",
+   "tipo": "adj",
+   "citizen": [
+    "NICE"
+   ],
+   "wlasl": [
+    "nice"
+   ]
+  },
+  {
+   "id": "more",
+   "en": "more",
+   "es": "más",
+   "tipo": "adv",
+   "citizen": [
+    "MORE"
+   ],
+   "wlasl": [
+    "more"
+   ]
+  },
+  {
+   "id": "again",
+   "en": "again",
+   "es": "otra vez",
+   "tipo": "adv",
+   "citizen": [
+    "AGAIN"
+   ],
+   "wlasl": [
+    "again"
+   ]
+  },
+  {
+   "id": "now",
+   "en": "now",
+   "es": "ahora",
+   "tipo": "adv",
+   "citizen": [
+    "NOW"
+   ],
+   "wlasl": [
+    "now"
+   ]
+  },
+  {
+   "id": "today",
+   "en": "today",
+   "es": "hoy",
+   "tipo": "adv",
+   "citizen": [
+    "TODAY"
+   ],
+   "wlasl": [
+    "today"
+   ]
+  },
+  {
+   "id": "tomorrow",
+   "en": "tomorrow",
+   "es": "mañana",
+   "tipo": "adv",
+   "citizen": [
+    "TOMORROW"
+   ],
+   "wlasl": [
+    "tomorrow"
+   ]
+  },
+  {
+   "id": "yesterday",
+   "en": "yesterday",
+   "es": "ayer",
+   "tipo": "adv",
+   "citizen": [
+    "YESTERDAY"
+   ],
+   "wlasl": [
+    "yesterday"
+   ]
+  },
+  {
+   "id": "always",
+   "en": "always",
+   "es": "siempre",
+   "tipo": "adv",
+   "citizen": [
+    "ALWAYS"
+   ],
+   "wlasl": [
+    "always"
+   ]
+  },
+  {
+   "id": "never",
+   "en": "never",
+   "es": "nunca",
+   "tipo": "adv",
+   "citizen": [
+    "NEVER"
+   ],
+   "wlasl": [
+    "never"
+   ]
+  },
+  {
+   "id": "sometimes",
+   "en": "sometimes",
+   "es": "a veces",
+   "tipo": "adv",
+   "citizen": [
+    "SOMETIMES"
+   ],
+   "wlasl": [
+    "sometimes"
+   ]
+  },
+  {
+   "id": "later",
+   "en": "later",
+   "es": "después",
+   "tipo": "adv",
+   "citizen": [
+    "LATER"
+   ],
+   "wlasl": [
+    "later"
+   ]
+  },
+  {
+   "id": "before",
+   "en": "before",
+   "es": "antes",
+   "tipo": "adv",
+   "citizen": [
+    "BEFORE"
+   ],
+   "wlasl": [
+    "before"
+   ]
+  },
+  {
+   "id": "soon",
+   "en": "soon",
+   "es": "pronto",
+   "tipo": "adv",
+   "citizen": [
+    "SOON1",
+    "SOON2"
+   ],
+   "wlasl": [
+    "soon"
+   ]
+  },
+  {
+   "id": "here",
+   "en": "here",
+   "es": "aquí",
+   "tipo": "adv",
+   "citizen": [
+    "HERE"
+   ],
+   "wlasl": [
+    "here"
+   ]
+  },
+  {
+   "id": "there",
+   "en": "there",
+   "es": "allí",
+   "tipo": "adv",
+   "citizen": [
+    "THERE"
+   ],
+   "wlasl": [
+    "there"
+   ]
+  },
+  {
+   "id": "much",
+   "en": "much",
+   "es": "mucho",
+   "tipo": "adv",
+   "citizen": [
+    "MUCH",
+    "MANY"
+   ],
+   "wlasl": [
+    "many",
+    "much"
+   ]
+  },
+  {
+   "id": "all",
+   "en": "all",
+   "es": "todo",
+   "tipo": "adv",
+   "citizen": [
+    "ALL",
+    "EVERYTHING"
+   ],
+   "wlasl": [
+    "all"
+   ]
+  },
+  {
+   "id": "not",
+   "en": "not",
+   "es": "no",
+   "tipo": "adv",
+   "citizen": [
+    "NOT"
+   ],
+   "wlasl": [
+    "not"
+   ]
+  },
+  {
+   "id": "with",
+   "en": "with",
+   "es": "con",
+   "tipo": "x",
+   "citizen": [
+    "WITH"
+   ],
+   "wlasl": [
+    "with"
+   ]
+  },
+  {
+   "id": "without",
+   "en": "without",
+   "es": "sin",
+   "tipo": "x",
+   "citizen": [
+    "WITHOUT"
+   ],
+   "wlasl": [
+    "without"
+   ]
+  },
+  {
+   "id": "and",
+   "en": "and",
+   "es": "y",
+   "tipo": "x",
+   "citizen": [
+    "AND"
+   ],
+   "wlasl": [
+    "and"
+   ]
+  },
+  {
+   "id": "or",
+   "en": "or",
+   "es": "o",
+   "tipo": "x",
+   "citizen": [
+    "OR"
+   ],
+   "wlasl": [
+    "or"
+   ]
+  },
+  {
+   "id": "but",
+   "en": "but",
+   "es": "pero",
+   "tipo": "x",
+   "citizen": [
+    "BUT"
+   ],
+   "wlasl": [
+    "but"
+   ]
+  },
+  {
+   "id": "because",
+   "en": "because",
+   "es": "porque",
+   "tipo": "x",
+   "citizen": [
+    "BECAUSE"
+   ],
+   "wlasl": [
+    "because"
+   ]
+  },
+  {
+   "id": "if",
+   "en": "if",
+   "es": "si",
+   "tipo": "x",
+   "citizen": [
+    "IF"
+   ],
+   "wlasl": [
+    "if"
+   ]
+  },
+  {
+   "id": "for",
+   "en": "for",
+   "es": "para",
+   "tipo": "x",
+   "citizen": [
+    "FOR"
+   ],
+   "wlasl": [
+    "for"
+   ]
+  },
+  {
+   "id": "morning",
+   "en": "morning",
+   "es": "la mañana",
+   "tipo": "nf",
+   "citizen": [
+    "MORNING"
+   ],
+   "wlasl": [
+    "morning"
+   ]
+  },
+  {
+   "id": "afternoon",
+   "en": "afternoon",
+   "es": "tarde",
+   "tipo": "nf",
+   "citizen": [
+    "AFTERNOON"
+   ],
+   "wlasl": [
+    "afternoon"
+   ]
+  },
+  {
+   "id": "night",
+   "en": "night",
+   "es": "noche",
+   "tipo": "nf",
+   "citizen": [
+    "NIGHT1",
+    "NIGHT2"
+   ],
+   "wlasl": [
+    "night",
+    "evening"
+   ]
+  },
+  {
+   "id": "day",
+   "en": "day",
+   "es": "día",
+   "tipo": "n",
+   "citizen": [
+    "DAY"
+   ],
+   "wlasl": [
+    "day"
+   ]
+  },
+  {
+   "id": "week",
+   "en": "week",
+   "es": "semana",
+   "tipo": "nf",
+   "citizen": [
+    "WEEK"
+   ],
+   "wlasl": [
+    "week"
+   ]
+  },
+  {
+   "id": "month",
+   "en": "month",
+   "es": "mes",
+   "tipo": "n",
+   "citizen": [
+    "MONTH"
+   ],
+   "wlasl": [
+    "month"
+   ]
+  },
+  {
+   "id": "year",
+   "en": "year",
+   "es": "año",
+   "tipo": "n",
+   "citizen": [
+    "YEAR"
+   ],
+   "wlasl": [
+    "year"
+   ]
+  },
+  {
+   "id": "hour",
+   "en": "hour",
+   "es": "hora",
+   "tipo": "nf",
+   "citizen": [
+    "HOUR"
+   ],
+   "wlasl": [
+    "hour"
+   ]
+  },
+  {
+   "id": "minute",
+   "en": "minute",
+   "es": "minuto",
+   "tipo": "n",
+   "citizen": [
+    "MINUTE"
+   ],
+   "wlasl": [
+    "minute"
+   ]
+  },
+  {
+   "id": "time",
+   "en": "time",
+   "es": "tiempo",
+   "tipo": "n",
+   "citizen": [
+    "TIME"
+   ],
+   "wlasl": [
+    "time"
+   ]
+  },
+  {
+   "id": "birthday",
+   "en": "birthday",
+   "es": "cumpleaños",
+   "tipo": "n",
+   "citizen": [
+    "BIRTHDAY"
+   ],
+   "wlasl": [
+    "birthday"
+   ]
+  },
+  {
+   "id": "monday",
+   "en": "Monday",
+   "es": "lunes",
+   "tipo": "n",
+   "citizen": [
+    "MONDAY"
+   ],
+   "wlasl": [
+    "monday"
+   ]
+  },
+  {
+   "id": "friday",
+   "en": "Friday",
+   "es": "viernes",
+   "tipo": "n",
+   "citizen": [
+    "FRIDAY"
+   ],
+   "wlasl": [
+    "friday"
+   ]
+  },
+  {
+   "id": "saturday",
+   "en": "Saturday",
+   "es": "sábado",
+   "tipo": "n",
+   "citizen": [
+    "SATURDAY"
+   ],
+   "wlasl": [
+    "saturday"
+   ]
+  },
+  {
+   "id": "sunday",
+   "en": "Sunday",
+   "es": "domingo",
+   "tipo": "n",
+   "citizen": [
+    "SUNDAY"
+   ],
+   "wlasl": [
+    "sunday"
+   ]
+  },
+  {
+   "id": "mother",
+   "en": "mother",
+   "es": "madre",
+   "tipo": "nf",
+   "citizen": [
+    "MOTHER"
+   ],
+   "wlasl": [
+    "mother",
+    "mom"
+   ]
+  },
+  {
+   "id": "father",
+   "en": "father",
+   "es": "padre",
+   "tipo": "n",
+   "citizen": [
+    "FATHER"
+   ],
+   "wlasl": [
+    "father",
+    "dad"
+   ]
+  },
+  {
+   "id": "sister",
+   "en": "sister",
+   "es": "hermana",
+   "tipo": "nf",
+   "citizen": [
+    "SISTER"
+   ],
+   "wlasl": [
+    "sister"
+   ]
+  },
+  {
+   "id": "brother",
+   "en": "brother",
+   "es": "hermano",
+   "tipo": "n",
+   "citizen": [
+    "BROTHER"
+   ],
+   "wlasl": [
+    "brother"
+   ]
+  },
+  {
+   "id": "son",
+   "en": "son",
+   "es": "hijo",
+   "tipo": "n",
+   "citizen": [
+    "SON"
+   ],
+   "wlasl": [
+    "son"
+   ]
+  },
+  {
+   "id": "daughter",
+   "en": "daughter",
+   "es": "hija",
+   "tipo": "nf",
+   "citizen": [
+    "DAUGHTER"
+   ],
+   "wlasl": [
+    "daughter"
+   ]
+  },
+  {
+   "id": "grandmother",
+   "en": "grandmother",
+   "es": "abuela",
+   "tipo": "nf",
+   "citizen": [
+    "GRANDMOTHER"
+   ],
+   "wlasl": [
+    "grandmother"
+   ]
+  },
+  {
+   "id": "grandfather",
+   "en": "grandfather",
+   "es": "abuelo",
+   "tipo": "n",
+   "citizen": [
+    "GRANDFATHER"
+   ],
+   "wlasl": [
+    "grandfather"
+   ]
+  },
+  {
+   "id": "wife",
+   "en": "wife",
+   "es": "esposa",
+   "tipo": "nf",
+   "citizen": [
+    "WIFE"
+   ],
+   "wlasl": [
+    "wife"
+   ]
+  },
+  {
+   "id": "husband",
+   "en": "husband",
+   "es": "esposo",
+   "tipo": "n",
+   "citizen": [
+    "HUSBAND"
+   ],
+   "wlasl": [
+    "husband"
+   ]
+  },
+  {
+   "id": "baby",
+   "en": "baby",
+   "es": "bebé",
+   "tipo": "n",
+   "citizen": [
+    "BABY1",
+    "BABY2"
+   ],
+   "wlasl": [
+    "baby"
+   ]
+  },
+  {
+   "id": "family",
+   "en": "family",
+   "es": "familia",
+   "tipo": "nf",
+   "citizen": [
+    "FAMILY"
+   ],
+   "wlasl": [
+    "family"
+   ]
+  },
+  {
+   "id": "friend",
+   "en": "friend",
+   "es": "amigo",
+   "tipo": "n",
+   "citizen": [
+    "FRIEND"
+   ],
+   "wlasl": [
+    "friend"
+   ]
+  },
+  {
+   "id": "man",
+   "en": "man",
+   "es": "hombre",
+   "tipo": "n",
+   "citizen": [
+    "MAN"
+   ],
+   "wlasl": [
+    "man"
+   ]
+  },
+  {
+   "id": "woman",
+   "en": "woman",
+   "es": "mujer",
+   "tipo": "nf",
+   "citizen": [
+    "WOMAN1",
+    "WOMAN2"
+   ],
+   "wlasl": [
+    "woman"
+   ]
+  },
+  {
+   "id": "boy",
+   "en": "boy",
+   "es": "niño",
+   "tipo": "n",
+   "citizen": [
+    "BOY"
+   ],
+   "wlasl": [
+    "boy"
+   ]
+  },
+  {
+   "id": "girl",
+   "en": "girl",
+   "es": "niña",
+   "tipo": "nf",
+   "citizen": [
+    "GIRL"
+   ],
+   "wlasl": [
+    "girl"
+   ]
+  },
+  {
+   "id": "children",
+   "en": "children",
+   "es": "niños",
+   "tipo": "n",
+   "citizen": [
+    "CHILDREN",
+    "CHILD"
+   ],
+   "wlasl": [
+    "children",
+    "child"
+   ]
+  },
+  {
+   "id": "person",
+   "en": "person",
+   "es": "persona",
+   "tipo": "nf",
+   "citizen": [
+    "PERSON"
+   ],
+   "wlasl": [
+    "person"
+   ]
+  },
+  {
+   "id": "people",
+   "en": "people",
+   "es": "gente",
+   "tipo": "nf",
+   "citizen": [
+    "PEOPLE"
+   ],
+   "wlasl": [
+    "people"
+   ]
+  },
+  {
+   "id": "name",
+   "en": "name",
+   "es": "nombre",
+   "tipo": "n",
+   "citizen": [
+    "NAME"
+   ],
+   "wlasl": [
+    "name"
+   ]
+  },
+  {
+   "id": "teacher",
+   "en": "teacher",
+   "es": "profesor",
+   "tipo": "n",
+   "citizen": [
+    "TEACHER"
+   ],
+   "wlasl": [
+    "teacher"
+   ]
+  },
+  {
+   "id": "student",
+   "en": "student",
+   "es": "estudiante",
+   "tipo": "n",
+   "citizen": [
+    "STUDENT"
+   ],
+   "wlasl": [
+    "student"
+   ]
+  },
+  {
+   "id": "doctor",
+   "en": "doctor",
+   "es": "doctor",
+   "tipo": "n",
+   "citizen": [
+    "DOCTOR1",
+    "DOCTOR2"
+   ],
+   "wlasl": [
+    "doctor"
+   ]
+  },
+  {
+   "id": "police",
+   "en": "police",
+   "es": "policía",
+   "tipo": "n",
+   "citizen": [
+    "POLICEMAN1",
+    "POLICEMAN2"
+   ],
+   "wlasl": [
+    "police"
+   ]
+  },
+  {
+   "id": "boss",
+   "en": "boss",
+   "es": "jefe",
+   "tipo": "n",
+   "citizen": [
+    "BOSS"
+   ],
+   "wlasl": [
+    "boss"
+   ]
+  },
+  {
+   "id": "home",
+   "en": "home",
+   "es": "hogar",
+   "tipo": "n",
+   "citizen": [
+    "HOME"
+   ],
+   "wlasl": [
+    "home"
+   ]
+  },
+  {
+   "id": "house",
+   "en": "house",
+   "es": "casa",
+   "tipo": "nf",
+   "citizen": [
+    "HOUSE"
+   ],
+   "wlasl": [
+    "house"
+   ]
+  },
+  {
+   "id": "school",
+   "en": "school",
+   "es": "escuela",
+   "tipo": "nf",
+   "citizen": [
+    "SCHOOL"
+   ],
+   "wlasl": [
+    "school"
+   ]
+  },
+  {
+   "id": "university",
+   "en": "university",
+   "es": "universidad",
+   "tipo": "nf",
+   "citizen": [
+    "UNIVERSITY",
+    "COLLEGE"
+   ],
+   "wlasl": [
+    "university",
+    "college"
+   ]
+  },
+  {
+   "id": "hospital",
+   "en": "hospital",
+   "es": "hospital",
+   "tipo": "n",
+   "citizen": [
+    "HOSPITAL1",
+    "HOSPITAL2"
+   ],
+   "wlasl": [
+    "hospital"
+   ]
+  },
+  {
+   "id": "store",
+   "en": "store",
+   "es": "tienda",
+   "tipo": "nf",
+   "citizen": [
+    "SHOP1",
+    "SHOP2"
+   ],
+   "wlasl": [
+    "store",
+    "shop",
+    "shopping"
+   ]
+  },
+  {
+   "id": "restaurant",
+   "en": "restaurant",
+   "es": "restaurante",
+   "tipo": "n",
+   "citizen": [
+    "RESTAURANT"
+   ],
+   "wlasl": [
+    "restaurant"
+   ]
+  },
+  {
+   "id": "bathroom",
+   "en": "bathroom",
+   "es": "baño",
+   "tipo": "n",
+   "citizen": [
+    "BATHROOM",
+    "TOILET"
+   ],
+   "wlasl": [
+    "bathroom",
+    "toilet"
+   ]
+  },
+  {
+   "id": "kitchen",
+   "en": "kitchen",
+   "es": "cocina",
+   "tipo": "nf",
+   "citizen": [
+    "KITCHEN"
+   ],
+   "wlasl": [
+    "kitchen"
+   ]
+  },
+  {
+   "id": "city",
+   "en": "city",
+   "es": "ciudad",
+   "tipo": "nf",
+   "citizen": [
+    "CITY1",
+    "CITY2"
+   ],
+   "wlasl": [
+    "city"
+   ]
+  },
+  {
+   "id": "world",
+   "en": "world",
+   "es": "mundo",
+   "tipo": "n",
+   "citizen": [
+    "WORLD"
+   ],
+   "wlasl": [
+    "world"
+   ]
+  },
+  {
+   "id": "church",
+   "en": "church",
+   "es": "iglesia",
+   "tipo": "nf",
+   "citizen": [
+    "CHURCH"
+   ],
+   "wlasl": [
+    "church"
+   ]
+  },
+  {
+   "id": "office",
+   "en": "office",
+   "es": "oficina",
+   "tipo": "nf",
+   "citizen": [
+    "OFFICE"
+   ],
+   "wlasl": [
+    "office"
+   ]
+  },
+  {
+   "id": "water",
+   "en": "water",
+   "es": "agua",
+   "tipo": "nf",
+   "citizen": [
+    "WATER"
+   ],
+   "wlasl": [
+    "water"
+   ]
+  },
+  {
+   "id": "coffee",
+   "en": "coffee",
+   "es": "café",
+   "tipo": "n",
+   "citizen": [
+    "COFFEE"
+   ],
+   "wlasl": [
+    "coffee"
+   ]
+  },
+  {
+   "id": "milk",
+   "en": "milk",
+   "es": "leche",
+   "tipo": "nf",
+   "citizen": [
+    "MILK1",
+    "MILK2"
+   ],
+   "wlasl": [
+    "milk"
+   ]
+  },
+  {
+   "id": "tea",
+   "en": "tea",
+   "es": "té",
+   "tipo": "n",
+   "citizen": [
+    "TEA"
+   ],
+   "wlasl": [
+    "tea"
+   ]
+  },
+  {
+   "id": "bread",
+   "en": "bread",
+   "es": "pan",
+   "tipo": "n",
+   "citizen": [
+    "BREAD"
+   ],
+   "wlasl": [
+    "bread"
+   ]
+  },
+  {
+   "id": "cheese",
+   "en": "cheese",
+   "es": "queso",
+   "tipo": "n",
+   "citizen": [
+    "CHEESE"
+   ],
+   "wlasl": [
+    "cheese"
+   ]
+  },
+  {
+   "id": "egg",
+   "en": "egg",
+   "es": "huevo",
+   "tipo": "n",
+   "citizen": [
+    "EGG"
+   ],
+   "wlasl": [
+    "egg"
+   ]
+  },
+  {
+   "id": "meat",
+   "en": "meat",
+   "es": "carne",
+   "tipo": "nf",
+   "citizen": [
+    "MEAT1",
+    "MEAT2"
+   ],
+   "wlasl": [
+    "meat"
+   ]
+  },
+  {
+   "id": "pizza",
+   "en": "pizza",
+   "es": "pizza",
+   "tipo": "nf",
+   "citizen": [
+    "PIZZA1",
+    "PIZZA2"
+   ],
+   "wlasl": [
+    "pizza"
+   ]
+  },
+  {
+   "id": "apple",
+   "en": "apple",
+   "es": "manzana",
+   "tipo": "nf",
+   "citizen": [
+    "APPLE"
+   ],
+   "wlasl": [
+    "apple"
+   ]
+  },
+  {
+   "id": "banana",
+   "en": "banana",
+   "es": "plátano",
+   "tipo": "n",
+   "citizen": [
+    "BANANA1",
+    "BANANA2",
+    "BANANA3",
+    "BANANA4"
+   ],
+   "wlasl": [
+    "banana"
+   ]
+  },
+  {
+   "id": "orange",
+   "en": "orange",
+   "es": "naranja",
+   "tipo": "nf",
+   "citizen": [
+    "ORANGE"
+   ],
+   "wlasl": [
+    "orange"
+   ]
+  },
+  {
+   "id": "fruit",
+   "en": "fruit",
+   "es": "fruta",
+   "tipo": "nf",
+   "citizen": [
+    "FRUIT"
+   ],
+   "wlasl": [
+    "fruit"
+   ]
+  },
+  {
+   "id": "cake",
+   "en": "cake",
+   "es": "pastel",
+   "tipo": "n",
+   "citizen": [
+    "CAKE"
+   ],
+   "wlasl": [
+    "cake"
+   ]
+  },
+  {
+   "id": "cookie",
+   "en": "cookie",
+   "es": "galleta",
+   "tipo": "nf",
+   "citizen": [
+    "COOKIE"
+   ],
+   "wlasl": [
+    "cookie"
+   ]
+  },
+  {
+   "id": "ice cream",
+   "en": "ice cream",
+   "es": "helado",
+   "tipo": "n",
+   "citizen": [
+    "ICECREAM"
+   ],
+   "wlasl": [
+    "ice cream"
+   ]
+  },
+  {
+   "id": "chocolate",
+   "en": "chocolate",
+   "es": "chocolate",
+   "tipo": "n",
+   "citizen": [
+    "CHOCOLATE"
+   ],
+   "wlasl": [
+    "chocolate"
+   ]
+  },
+  {
+   "id": "breakfast",
+   "en": "breakfast",
+   "es": "desayuno",
+   "tipo": "n",
+   "citizen": [
+    "BREAKFAST1",
+    "BREAKFAST2"
+   ],
+   "wlasl": [
+    "breakfast"
+   ]
+  },
+  {
+   "id": "lunch",
+   "en": "lunch",
+   "es": "almuerzo",
+   "tipo": "n",
+   "citizen": [
+    "LUNCH1",
+    "LUNCH2"
+   ],
+   "wlasl": [
+    "lunch"
+   ]
+  },
+  {
+   "id": "dinner",
+   "en": "dinner",
+   "es": "cena",
+   "tipo": "nf",
+   "citizen": [
+    "DINNER1",
+    "DINNER2"
+   ],
+   "wlasl": [
+    "dinner"
+   ]
+  },
+  {
+   "id": "dog",
+   "en": "dog",
+   "es": "perro",
+   "tipo": "n",
+   "citizen": [
+    "DOG1",
+    "DOG2",
+    "DOG3",
+    "DOG4"
+   ],
+   "wlasl": [
+    "dog"
+   ]
+  },
+  {
+   "id": "cat",
+   "en": "cat",
+   "es": "gato",
+   "tipo": "n",
+   "citizen": [
+    "CAT1",
+    "CAT2",
+    "CAT3"
+   ],
+   "wlasl": [
+    "cat"
+   ]
+  },
+  {
+   "id": "bird",
+   "en": "bird",
+   "es": "pájaro",
+   "tipo": "n",
+   "citizen": [
+    "BIRD"
+   ],
+   "wlasl": [
+    "bird"
+   ]
+  },
+  {
+   "id": "fish",
+   "en": "fish",
+   "es": "pez",
+   "tipo": "n",
+   "citizen": [
+    "FISH"
+   ],
+   "wlasl": [
+    "fish"
+   ]
+  },
+  {
+   "id": "horse",
+   "en": "horse",
+   "es": "caballo",
+   "tipo": "n",
+   "citizen": [
+    "HORSE"
+   ],
+   "wlasl": [
+    "horse"
+   ]
+  },
+  {
+   "id": "car",
+   "en": "car",
+   "es": "carro",
+   "tipo": "n",
+   "citizen": [
+    "CAR"
+   ],
+   "wlasl": [
+    "car"
+   ]
+  },
+  {
+   "id": "bus",
+   "en": "bus",
+   "es": "autobús",
+   "tipo": "n",
+   "citizen": [
+    "BUS"
+   ],
+   "wlasl": [
+    "bus"
+   ]
+  },
+  {
+   "id": "airplane",
+   "en": "airplane",
+   "es": "avión",
+   "tipo": "n",
+   "citizen": [
+    "AIRPLANE"
+   ],
+   "wlasl": [
+    "airplane"
+   ]
+  },
+  {
+   "id": "train",
+   "en": "train",
+   "es": "tren",
+   "tipo": "n",
+   "citizen": [
+    "TRAIN"
+   ],
+   "wlasl": [
+    "train"
+   ]
+  },
+  {
+   "id": "bicycle",
+   "en": "bicycle",
+   "es": "bicicleta",
+   "tipo": "nf",
+   "citizen": [
+    "BICYCLE"
+   ],
+   "wlasl": [
+    "bicycle"
+   ]
+  },
+  {
+   "id": "phone",
+   "en": "phone",
+   "es": "teléfono",
+   "tipo": "n",
+   "citizen": [
+    "PHONE",
+    "CELLPHONE"
+   ],
+   "wlasl": [
+    "phone",
+    "telephone"
+   ]
+  },
+  {
+   "id": "computer",
+   "en": "computer",
+   "es": "computadora",
+   "tipo": "nf",
+   "citizen": [
+    "COMPUTER"
+   ],
+   "wlasl": [
+    "computer"
+   ]
+  },
+  {
+   "id": "book",
+   "en": "book",
+   "es": "libro",
+   "tipo": "n",
+   "citizen": [
+    "BOOK"
+   ],
+   "wlasl": [
+    "book"
+   ]
+  },
+  {
+   "id": "paper",
+   "en": "paper",
+   "es": "papel",
+   "tipo": "n",
+   "citizen": [
+    "PAPER"
+   ],
+   "wlasl": [
+    "paper"
+   ]
+  },
+  {
+   "id": "table",
+   "en": "table",
+   "es": "mesa",
+   "tipo": "nf",
+   "citizen": [
+    "TABLE"
+   ],
+   "wlasl": [
+    "table"
+   ]
+  },
+  {
+   "id": "chair",
+   "en": "chair",
+   "es": "silla",
+   "tipo": "nf",
+   "citizen": [
+    "CHAIR"
+   ],
+   "wlasl": [
+    "chair"
+   ]
+  },
+  {
+   "id": "door",
+   "en": "door",
+   "es": "puerta",
+   "tipo": "nf",
+   "citizen": [
+    "DOOR"
+   ],
+   "wlasl": [
+    "door"
+   ]
+  },
+  {
+   "id": "bed",
+   "en": "bed",
+   "es": "cama",
+   "tipo": "nf",
+   "citizen": [
+    "BED1",
+    "BED2"
+   ],
+   "wlasl": [
+    "bed"
+   ]
+  },
+  {
+   "id": "clothes",
+   "en": "clothes",
+   "es": "ropa",
+   "tipo": "nf",
+   "citizen": [
+    "CLOTHES"
+   ],
+   "wlasl": [
+    "clothes"
+   ]
+  },
+  {
+   "id": "shoes",
+   "en": "shoes",
+   "es": "zapatos",
+   "tipo": "n",
+   "citizen": [
+    "SHOES"
+   ],
+   "wlasl": [
+    "shoes"
+   ]
+  },
+  {
+   "id": "shirt",
+   "en": "shirt",
+   "es": "camisa",
+   "tipo": "nf",
+   "citizen": [
+    "SHIRT1",
+    "SHIRT2"
+   ],
+   "wlasl": [
+    "shirt"
+   ]
+  },
+  {
+   "id": "money",
+   "en": "money",
+   "es": "dinero",
+   "tipo": "n",
+   "citizen": [
+    "MONEY1",
+    "MONEY2"
+   ],
+   "wlasl": [
+    "money"
+   ]
+  },
+  {
+   "id": "key",
+   "en": "key",
+   "es": "llave",
+   "tipo": "nf",
+   "citizen": [
+    "KEY"
+   ],
+   "wlasl": [
+    "key"
+   ]
+  },
+  {
+   "id": "medicine",
+   "en": "medicine",
+   "es": "medicina",
+   "tipo": "nf",
+   "citizen": [
+    "MEDICINE"
+   ],
+   "wlasl": [
+    "medicine"
+   ]
+  },
+  {
+   "id": "pain",
+   "en": "pain",
+   "es": "dolor",
+   "tipo": "n",
+   "citizen": [
+    "PAIN",
+    "HURT"
+   ],
+   "wlasl": [
+    "pain",
+    "hurt"
+   ]
+  },
+  {
+   "id": "game",
+   "en": "game",
+   "es": "juego",
+   "tipo": "n",
+   "citizen": [
+    "GAME"
+   ],
+   "wlasl": [
+    "game"
+   ]
+  },
+  {
+   "id": "music",
+   "en": "music",
+   "es": "música",
+   "tipo": "nf",
+   "citizen": [
+    "MUSIC"
+   ],
+   "wlasl": [
+    "music"
+   ]
+  },
+  {
+   "id": "movie",
+   "en": "movie",
+   "es": "película",
+   "tipo": "nf",
+   "citizen": [
+    "MOVIE1",
+    "MOVIE2"
+   ],
+   "wlasl": [
+    "movie"
+   ]
+  },
+  {
+   "id": "party",
+   "en": "party",
+   "es": "fiesta",
+   "tipo": "nf",
+   "citizen": [
+    "PARTY1",
+    "PARTY2"
+   ],
+   "wlasl": [
+    "party"
+   ]
+  },
+  {
+   "id": "problem",
+   "en": "problem",
+   "es": "problema",
+   "tipo": "n",
+   "citizen": [
+    "PROBLEM1",
+    "PROBLEM2"
+   ],
+   "wlasl": [
+    "problem"
+   ]
+  },
+  {
+   "id": "idea",
+   "en": "idea",
+   "es": "idea",
+   "tipo": "nf",
+   "citizen": [
+    "IDEA"
+   ],
+   "wlasl": [
+    "idea"
+   ]
+  },
+  {
+   "id": "question",
+   "en": "question",
+   "es": "pregunta",
+   "tipo": "nf",
+   "citizen": [
+    "QM"
+   ],
+   "wlasl": [
+    "question"
+   ]
+  },
+  {
+   "id": "word",
+   "en": "word",
+   "es": "palabra",
+   "tipo": "nf",
+   "citizen": [
+    "WORD"
+   ],
+   "wlasl": [
+    "word"
+   ]
+  },
+  {
+   "id": "story",
+   "en": "story",
+   "es": "historia",
+   "tipo": "nf",
+   "citizen": [
+    "STORY1",
+    "STORY2",
+    "STORY3"
+   ],
+   "wlasl": [
+    "story"
+   ]
+  },
+  {
+   "id": "language",
+   "en": "language",
+   "es": "idioma",
+   "tipo": "n",
+   "citizen": [
+    "LANGUAGE"
+   ],
+   "wlasl": [
+    "language"
+   ]
+  },
+  {
+   "id": "homework",
+   "en": "homework",
+   "es": "tarea",
+   "tipo": "nf",
+   "citizen": [
+    "HOMEWORK"
+   ],
+   "wlasl": [
+    "homework"
+   ]
+  },
+  {
+   "id": "class",
+   "en": "class",
+   "es": "clase",
+   "tipo": "nf",
+   "citizen": [
+    "CLASS"
+   ],
+   "wlasl": [
+    "class"
+   ]
+  },
+  {
+   "id": "test",
+   "en": "test",
+   "es": "examen",
+   "tipo": "n",
+   "citizen": [
+    "TEST"
+   ],
+   "wlasl": [
+    "test"
+   ]
+  },
+  {
+   "id": "business",
+   "en": "business",
+   "es": "negocio",
+   "tipo": "n",
+   "citizen": [
+    "BUSINESS"
+   ],
+   "wlasl": [
+    "business"
+   ]
+  },
+  {
+   "id": "gift",
+   "en": "gift",
+   "es": "regalo",
+   "tipo": "n",
+   "citizen": [
+    "GIFT"
+   ],
+   "wlasl": [
+    "gift"
+   ]
+  },
+  {
+   "id": "sun",
+   "en": "sun",
+   "es": "sol",
+   "tipo": "n",
+   "citizen": [
+    "SUN"
+   ],
+   "wlasl": [
+    "sun"
+   ]
+  },
+  {
+   "id": "rain",
+   "en": "rain",
+   "es": "lluvia",
+   "tipo": "nf",
+   "citizen": [
+    "RAIN"
+   ],
+   "wlasl": [
+    "rain"
+   ]
+  },
+  {
+   "id": "snow",
+   "en": "snow",
+   "es": "nieve",
+   "tipo": "nf",
+   "citizen": [
+    "SNOW1",
+    "SNOW2"
+   ],
+   "wlasl": [
+    "snow"
+   ]
+  },
+  {
+   "id": "tree",
+   "en": "tree",
+   "es": "árbol",
+   "tipo": "n",
+   "citizen": [
+    "TREE"
+   ],
+   "wlasl": [
+    "tree"
+   ]
+  },
+  {
+   "id": "flower",
+   "en": "flower",
+   "es": "flor",
+   "tipo": "nf",
+   "citizen": [
+    "FLOWER"
+   ],
+   "wlasl": [
+    "flower"
+   ]
+  },
+  {
+   "id": "god",
+   "en": "god",
+   "es": "dios",
+   "tipo": "n",
+   "citizen": [
+    "GOD"
+   ],
+   "wlasl": [
+    "god"
+   ]
+  },
+  {
+   "id": "true",
+   "en": "true",
+   "es": "verdad",
+   "tipo": "nf",
+   "citizen": [
+    "TRUE",
+    "TRUTH"
+   ],
+   "wlasl": [
+    "true",
+    "truth"
+   ]
+  },
+  {
+   "id": "red",
+   "en": "red",
+   "es": "rojo",
+   "tipo": "adj",
+   "citizen": [
+    "RED"
+   ],
+   "wlasl": [
+    "red"
+   ]
+  },
+  {
+   "id": "blue",
+   "en": "blue",
+   "es": "azul",
+   "tipo": "adj",
+   "citizen": [
+    "BLUE"
+   ],
+   "wlasl": [
+    "blue"
+   ]
+  },
+  {
+   "id": "green",
+   "en": "green",
+   "es": "verde",
+   "tipo": "adj",
+   "citizen": [
+    "GREEN"
+   ],
+   "wlasl": [
+    "green"
+   ]
+  },
+  {
+   "id": "yellow",
+   "en": "yellow",
+   "es": "amarillo",
+   "tipo": "adj",
+   "citizen": [
+    "YELLOW"
+   ],
+   "wlasl": [
+    "yellow"
+   ]
+  },
+  {
+   "id": "black",
+   "en": "black",
+   "es": "negro",
+   "tipo": "adj",
+   "citizen": [
+    "BLACK"
+   ],
+   "wlasl": [
+    "black"
+   ]
+  },
+  {
+   "id": "white",
+   "en": "white",
+   "es": "blanco",
+   "tipo": "adj",
+   "citizen": [
+    "WHITE"
+   ],
+   "wlasl": [
+    "white"
+   ]
+  },
+  {
+   "id": "brown",
+   "en": "brown",
+   "es": "marrón",
+   "tipo": "adj",
+   "citizen": [
+    "BROWN"
+   ],
+   "wlasl": [
+    "brown"
+   ]
+  },
+  {
+   "id": "pink",
+   "en": "pink",
+   "es": "rosado",
+   "tipo": "adj",
+   "citizen": [
+    "PINK"
+   ],
+   "wlasl": [
+    "pink"
+   ]
+  }
+ ],
+ "negativas_citizen": [
+  "MAIL2",
+  "BATHTUB",
+  "NOON2",
+  "AFRICA",
+  "PROJECT",
+  "SCAN",
+  "YOYO",
+  "COST",
+  "FILLOUT",
+  "GRADUATESCHOOL",
+  "SCREWDRIVER2",
+  "HANDSOFF",
+  "BURY3",
+  "FLIP",
+  "OIL3",
+  "GAMBLE",
+  "TAIL1",
+  "CURTSEY2",
+  "DEDICATE1",
+  "PROGRAM",
+  "MELT",
+  "PROPELLER",
+  "COMMUNICATION",
+  "CONVINCE1",
+  "HORRIBLE",
+  "PARANOID",
+  "SQUIRREL",
+  "ERASE2",
+  "ABSOLUTELYNOTHING",
+  "UNAWARE",
+  "CALENDAR2",
+  "FOOTBALL",
+  "HIGHHEELS",
+  "ERASE3",
+  "POINTINDEX",
+  "MISS",
+  "HUMOR",
+  "PISSEDOFF",
+  "BISON",
+  "RADIO",
+  "SPOON",
+  "DELIBERATE",
+  "FAVORITE",
+  "MEGAPHONE",
+  "BRAINWASH",
+  "COMPLAIN",
+  "CONFLICT",
+  "DRESS",
+  "DEEP",
+  "GHOST",
+  "PLATE",
+  "COCAINE",
+  "BALL",
+  "STRETCH2",
+  "OOPS",
+  "LIGHTSON",
+  "POOLGAME",
+  "AXE1",
+  "COMPASS",
+  "BEHIND",
+  "THERAPY",
+  "AUDIENCE",
+  "TOAGOAL",
+  "FIREMAN2",
+  "REALLY",
+  "LETTUCE1",
+  "BEACH",
+  "OUTSIDE",
+  "SAFE",
+  "PACK",
+  "BACKPACK2",
+  "HIPPO1",
+  "SCREAM",
+  "ERUPT2",
+  "GUN1",
+  "DRESSUP",
+  "ARREST2",
+  "SPECIFIC",
+  "HOLDHANDS",
+  "GONE",
+  "SUBTRACT",
+  "BLIND",
+  "BEE2",
+  "SSHH",
+  "FUZZY",
+  "GATECLOSE",
+  "KANGAROO2",
+  "EARTHQUAKE",
+  "NINE",
+  "BUCKLE2",
+  "SERVE2",
+  "SWITZERLAND",
+  "DIRECTOR",
+  "BUCKLE1",
+  "VAMPIRE",
+  "DECIDE1",
+  "DONKEY",
+  "SCARF2",
+  "HELICOPTER2",
+  "SHARP2",
+  "SHAVE2",
+  "ARM2",
+  "FOLLOW2",
+  "BASKET2",
+  "TUBE",
+  "RIDE2",
+  "EVENT",
+  "UPSET2",
+  "HALFHOUR",
+  "SINCE",
+  "LAMP2",
+  "OVERNIGHT",
+  "FIRED",
+  "TAIL2",
+  "VIEW",
+  "BRAINSTORM",
+  "MOCK",
+  "TIEUP1",
+  "CHEAP",
+  "TEETH",
+  "HAMSTER",
+  "CHEAT2",
+  "SCOLD",
+  "POUR1",
+  "DOCUMENT",
+  "HANDS",
+  "CALM",
+  "VALLEY",
+  "RAZOR1",
+  "GOOSEBUMPS",
+  "ALIGN",
+  "DENTIST2",
+  "UNDERWEAR1",
+  "PULLCONVINCE",
+  "SKILL",
+  "SMOOTH",
+  "THIEF1",
+  "GLASS3",
+  "TRUCK2",
+  "PREDICT",
+  "FRANCE",
+  "BACON",
+  "BRACELET",
+  "ASSISTANT",
+  "TOSS",
+  "DOLPHIN3",
+  "EXPECT",
+  "ENVELOPE4",
+  "TONGUE",
+  "EARTH",
+  "PHOTOGRAPHY",
+  "DYE",
+  "SURE",
+  "PASS",
+  "POOP",
+  "ISRAEL",
+  "SHARP1",
+  "PILLOW1",
+  "RECENT1",
+  "SCIENTIST",
+  "HELICOPTER3",
+  "FEED2",
+  "CRACK",
+  "JEWISH",
+  "MEASURE2",
+  "SHAMPOO",
+  "MOTORCYCLE",
+  "HOLIDAY",
+  "FROMTHENON",
+  "KNIGHT3",
+  "ORAL",
+  "PEPSI",
+  "SILVER",
+  "DEVELOP1",
+  "SPILL2",
+  "ARMY",
+  "VILLAGE",
+  "SHAME",
+  "PERFUME1",
+  "BOW3",
+  "BOWL",
+  "PARAGRAPH",
+  "ARTICLE",
+  "SCOUT",
+  "POSTPONE",
+  "PEEL2",
+  "STOMACH",
+  "PASSPORT",
+  "BEE1",
+  "EDIT2",
+  "MOVEDOWN",
+  "PASSOUT",
+  "PEEKABOO",
+  "DONUT",
+  "DONTMIND",
+  "INTERPRET",
+  "LUCKY",
+  "KING",
+  "DIP3",
+  "FAMOUS",
+  "HONGKONG",
+  "BOOTS1",
+  "SPITOUT",
+  "HOLDTOGETHER",
+  "ROUGH",
+  "MICROPHONE",
+  "ORDER2",
+  "BITE1",
+  "BACKUP",
+  "MEDITATE3",
+  "WEIGHT",
+  "MICROSCOPE1",
+  "ENGLISH",
+  "CHEERLEADER1",
+  "ATTITUDE",
+  "FINALLY",
+  "STATE",
+  "FLIPFLOPS",
+  "PATIENT3",
+  "ELEVATOR3",
+  "DECORATE1",
+  "POTATO",
+  "MOST",
+  "CHOP",
+  "COMB1",
+  "FILE2",
+  "EMPHASIS",
+  "EXPLODE",
+  "MURDER",
+  "BUBBLES",
+  "PECK",
+  "PIG",
+  "HONOR",
+  "BASKETBALL2",
+  "ACTOR",
+  "SMOKING",
+  "STADIUM",
+  "ISOLATED",
+  "EXERCISE",
+  "ENERGY",
+  "ROPE",
+  "HIS",
+  "ERUPT1",
+  "FIRST",
+  "SPECIAL2",
+  "CLAUSE",
+  "AMAZING",
+  "COMB2",
+  "PUTINBACKMIND",
+  "TURN",
+  "MEXICAN1",
+  "CROWN",
+  "MIME",
+  "STACK2",
+  "GLOVES2",
+  "NECKLACE2",
+  "BACKOUT",
+  "CORKSCREW2",
+  "ANYONE",
+  "INTERESTED",
+  "BLOW",
+  "IRON2",
+  "HELICOPTER1",
+  "UNICORN",
+  "LEND",
+  "DECORATE2",
+  "CENTER",
+  "THANKSGIVING",
+  "TRIANGLE",
+  "PIPE3",
+  "THEATRE",
+  "MINDTURNED",
+  "FINGERSPELLING",
+  "HAIRDRYER1",
+  "DESERT",
+  "TOOTHBRUSH",
+  "MIDDLE",
+  "CHAIN",
+  "SPICY",
+  "PRINCE",
+  "SLICE1",
+  "DIGUP",
+  "GRANDPARENTS",
+  "FALL1",
+  "KANGAROO1",
+  "FRACTION",
+  "SWEATER1",
+  "GRAY",
+  "TRADITION",
+  "RUIN",
+  "CONFIDENT",
+  "BRAG",
+  "POOR",
+  "HARMONICA",
+  "BEND",
+  "RESIST",
+  "TWINS1",
+  "PEG1",
+  "GOAL",
+  "TOOTHBRUSH-CA",
+  "HANDSOME1",
+  "MEDITATE1",
+  "DOWNLOAD",
+  "ACQUIRE",
+  "HONK",
+  "SAW1",
+  "SHOULD",
+  "FAIL",
+  "ITCH",
+  "BOSTON",
+  "HIDE",
+  "WANDER",
+  "HEAVY",
+  "MAPLE",
+  "STUCK",
+  "ALARM",
+  "FREAKOUT",
+  "PUMPKIN",
+  "GRAPES1",
+  "POLE",
+  "LIGHTCANDLE",
+  "NIECE",
+  "ACCOMPLISH",
+  "RAKE",
+  "BLOOM",
+  "VEST",
+  "CUT",
+  "THIRD2",
+  "KITE2",
+  "TASTE",
+  "ACCOUNTANT",
+  "DESIGN",
+  "AWARD",
+  "WRAP",
+  "PANCAKE",
+  "SLIP2",
+  "CIGARETTE",
+  "IMPACT",
+  "MECHANIC1",
+  "SOMERSAULT2",
+  "STARE",
+  "BASEBALLCAP",
+  "SWING2",
+  "LEAF1",
+  "DANGER",
+  "DRIBBLE",
+  "GREET1",
+  "SOCIALIZE",
+  "PIPE4",
+  "MINIMUM1",
+  "FAR",
+  "GOAHEAD",
+  "GOAT",
+  "CHICAGO",
+  "BLEED",
+  "HURDLE/TRIP1",
+  "NOOSE",
+  "PRESSINMIND",
+  "LINE",
+  "FRAME",
+  "STUPID1",
+  "STAMP3",
+  "HALLOWEEN2",
+  "KITTEN",
+  "STEAL",
+  "SLED1",
+  "FLASHLIGHT3",
+  "ON",
+  "BENEFIT",
+  "RECORD",
+  "DISCUSS",
+  "COMMUNITY",
+  "SPREAD1",
+  "SECRET",
+  "MOP1",
+  "NOSEBLEED",
+  "LIFT2",
+  "ELECTROCUTE",
+  "PUSH",
+  "TOURNAMENT",
+  "COMPLEX",
+  "PLOW2",
+  "MAGNET2",
+  "ACTION",
+  "MOTIVATION2",
+  "BASEBALL",
+  "TURNKEY",
+  "NONE",
+  "SUMMARIZE",
+  "PERMISSION",
+  "RING",
+  "PLACE",
+  "PUT",
+  "EMOTION",
+  "MIX3",
+  "REACH",
+  "EYESAWAKE",
+  "NEXT",
+  "ENVIRONMENT",
+  "CEMETERY",
+  "CONTACT",
+  "BURN",
+  "GLOVE",
+  "HEADACHE",
+  "ENVELOPE5",
+  "FRENCH",
+  "EXPERIENCED",
+  "LEMON2",
+  "FOUR",
+  "RHINO3",
+  "INSTINCT",
+  "SWING1",
+  "INTERPRETER",
+  "CLIENT",
+  "EASEL",
+  "ELEPHANT",
+  "CLIMBLADDER",
+  "QUALITY",
+  "DEFEAT",
+  "GOVERNMENT"
+ ],
+ "negativas_solo_prueba": [
+  "LIGHTCANDLE",
+  "NIECE",
+  "ACCOMPLISH",
+  "RAKE",
+  "BLOOM",
+  "VEST",
+  "CUT",
+  "THIRD2",
+  "KITE2",
+  "TASTE",
+  "ACCOUNTANT",
+  "DESIGN",
+  "AWARD",
+  "WRAP",
+  "PANCAKE",
+  "SLIP2",
+  "CIGARETTE",
+  "IMPACT",
+  "MECHANIC1",
+  "SOMERSAULT2",
+  "STARE",
+  "BASEBALLCAP",
+  "SWING2",
+  "LEAF1",
+  "DANGER",
+  "DRIBBLE",
+  "GREET1",
+  "SOCIALIZE",
+  "PIPE4",
+  "MINIMUM1",
+  "FAR",
+  "GOAHEAD",
+  "GOAT",
+  "CHICAGO",
+  "BLEED",
+  "HURDLE/TRIP1",
+  "NOOSE",
+  "PRESSINMIND",
+  "LINE",
+  "FRAME",
+  "STUPID1",
+  "STAMP3",
+  "HALLOWEEN2",
+  "KITTEN",
+  "STEAL",
+  "SLED1",
+  "FLASHLIGHT3",
+  "ON",
+  "BENEFIT",
+  "RECORD",
+  "DISCUSS",
+  "COMMUNITY",
+  "SPREAD1",
+  "SECRET",
+  "MOP1",
+  "NOSEBLEED",
+  "LIFT2",
+  "ELECTROCUTE",
+  "PUSH",
+  "TOURNAMENT",
+  "COMPLEX",
+  "PLOW2",
+  "MAGNET2",
+  "ACTION",
+  "MOTIVATION2",
+  "BASEBALL",
+  "TURNKEY",
+  "NONE",
+  "SUMMARIZE",
+  "PERMISSION",
+  "RING",
+  "PLACE",
+  "PUT",
+  "EMOTION",
+  "MIX3",
+  "REACH",
+  "EYESAWAKE",
+  "NEXT",
+  "ENVIRONMENT",
+  "CEMETERY",
+  "CONTACT",
+  "BURN",
+  "GLOVE",
+  "HEADACHE",
+  "ENVELOPE5",
+  "FRENCH",
+  "EXPERIENCED",
+  "LEMON2",
+  "FOUR",
+  "RHINO3",
+  "INSTINCT",
+  "SWING1",
+  "INTERPRETER",
+  "CLIENT",
+  "EASEL",
+  "ELEPHANT",
+  "CLIMBLADDER",
+  "QUALITY",
+  "DEFEAT",
+  "GOVERNMENT"
+ ],
+ "max_por_negativa": 8
+}

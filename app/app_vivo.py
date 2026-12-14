@@ -38,7 +38,16 @@ from src.lenguaje import completar, sugerir, formatear_oracion  # noqa: E402
 from src.palabras import MotorPalabras  # noqa: E402
 
 ESTATICOS = Path(__file__).resolve().parent / "static"
+from app.vivo_ws import motor as motor_en_vivo, rutas as rutas_en_vivo  # noqa: E402
+
 app = FastAPI(title="ASL en vivo", docs_url=None, redoc_url=None)
+app.include_router(rutas_en_vivo)
+
+
+@app.on_event("startup")
+def precargar():
+    """Carga los modelos al arrancar para que el primer visitante no espere."""
+    threading.Thread(target=motor_en_vivo, daemon=True).start()
 
 # Las rutas de diagnóstico solo se activan con ASL_DEV=1 (por ejemplo, para
 # pruebas locales). En producción quedan deshabilitadas.
@@ -132,6 +141,14 @@ def inicio():
     if not ruta.exists():
         raise HTTPException(500, "Falta la interfaz web.")
     return ruta.read_text(encoding="utf-8")
+
+
+@app.get("/assets/pose_landmarker_lite.task")
+def tarea_pose():
+    ruta = config.MODELOS / "pose_landmarker_lite.task"
+    if not ruta.exists():
+        raise HTTPException(404, "Falta el modelo de pose de MediaPipe.")
+    return FileResponse(ruta, media_type="application/octet-stream", filename=ruta.name)
 
 
 @app.get("/assets/hand_landmarker.task")

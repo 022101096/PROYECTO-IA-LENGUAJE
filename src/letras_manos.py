@@ -147,6 +147,7 @@ class ClasificadorLetrasManos:
         self.red = None
         self.redes = []
         self.dispositivo = None
+        self.espejo_tta = False
         self.exactitud = None
         self.exactitud_top3 = None
         self.error = None
@@ -177,6 +178,7 @@ class ClasificadorLetrasManos:
             red.to(self.dispositivo).eval()
             self.redes.append(red)
         self.red = self.redes[0]          # compatibilidad con código anterior
+        self.espejo_tta = bool(datos.get("espejo_tta"))
         self.exactitud = datos.get("exactitud")
         self.exactitud_top3 = datos.get("exactitud_top3")
         self._lock = threading.Lock()
@@ -193,7 +195,10 @@ class ClasificadorLetrasManos:
             vector = np.zeros(self.dim_entrada, dtype=np.float32)
             variantes = [vector]
         else:
-            variantes = [normalizar_mano(v) for v in _variantes(pts)]
+            crudas = _variantes(pts)
+            if self.espejo_tta:            # entrenado con ambas manos
+                crudas += [v * np.array([-1, 1, 1], np.float32) for v in crudas]
+            variantes = [normalizar_mano(v) for v in crudas]
             vector = variantes[0]
         x = torch.from_numpy(np.stack(variantes).astype(np.float32)).to(self.dispositivo)
         with self._lock, torch.no_grad():

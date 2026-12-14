@@ -1,5 +1,8 @@
 # CONTEXTO DEL PROYECTO — ASL en vivo
 
+> **2026-12-13: versión 3.** La arquitectura, las métricas y los comandos vigentes están en
+> `AGENTS.md`. Lo que sigue describe la versión anterior y se conserva como historial.
+
 > Registro completo del estado, decisiones y cambios. Actualizado: 2026-12-11.
 > Este archivo es la fuente de verdad para retomar el trabajo en cualquier sesión.
 

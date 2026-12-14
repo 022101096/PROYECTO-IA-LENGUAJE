@@ -16,6 +16,9 @@ models/asl_i3d/
 models/openvino/
 models/cache/
 models/senas_usuario.json
+models/mis_senas.*
+models/senas_medicion.pt
+models/letras_manos_respaldo_*.pt
 models/senas_usuario.json.bak
 models/letras_manos_respaldo_*.pt
 
@@ -27,3 +30,5 @@ __pycache__/
 .gradio/
 reports/entrenamiento_estado.json
 *.log
+
+reports/capturas_ui/
